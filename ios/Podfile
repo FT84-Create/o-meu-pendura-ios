@@ -1,4 +1,5 @@
 require 'digest'
+require 'fileutils'
 require 'tmpdir'
 
 platform :ios, '15.0'
@@ -22,7 +23,7 @@ end
 require File.join(flutter_root, 'packages', 'flutter_tools', 'bin', 'podhelper')
 flutter_ios_podfile_setup
 
-def preparar_libtesseract(pasta_plugin)
+def preparar_tesseract_ios(pasta_plugin)
   framework = 'libtesseract.xcframework'
   destino = File.join(pasta_plugin, framework)
   url = 'https://github.com/SwiftyTesseract/libtesseract/releases/download/0.2.0/libtesseract-0.2.0.xcframework.zip'
@@ -31,6 +32,13 @@ def preparar_libtesseract(pasta_plugin)
 
   File.open("#{destino}.lock", File::RDWR | File::CREAT, 0o600) do |bloqueio|
     bloqueio.flock(File::LOCK_EX)
+
+    # O Podspec 0.6.0 resolve Sources a partir da pasta ios do pacote.
+    origem_swift = File.expand_path('../Sources/tesseract_ocr/SwiftTesseractOcrPlugin.swift', pasta_plugin)
+    pasta_swift = File.join(pasta_plugin, 'Sources', 'tesseract_ocr')
+    FileUtils.mkdir_p(pasta_swift)
+    FileUtils.install(origem_swift, pasta_swift, mode: 0o644)
+
     return if File.file?(File.join(destino, 'Info.plist'))
 
     Dir.mktmpdir('pendura-libtesseract-', pasta_plugin) do |temporario|
@@ -61,7 +69,7 @@ target 'Runner' do
   flutter_install_all_ios_pods __dir__
 
   tesseract_ios = File.join(__dir__, '.symlinks', 'plugins', 'tesseract_ocr', 'ios')
-  preparar_libtesseract(tesseract_ios)
+  preparar_tesseract_ios(tesseract_ios)
   pod 'SwiftyTesseract401', :podspec => File.join(tesseract_ios, 'SwiftyTesseract401.podspec')
   pod 'libtesseract', :path => tesseract_ios
 
