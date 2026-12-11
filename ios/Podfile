@@ -1,0 +1,77 @@
+require 'digest'
+require 'tmpdir'
+
+platform :ios, '15.0'
+ENV['COCOAPODS_DISABLE_STATS'] = 'true'
+
+project 'Runner', {
+  'Debug' => :debug,
+  'Profile' => :release,
+  'Release' => :release,
+}
+
+def flutter_root
+  caminho = File.join(__dir__, 'Flutter', 'Generated.xcconfig')
+  File.foreach(caminho) do |linha|
+    valor = linha.match(/^FLUTTER_ROOT=(.+)$/)
+    return valor[1].strip if valor
+  end
+  raise "FLUTTER_ROOT em falta em #{caminho}. Executa flutter pub get."
+end
+
+require File.join(flutter_root, 'packages', 'flutter_tools', 'bin', 'podhelper')
+flutter_ios_podfile_setup
+
+def preparar_libtesseract(pasta_plugin)
+  framework = 'libtesseract.xcframework'
+  destino = File.join(pasta_plugin, framework)
+  url = 'https://github.com/SwiftyTesseract/libtesseract/releases/download/0.2.0/libtesseract-0.2.0.xcframework.zip'
+  # SHA-256 publicado pelo pacote Swift da versão 0.2.0.
+  sha256 = 'cc42f3424047adc7064e6bb67d5039385629ee42199fcbb0553f57f1110d8c90'
+
+  File.open("#{destino}.lock", File::RDWR | File::CREAT, 0o600) do |bloqueio|
+    bloqueio.flock(File::LOCK_EX)
+    return if File.file?(File.join(destino, 'Info.plist'))
+
+    Dir.mktmpdir('pendura-libtesseract-', pasta_plugin) do |temporario|
+      arquivo = File.join(temporario, 'libtesseract.zip')
+      system(
+        'curl', '--fail', '--silent', '--show-error', '--location',
+        '--retry', '2', '--output', arquivo, url, exception: true
+      )
+      unless Digest::SHA256.file(arquivo).hexdigest == sha256
+        raise 'A soma SHA-256 do libtesseract 0.2.0 não corresponde à versão publicada.'
+      end
+
+      system('unzip', '-q', arquivo, '-d', temporario, exception: true)
+      extraido = File.join(temporario, framework)
+      unless File.file?(File.join(extraido, 'Info.plist'))
+        raise 'O ZIP do libtesseract 0.2.0 não contém o XCFramework esperado.'
+      end
+
+      File.rename(extraido, destino)
+    end
+  end
+end
+
+target 'Runner' do
+  use_frameworks!
+  use_modular_headers!
+
+  flutter_install_all_ios_pods __dir__
+
+  tesseract_ios = File.join(__dir__, '.symlinks', 'plugins', 'tesseract_ocr', 'ios')
+  preparar_libtesseract(tesseract_ios)
+  pod 'SwiftyTesseract401', :podspec => File.join(tesseract_ios, 'SwiftyTesseract401.podspec')
+  pod 'libtesseract', :path => tesseract_ios
+
+  target 'RunnerTests' do
+    inherit! :search_paths
+  end
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    flutter_additional_ios_build_settings(target)
+  end
+end
