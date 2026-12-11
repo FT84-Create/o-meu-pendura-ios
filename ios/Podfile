@@ -55,7 +55,7 @@ def preparar_libtesseract(pasta_plugin)
 end
 
 target 'Runner' do
-  use_frameworks!
+  use_frameworks! :linkage => :static
   use_modular_headers!
 
   flutter_install_all_ios_pods __dir__
