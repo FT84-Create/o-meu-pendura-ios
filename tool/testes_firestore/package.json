@@ -1,0 +1,9 @@
+{
+  "name": "pendura-testes-regras-beta",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^5.0.0",
+    "firebase": "^12.6.0"
+  }
+}

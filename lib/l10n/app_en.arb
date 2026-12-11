@@ -1,0 +1,2137 @@
+{
+  "@@locale": "en",
+  "mc67cf7ca98602384": "\n\nThis backup is empty. Restoring it will leave the garage with no vehicles.",
+  "m103079e0ed9dfed0": "\nIdentification: {p0}.",
+  "@m103079e0ed9dfed0": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mde7a53913559fda1": " ({p0} vehicles)",
+  "@mde7a53913559fda1": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "md3432b6189735ca4": " · Recorded total: {p0}",
+  "@md3432b6189735ca4": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mee2c358065644603": " · recorded on {p0}",
+  "@mee2c358065644603": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8aa21d5e72543984": "# {p0}\n\nVersion: betatester-v1-2026-12-01\n\nUpdated on 1 December 2026.\n\n{p1}",
+  "@m8aa21d5e72543984": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m035368a242f37253": "1 December 2026",
+  "ma0408f89c4ed463c": "1 inspection to track",
+  "m24b183617d2b5e3d": "1 vehicle",
+  "mb6e900b15f23161c": "1. Project and contact",
+  "m60c291e9e515dcc2": "1. Data controller and contact",
+  "maff288ff224319ae": "10. Changes and further information",
+  "m0123992687783310": "2. Purpose and access to the test",
+  "m578eb7212520b351": "2. Garage and local files",
+  "m6bf7751cb3abe049": "3. Account and access confirmation",
+  "me5b689f9849d0db9": "3. Duration, suspension and data after closure",
+  "m39df410073a798be": "4. Licence and permitted use",
+  "mf1c5af4acc49a424": "4. Support messages and abuse prevention",
+  "mc098718a7949e8a5": "5. Optional Android activation count",
+  "mc69e682882bf2be0": "5. Reminders, failures and backups",
+  "m6d010518efd96d25": "6. User Content",
+  "mee529d01e69047f2": "6. Security, Google services and communications",
+  "mce04c100fde58e48": "7. Legal bases and permissions",
+  "m7d6bd39f3e5a4685": "7. Opinions and suggestions",
+  "ma59088cbc646f1ee": "8. Acceptance and amendments",
+  "m48f75a8861a0511c": "8. Retention and deletion",
+  "me82837481a49065f": "9. Rights and complaints",
+  "mb1b624c158118e80": "The BETA has not been configured on the server yet. Contact support.",
+  "m5e287a4c59844f4f": "The BETA is temporarily suspended.",
+  "m1a389686ad5c6a8c": "The Privacy Policy explains the processing of the data.",
+  "mf6ed609b6092b6e2": "The app helps you organise information. Check official inspection, insurance and maintenance deadlines and keep your data up to date. Notifications depend on device permissions, platform and settings; they may not be delivered. The test version may contain faults. Export a backup regularly and keep the original documents. This information does not exclude any rights or liabilities that cannot legally be excluded.",
+  "mc7db0c8fd5f9b5e5": "Due soon",
+  "m0040b4eb483db2b0": "Loading garage",
+  "m1c72b166db40f6b0": "The BETA configuration is incomplete. Contact support.",
+  "m79bba1fae4311fe4": "Account configuration is incomplete in this version. Contact support.",
+  "m5eea53c6f86821b9": "Confirming access to BETA...",
+  "mea33721ce9f7f5a6": "The account uses Firebase Authentication, provided by Google, to process the name you enter, email, account identifier and authentication. The app does not store your password in plain text. BETA confirmation sends the account identifier to the service and checks the server time and configuration. This processing is necessary to provide the access you request and protect the service.",
+  "m3fdd881185127a51": "The account is optional. You can use your garage as a guest.",
+  "md794035accd55e85": "Android activation counting is optional. Choose in Privacy and preferences.",
+  "mf796071fe7a472c3": "Android activation counting is optional and off by default. If you agree, we send a random installation ID, version, platform and date, linked to the account's technical identifier. You can turn it off in Privacy and preferences. We do not collect hardware identifiers.",
+  "ma870e92bf3014919": "Counting is off by default and data is sent only if you choose to participate. Android distribution versions create a random installation identifier and record the version, build, platform, server date and technical identifier of the account authorising the first record. We do not collect IMEI, phone numbers or hardware identifiers for this count. The record is pseudonymous, not described as completely anonymous, and helps estimate participation in the test. Reinstalling, clearing data or restoring a system backup can affect the result. Web use and Android debug runs are not counted. You can withdraw this option in Privacy and preferences to stop new submissions. Account-linked records can be deleted when you delete the account or on request to the privacy contact. The historical aggregate total may be kept without the individual records.",
+  "mcfd520eac60bbd39": "Copying the garage...",
+  "m9e3112b2ed69e1c1": "The copy contains invalid or incomplete data or files. The current garage has been maintained.",
+  "m68613a84a920228b": "The copy is incomplete or changed. Pick another file.",
+  "m5dd9a635307a7499": "The copy exceeds the limit of 50 MB.",
+  "m7137b827af01ccf6": "The record's date and time cannot be in the future.",
+  "mb92b0f7fd4afe05f": "The date and use may be combined. The values are defined by you according to the manufacturer's maintenance plan.",
+  "md1946a70b6cb04ba": "The initial date shall be prior to or equal to the final date.",
+  "m00fa181920508424": "Deleting…",
+  "ma90f748f9ae91b47": "TriniSat Solutions is the company responsible for processing personal data in O Meu Pendura. For privacy questions or to exercise your rights, contact o.meu.pendura@gmail.com. Operational management and support are provided by the company's team.",
+  "m8fce7e9719fc0443": "Sending...",
+  "md934f047d69d2d1c": "Units and language are independent settings. With UK units, fuel is recorded in litres. All monetary values remain in euros.",
+  "m85175dfeaa56e070": "The current garage{p0} will be replaced by backup \"{p1}\" ({p2} vehicles). Its current records and files will be replaced by those in the backup.{p3}",
+  "@m85175dfeaa56e070": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      },
+      "p2": {
+        "type": "Object"
+      },
+      "p3": {
+        "type": "Object"
+      }
+    }
+  },
+  "m4d097f8148ba456f": "The guest garage and other accounts are independent. Original gallery files, backups, exported files and local data on other devices remain in place.",
+  "m03ca30078d47e99f": "The garage in this account already has vehicles.",
+  "mdc91156b81e6e41d": "The local garage remains until you remove it or delete that profile's data on this device. The account remains until you request its deletion. BETA support messages, individual activation records and technical frequency records are reviewed and deleted within 90 days after the actual closure of this BETA, unless retention is legally required or there is a documented need to defend rights in a specific case. The responsible party performs this review using private maintenance tools. Account deletion removes support and activation records linked by this edition's identifier; technical frequency records follow the stated security retention period. Exported backups, local data on other devices and messages sent directly by email must be considered separately. Providers may retain technical copies for their documented deletion periods. Older records not linked to an account may require a request to the privacy contact.",
+  "m8b3969a9ba885a23": "Saving file…",
+  "mdf34c6783917f4e4": "Saving…",
+  "m3f3e344428f04347": "Current reading cannot have a future date.",
+  "mc7de0e229df25d43": "Reading the document... the first reading may take longer.",
+  "m4934c0a1b5bf0e54": "The connection timed out. Sending has not been confirmed yet. Try again.",
+  "mf8b120ee40895f6a": "Clearing…",
+  "m9cc2d73743997051": "Data cleaning on this device is pending. Try again.",
+  "m499846239c5bb550": "Locating the postcode…",
+  "m3fa506674d42bf85": "The location of the postal code took too long. Try again or search the location on Google Maps.",
+  "mf9a4b60c5512f494": "My account",
+  "m6b0f2bfa1cdd1ea1": "My garage",
+  "mfb69f294bb2b3511": "The policy is available before account creation and in Help and information. Material changes are presented again. Do not enter real third-party data that is unnecessary for the test. App suggestions are not used to send advertising.",
+  "m0c5ed08c340492d8": "Preparing backup…",
+  "md18a94bedf2f1cb0": "Preparing your garage",
+  "m694c3c6e0bebd6db": "Preparing the report",
+  "md16950f64e38823b": "Preparing the BETA documents",
+  "me7d293a8d9b5cbe6": "The BETA service returned an invalid response. Try again or contact support.",
+  "m147e871c433a45de": "Restoring vehicles and files…",
+  "m395145d51f0a5f2d": "Your session has expired. Sign in again.",
+  "m37a1af02dbe1b1ff": "The session has changed.",
+  "m0019f83763c49bd8": "The session has changed. Sign in again.",
+  "mdd78379bdbc0e00f": "The session has changed. Reopen notifications.",
+  "m543f414fe2ba835b": "The session has changed. The account was not deleted.",
+  "m342d8248456016f3": "The session has changed. Sign in again before sending.",
+  "m9f8e7e3ec28bf67f": "The session has changed. Reopen My account.",
+  "m710b2efe2ac04ddf": "The session has changed. Sign in again.",
+  "m60b1daa2e6476b04": "Your garage's empty.",
+  "m47cbe793ec04c539": "Your garage · Read only",
+  "m821dad3d8584794b": "Your garage, your way. Try it and apply it when it's the way you like it.",
+  "ma6f744be0c7b9d7f": "Checking copy...",
+  "m11351ab0adedb151": "Refuelling",
+  "m7990d2648e7ee45b": "Refuelling / charging",
+  "maa1556fef302cfe8": "Invalid refuelling or charging record.",
+  "m9556cb78a77088a6": "Fuel and charging",
+  "maa14938e569920a8": "Fuel and charging",
+  "m3c29aa9e1dfbe6ad": "Duplicate refuelling/charging records.",
+  "m7d0309e6d7d4c866": "Open my account and choose Delete account. Read what will be deleted, enter the current password and confirm. The account and garage of this profile on this device are eliminated. The exported copies, the local data on other appliances and the guest garage are independent.",
+  "mcd838a8ff8abe579": "Open Notifications in the garage and choose the warnings you want to activate. Local notifications depend on the support and permissions of the device; they are not available in the current web version.",
+  "m06d3e282307586d6": "Open the link in the email we sent you and confirm below.",
+  "m410cc09340b3192b": "Open expenses in the vehicle details, or Expense summary in the garage for an overview.",
+  "m525d4945d91546a6": "Open the help bubble on the welcome screen or in the garage. You can return to this guide through How to use the app.",
+  "ma36f546ea04b2d6e": "Open the event, choose a calendar and confirm. On your phone you can use calendars from configured accounts. Google Calendar opens the website and may ask you to sign in.",
+  "mcb7a18e00549ca95": "Open Fuel and charging in the vehicle details.",
+  "m4a1a333a7c606087": "Open Maintenance plan, choose Plan maintenance and enter the task and applicable limits.",
+  "mbe5fe00c10800c86": "April",
+  "mbf763df73110274f": "Open",
+  "mcab8fe1167ab7412": "Open in Google Calendar",
+  "m0961b66ff81cbf85": "Open ACAP portal",
+  "me5ee0c5068fcd452": "Find inspection centres and use the external recall lookup.",
+  "m7e9199d426d35abd": "Access to BETA confirmed.",
+  "m71e736ea27714556": "Track your expenses",
+  "m4a74c4be4b458bc6": "Track fuel or energy, costs and consumption by distance or hours.",
+  "mdea41444768bf28f": "Track upcoming tasks by date, distance or hours of use.",
+  "m9a53fd24ebf8c04a": "Adapt the presentation to your taste and find the vehicles more easily.",
+  "m65fa90bd5214acd4": "Add your first vehicle",
+  "m82d923afa318f4e7": "Add the VIN or registration number in Edit to prepare the lookup.",
+  "md2a962489ea1b268": "Add a vehicle to the garage to start registering expenses.",
+  "m31b5aedd20135421": "Add to calendar",
+  "m0840ce6bc61c9ec1": "Add document",
+  "md3468be704018d2f": "Add photo",
+  "mf3cbb252b514cc06": "Add vehicle",
+  "m06173c2c6ba88083": "Adding to the calendar was cancelled.",
+  "m6fe1427c1c2f23c3": "August",
+  "md4403d4f03eac6d7": "Wait a minute before you send another message.",
+  "me089b907605719f8": "There are still no expenses recorded in this period.",
+  "m3e684a9b5da5290b": "There are still no documents in this folder.",
+  "m7696715ea9786249": "No service records saved yet.",
+  "m4bfb7c07b5fb0d17": "No readings recorded yet.",
+  "m7cae47b39692a618": "There's still no planned maintenance.",
+  "m902efc5ea4f2c149": "No dates to add yet. Set the inspection and insurance dates in Edit, or plan a task in Upcoming maintenance.",
+  "mbf1ff3bdc92ae3b1": "There are still no records in this period. Use + to begin with.",
+  "m0e46a4dd4e75ee56": "There's not a reading yet.",
+  "m904640d28b3593a3": "I don't have an account yet",
+  "mdaad2d37e1a3a44e": "Help and information",
+  "m0bb787704f0ba7b8": "Quick help",
+  "m41a396bcead10e0e": "Help, feedback and information",
+  "m6307cc7fa10fffea": "Help measure Android activations",
+  "mbdd3b36ce61768ff": "Change photo",
+  "m60cf8de1ba680035": "Tomorrow",
+  "me6b262e775e3aff6": "Year",
+  "m7d3d40efb33b222c": "Full year",
+  "ma41e35ee399d75b0": "Invalid reminder margin.",
+  "md97f1097b8f366a6": "Previous",
+  "m282e7afa7fb5bb78": "Before you start",
+  "m323d570c9601008e": "Before you continue, you can go back to the garage and export a backup.",
+  "mf1313f594870fe0e": "After changing the options, generate a new PDF before saving it.",
+  "m9e2769b54221b3d7": "Submitting the form sends the subject, message, optional reply email, version, build and platform, together with the server date and the sending account's identifier. These data are used to answer the request and fix problems. Sending requires authentication and is subject to server limits. A technical frequency record linked to the account identifier helps prevent automated submissions and may be retained temporarily after account deletion for this security purpose. If you cannot sign in, you can copy the message and contact us by email.",
+  "m530d235766680ddb": "At {p0} {p1}",
+  "@m530d235766680ddb": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m0a477a3cb979660e": "Read only and export.",
+  "m4bb45d9e67b94468": "Only for categories with reminders enabled.",
+  "m4ac3b3110330fd22": "Apply",
+  "mee59f1c4232b3a5d": "Insurance policies, inspection certificates and other documents, always to hand.",
+  "m2d3e26c11aa8e1c9": "Policies, certificates and other files.",
+  "m45b74fd24dc0b867": "Accounts are not yet configured for this platform in this version.",
+  "m45dccb50e171c41b": "Photos and documents exceed the limit of 32 MB per copy.",
+  "m9390e46524d75814": "Service records with a cost already appear in the summary. Only add expenses here if they are not included in the service history.",
+  "me28ade401a5f3726": "Service records and energy records are already itemised and counted only once in the summary.",
+  "meeec2fd8c96f0c7c": "The averages use cycles completed in the period, with all records between equivalent levels. In electricity, use the kWh of the charger or invoice; they may include load losses. Without two comparable references, consumption remains uncalculated.",
+  "m841a7f70909f1392": "Notifications are not yet available.",
+  "m21b8410f85622347": "Local notifications are not available in the current web version. On the mobile phone, they depend on the support, permissions and operation in the background of the system. Events in the calendar are a separate action.",
+  "m5c2060e3ae19f6ec": "Passwords don't match.",
+  "ma806f1df938cfeca": "Suggestions may guide improvements to the app. Sending one does not guarantee implementation, payment or rights over future versions, and does not transfer ownership of the sender's protected content. This public test is not a confidentiality agreement.",
+  "md6c1b653a6229572": "Invalid appearance settings.",
+  "m5e8204224348677e": "Subject",
+  "m18032eb5f1804a1e": "You've reached the limit of 1 vehicle in this public trial version. In the final version there will be the possibility to add more vehicles, depending on the plan.",
+  "mdc09d487f64e0f78": "You have reached the limit of 200 maintenance plans per vehicle. Complete or delete a plan to add another.",
+  "mecf9130e8ace21ab": "You've reached the limit of five messages per hour. Try it later.",
+  "m837d846c9885c58f": "You've reached the expense limit. Remove or correct records before adding new ones.",
+  "m56eb2fc5c2194472": "You've reached this vehicle's record limit.",
+  "m4be380281291755d": "Enable notifications and grant the device permission when asked. Use the test option if it is available.",
+  "m61cd2a1feeec7a22": "Enable reminders and use the calendar",
+  "md08c3e1e2b50c756": "First activate notifications on this phone.",
+  "m0352b48df3dceb64": "Enable notifications",
+  "m3b8497934aacb9d0": "Trailer",
+  "m58720bfb6d10523b": "Update the reading before completing a task. Usage reminders depend on the distance or hours you record.",
+  "m3a712b64c58162fd": "Update the reading to assess maintenance",
+  "m55be793592805b9c": "Update the reading to assess usage.",
+  "mb13ce961d1686d4f": "Update readings to review distance/hour reminders in the app. Phone notifications and calendar events only use the dates you set. Choose the date reminder margin using the garage bell.",
+  "m0f95dcd93197a317": "Updates readings to review warnings per km/hour in the app. Phone notifications and calendar events only use the dates you set. The advance by date is chosen in the garage bell.",
+  "m5b0ee793e7cc64ae": "Updated 01/12/2026 · betatester-v1-2026-12-01",
+  "mb5c52a47c828c48c": "Updated on {p0}",
+  "@mb5c52a47c828c48c": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m6ac774e60ec3a424": "Update reminders",
+  "m8087266b908c9688": "Update reading",
+  "mb42470fabfa5de90": "Also update the current reading in the vehicle details",
+  "m7b1ce431f2fad019": "Up to 10 centres on this list, sorted by straight distance, within a radius of 50 km. The distance by road can be different. The list may not include all centres. Confirms the data and availability with the center.",
+  "m92ee02f206500a1f": "Until {p0}",
+  "@m92ee02f206500a1f": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "md6f0c5d184d3bb99": "Motorhome",
+  "maae8508a344e687f": "Car",
+  "mcd605230cdd35116": "Remind me {p0} h before the limit.",
+  "@mcd605230cdd35116": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m60313c4029082082": "Remind me {p0} {p1} before the limit.",
+  "@m60313c4029082082": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "ma5403228a2578ff5": "How many {p0} before the limit should the app remind you?",
+  "@ma5403228a2578ff5": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8794f5213db4e2a2": "Also remind me on the day",
+  "mebfff5efd357e202": "Reminders need updating",
+  "m5bdda331cf92266c": "Blue",
+  "m9a20840b8cafeaef": "Action unavailable.",
+  "m865e6d4de665d73b": "BETA TEST · Test version",
+  "m1384084a8fd5e5ae": "Public BETA: 1 vehicle and an account required. Scheduled to run until 31 January 2027. Access is confirmed online. After closure you can view and export your data and delete your account.",
+  "md31f04f7be536272": "Boat",
+  "m139ee195ded0accf": "Battery at end (%)",
+  "m310df1cc3c323472": "Welcome back",
+  "mff4b12b8ebfa5b78": "Welcome to BETA TESTER V1",
+  "mb2214032eac5bcc5": "Bicycle",
+  "m439ade69fdcd320a": "Calendar",
+  "m6590232d6099a12f": "Calendar open. Choose the calendar and confirm the event to store it.",
+  "m2409f0b7f5a0f059": "Fields not supported.",
+  "mc111e0ab9ddb1dfb": "Cancel",
+  "m506850d770656585": "Reference charge · {p0}%",
+  "@m506850d770656585": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m75529be86bd69b8a": "Charging",
+  "m5966b0ce8b7e106c": "Category",
+  "m9277fdac77ce53f6": "Invalid expense category.",
+  "maf4f207c1bb5d4bc": "Inspection centres",
+  "m7bf3cb0c4d8d4ed8": "Cycle: {p0}",
+  "@m7bf3cb0c4d8d4ed8": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "me76a7545a19fafb1": "City car",
+  "m21f72c3cc4b91c3c": "Light",
+  "m87aa511ecb97cfb0": "With three or more vehicles, use the search controls, type and garage ordering. With one or two, these controls are hidden to simplify the screen.",
+  "mbf2a6339d160bf4c": "Fuel",
+  "md9976ea9eb1896d8": "Fuel / charging",
+  "m05e5a605350398f5": "Fuel and charging expenses use the same record as Fuel and charging. Energy and service costs are counted only once.",
+  "me063f09b2249fb3e": "Commercial vehicle",
+  "meb47ad77642edfcf": "How do I delete my account?",
+  "ma7e1e9e05b21757c": "How do reminders work?",
+  "m8668efc7aea89b1b": "How do I copy my guest garage to my account?",
+  "m0f3dd09413b74640": "How can we help?",
+  "m01c9a738a6b2a785": "How do I get my password back?",
+  "m720da562b3e5309b": "How to use the app",
+  "m12dcc11e0b94dd35": "Complete refuelling details",
+  "m25e1d5bfdcd543a6": "Complete record",
+  "md5f7c5749b4d5eaf": "I understand that the elimination is final.",
+  "m0a60c4f202524962": "Report a problem",
+  "m13e7b0545de40ba4": "Complete",
+  "mf8a8fdb935270f50": "Finish guide",
+  "md48f3d0d3f13d0d1": "Complete local cleanup",
+  "m8d3232bf0739cf5d": "Complete maintenance?",
+  "m5733188fdb2a203f": "Check the summary before choosing Restore this backup. Restoring replaces the active profile's garage; the app asks for confirmation.",
+  "m0d080b9ed916cad5": "Settings in this browser",
+  "me51495db86936fc3": "Confirm the correction of the previous reading.",
+  "m85694548ae4259c4": "Confirm with the center the availability for your vehicle. You can also see the centres on the IMT page.",
+  "m4f19cf0564b054ef": "Choose Apply to save your preferences. You can choose whether the welcome screen appears when you open the app.",
+  "m2a758a6771a21856": "Confirm your email",
+  "mbe351bd0db6e2ef8": "Check the data against the invoice. Automatic reading may contain errors.",
+  "m560b66da4dcabede": "Check the suggested data before saving. Previously completed fields have been kept.",
+  "m81b4b67ff82787ec": "Confirm",
+  "m7461bf16f4140817": "Confirm account email",
+  "m3e54e46855344675": "Confirm password",
+  "mf0839243231af0b2": "I confirm that I am correcting a higher previous reading.",
+  "m44e4cefab0e9ac82": "Explore vehicle details and due dates",
+  "mcad4cbf26c2e9b72": "Keep a record of what was done, when, at which reading and at what cost.",
+  "m2b767efabce853ce": "View previous data saved as a guest.",
+  "m482939ca34115638": "View data saved in this account.",
+  "mdb2fa365ac6e673a": "View data saved in this account. Read the terms to join the new edition.",
+  "m25d0295e21ed6350": "View the result on the ACAP website. If the tab did not open, allow it in your browser or copy the address below.",
+  "m92ecf3a839c418cd": "Check upcoming dates and use the pencil button, Edit vehicle, to correct vehicle, insurance or inspection details.",
+  "m4df8d20ee2b10c0b": "Lookup for road vehicles in Portugal. Coverage depends on the make and vehicle type.",
+  "m0762ca560816d6d8": "View centres on the IMT website",
+  "m79d134ff62050b61": "View previous data",
+  "m197cad5b0780749c": "View component licences",
+  "mf9dc6e4c2b0c425a": "Consult or export previous data",
+  "m205311ce7d006ab9": "Check recalls",
+  "mca156ac3c196215b": "Average consumption",
+  "ma529fbd73ebeac10": "Consumption not calculated yet. Two reference records with increasing readings are needed: full tanks or charges ending at the same battery level. Complete the litres/kWh and distance or hours for the records.",
+  "m3908ef470e20e25a": "Estimated consumption",
+  "m4d07517575be58d9": "Account",
+  "ma03be8b34becede3": "Account created. We sent you a confirmation email.",
+  "me58d88663cc04acc": "Account created. You can resend the confirmation email from My account.",
+  "m5125a4ea2b5c0562": "Account deleted. The garage of this account on this device has been erased.",
+  "mff544ddca17a42b1": "Account deleted. Local data cleanup is still pending. Use Complete local cleanup to try again.",
+  "mda1792e2cf38df54": "Account required · BETA scheduled until 31/01/2027.",
+  "m1e15faf1eb31fca7": "Tell us what you like and what we can do better.",
+  "m16609ef43bdbb403": "Support contact",
+  "m8d344c70092b61a6": "Meter",
+  "mc879c7aace553bc9": "Counting disabled. No new records will be sent. To delete earlier records, delete your account or contact support.",
+  "m5cb388b2d10f4099": "Invalid content.",
+  "mbef5d7d74b5442a7": "Continue to enter litres or kWh and the vehicle reading. The record appears in Fuel and charging, and its cost is counted here only once.",
+  "mb8cb6f8bec0b7189": "Continue",
+  "m539f5ac9cc26cb20": "Continue as guest",
+  "mf0d215edd73d52fc": "Guest · Free",
+  "m36b84725f9306000": "Missing coordinates.",
+  "m82e5377a08883b24": "Invalid coordinates.",
+  "m0069448b5cd562d1": "Copy the VIN or registration number, open the portal and paste it into the relevant field. The search and result appear on the ACAP website.",
+  "m3e3d40fc08984d1b": "Copy diagnostics",
+  "m741394fea02612e5": "Copy email",
+  "ma1d19ca361bff73e": "Copy address",
+  "mf2e69b61c9d99cef": "Copy guest garage",
+  "m6a307584de725e57": "Copy identification",
+  "me26223254ae340ff": "Copy message",
+  "m855fda47b6c84f41": "Copy {p0}",
+  "@m855fda47b6c84f41": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mab25552d3a3b4f6e": "Main colour",
+  "md27ca6c0dabe676d": "Coral",
+  "m3272b8239dfd43fd": "Create an account or sign in with your email and password. After online confirmation, enter the garage.",
+  "m3b965c0d351da75b": "Create your account",
+  "m8720cd9165278e3d": "Create a PDF report",
+  "m8171cde1b06cfe59": "Create a vehicle profile to keep its details, due dates and records together.",
+  "m24c9b9cc8c52408c": "Created on {p0}",
+  "@m24c9b9cc8c52408c": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mb03ff67468a31d76": "Create Account",
+  "mb5de93228645eb26": "Create backup",
+  "ma89018cf3c50abf6": "Cost during the period",
+  "me8b0f3a991731951": "Total cost (€)",
+  "mcdd265f6f2a46b65": "Incoherent postal code.",
+  "m30669e83e276774f": "Postal code not found. Confirm the seven digits or search the location on Google Maps.",
+  "mda88945674a284dd": "Code: {p0}",
+  "@mda88945674a284dd": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m17e0fb38acd18cd6": "Backup",
+  "m37b6520b722bc40c": "Backup exported. Check the file at the chosen location or in your downloads folder.",
+  "m8af44ee12f23b556": "From the latest to the oldest.",
+  "m430819203f28b356": "Previous data",
+  "mc26f27e8edd88c2a": "Current data",
+  "m6a69ad6416c0cbb4": "Invalid expense data.",
+  "m8cd2b987ff1ca899": "Invalid planned maintenance data.",
+  "mc8966ef8d0f6cc00": "Invalid service record data.",
+  "m81768850e14c149c": "Invalid refuelling or charging data.",
+  "ma68f13c30887fd95": "Invalid vehicle data.",
+  "m7cd732a2354467e5": "Invalid data.",
+  "me5e429bcc9c2e4a4": "Date",
+  "m8236ed988c1bd80d": "Expense date",
+  "me677c18f497260a4": "Service date",
+  "m7fe40e05b987c741": "Invalid date of reading.",
+  "m54fd8df994ad6743": "Date of maintenance",
+  "mdb0b669acf97679d": "Inspection overdue by 1 day",
+  "m1285b7ced6eaafca": "Inspection overdue by {p0} days",
+  "@m1285b7ced6eaafca": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m454e1401bb997558": "Invalid service date.",
+  "m3e88f35d0b85f2f6": "Invalid server date.",
+  "ma293c7ef42d7e2cd": "End date",
+  "m2c38c11abd51edab": "Start date",
+  "m6a7f9cc846017472": "Invalid date.",
+  "m5642845714ad5985": "Date · {p0}",
+  "@m5642845714ad5985": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8a304c2e2212c419": "Set the date in the vehicle details.",
+  "m4ec73ba5de875acd": "Set the vehicle type in Edit to choose a suitable lookup.",
+  "mdcc8fd53b8d28d1d": "Set the vehicle type to find a suitable centre.",
+  "ma5aabba400e99c43": "Set a date or usage limit.",
+  "m56a8cd3aab7b579c": "Set vehicle type",
+  "me4e296f810d1f4dc": "Leave an e-mail if you want us to answer.",
+  "m3470162a23b3b0ae": "Leave an email if you want a reply and send the form. Only Message sent confirms receipt. If sending fails, keep the form open to try again or copy its text.",
+  "m613fde27d40c7f76": "Too many expenses.",
+  "m116c0b3353fa9dbd": "Too many service records.",
+  "ma2ada795e13a5de7": "Too many refuelling/charging records.",
+  "mf50e1d9deb8b1253": "Too many documents.",
+  "mfef5fb6a417cce61": "After the work is done, choose Complete and confirm. The task is added to the service history with today's date and the latest reading. Open that record to complete the work, materials, cost and supporting document.",
+  "md1790f0198bcaf01": "Full tank",
+  "m469768598e0fd225": "Description",
+  "m58be2787698a93eb": "Description (optional)",
+  "m320e907146eeb74e": "Service description",
+  "m45024d047d866821": "From {p0}",
+  "@m45024d047d866821": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8186996bf7a98e16": "Turn it off to enter directly into the garage.",
+  "md4495cc9d010b361": "Older expense. Already included in the total; details are missing to calculate consumption.",
+  "m82afb314d6d9bbb9": "Invalid expense.",
+  "m2ab82be587efa11e": "Expenses",
+  "me2ff2f032130030b": "Additional expenses",
+  "m86eefc072a308bce": "Additional expenses: {p0}",
+  "@m86eefc072a308bce": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m5a64f14139db0d41": "Older expenses to complete",
+  "m7b896df9224e9054": "Expenses for {p0}",
+  "@m7b896df9224e9054": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m6672c182971eb323": "Repeated expenses.",
+  "m88bfadd59d51c4db": "Sports car",
+  "m95b360d492476e2f": "December",
+  "m06eae22cb6d37240": "Diagnostics copied.",
+  "m0c6fadd4380f1685": "Copyright",
+  "m98a1bc48a49fdfe8": "Distance ({p0}) (optional)",
+  "@m98a1bc48a49fdfe8": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mf8bdace0dc6a6411": "Total distance for the service ({p0})",
+  "@mf8bdace0dc6a6411": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mb3f05a23ff1aa81c": "From the service history. To change this amount, edit the service record in the vehicle's history.",
+  "m891f206e7f9bcc1b": "Invalid service document.",
+  "m584dbda9f919eca4": "Vehicle document",
+  "mfa504589552ebdb3": "Invalid vehicle document.",
+  "m4ef7b563e468c62e": "Inconsistent document.",
+  "mf89a58ec6a7cbd85": "Document unavailable.",
+  "m35cbd6d742af0f76": "Unexpected document.",
+  "me679e992a2e7c7ba": "Invalid document.",
+  "mec09db425c796654": "Repeated documents.",
+  "m6dd437b45877a6fb": "Documents: {p0}",
+  "@m6dd437b45877a6fb": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m7a4b5da62ce9a4a8": "Question",
+  "ma646f515e2dc9489": "And {p0} more vehicles.",
+  "@ma646f515e2dc9489": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m2b5f23437f5815b2": "Edit",
+  "mb684a7bf35cda5c6": "Edit refuelling",
+  "m3d346b8085de55ee": "Edit expense",
+  "mf17fa8fcad4d049f": "Edit Document",
+  "mf98e66a4409c7adb": "Edit service record",
+  "mb1ad655901684dd1": "Edit Maintenance",
+  "m44e6c0f214780211": "Edit Log",
+  "m4bbd44bd857394c7": "Edit Vehicle",
+  "m62cedd61f1518afb": "Electricity",
+  "m54e140f9f07354c6": "Delete",
+  "m05db344eb8270db0": "Delete account",
+  "m191f1531df6c869e": "Delete permanently",
+  "me44e4189a4e187f6": "Delete expense?",
+  "m0bfe1578c3e937a8": "Delete document",
+  "mf781520d0f5edf1f": "Delete document?",
+  "m7c5d3688f54ed443": "Delete service record",
+  "mb4ae3cae6f15a4fd": "Delete service record?",
+  "m4480e95bfb5befb2": "Delete maintenance task?",
+  "mbc91583e5dac3f4e": "Delete record?",
+  "maf2369c5749e809b": "Delete vehicle?",
+  "ma107d9599a4698aa": "Delete {p0}",
+  "@ma107d9599a4698aa": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8238130eef547494": "Deletion not confirmed.",
+  "m52cd4012ecf54bd3": "In Sign in or create account, choose Forgot password. Enter your email and follow the link you receive. Check your spam folder too.",
+  "m21b0788754407b3b": "Overdue by {p0} days",
+  "@m21b0788754407b3b": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "ma35a6421e9562e7b": "In ‘Everything about the vehicle’, choose the function you want to use. The card options menu also gives access to various functions.",
+  "m84add5b295278758": "Email",
+  "m45a0139b461a2b4c": "Confirmed email",
+  "mb15a1957319527df": "E-mail confirmed.",
+  "m231da9cbcd812112": "E-mail copied.",
+  "ma5836410cf706ed3": "Confirmation e-mail sent. Check the spam, too.",
+  "mb05ccab8e09612a2": "Email for reply (optional)",
+  "mc33657eb5d9bf810": "Reply email: {p0}\n\n",
+  "@mc33657eb5d9bf810": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "me37008ffcf6da262": "Find quick answers and help improve the app during BETA.",
+  "mff29b333f7071f1e": "Find useful services",
+  "m9226a4805d57bd7d": "Find a quick answer or talk to us. Your opinion helps us improve the app.",
+  "m462094c340f86c5b": "Address copied.",
+  "mf41aa7a3294ffe47": "Energy",
+  "m0a2fefe8f9551faf": "Energy: {p0}",
+  "@m0a2fefe8f9551faf": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m7294188fdf862e55": "Got it",
+  "m65dd6a64ea84337c": "Sign in and open My account. If that account's garage is empty and the BETA is active, you can copy a guest vehicle with its attachments. If there are several, choose one. The original garage is kept; this is a copy, not a transfer.",
+  "mec45d980e70f926b": "Sign in to send the form. If you cannot sign in, copy the message and contact support by email.",
+  "ma5cd4c6998c2cd12": "Enter the garage and tap Add vehicle.",
+  "mde19ea5398b0f470": "Sign in again to confirm access.",
+  "mf44a3bab3afabd75": "Sign in again to continue.",
+  "m2710f3e430f8d8e9": "Sign in or create an account to join the BETA.",
+  "maf53428c5ae85ef3": "Sign in to your account first.",
+  "m7573ba85155caf6c": "Sign in",
+  "m117771f88147e8bf": "Sign in to account",
+  "m211db916908272ef": "Enter garage",
+  "m1f37b6dc25381f0b": "Sign in or create account",
+  "mb0211dd587fc6d02": "We'll email you a link to choose a new password.",
+  "mb2f19fc7c9bf55ba": "Send recovery link",
+  "m87ae45ef76014bd7": "Send message",
+  "mdd654a9a6213c074": "Send feedback or a suggestion",
+  "mb1141eee64a2019b": "Choose 1 vehicle for BETA",
+  "m2cb560437a1f9fca": "Choose how to enter",
+  "m97bab029179c941a": "Choose the period and review the options for including expenses, documents, observations and photography that appear.",
+  "m9aef14c6a5aa2cc1": "Choose the kind of energy.",
+  "mac6d26cc6c5ee61e": "Choose the vehicle that welcomes you.",
+  "m1c7a4ff0fffd026d": "Choose a PDF document or a JPG/PNG photograph.",
+  "m7eaad52a3f7aebfc": "Choose a document with up to 10 MB.",
+  "mbcefcc5e1264b8b4": "Choose a .pendura.json file to check its contents before restoring. Your current garage is replaced only after you confirm.",
+  "m5ee0df92018aedde": "Choose a theme",
+  "m4cf402fef5d2648c": "Choose a copy with up to 50 MB.",
+  "mc9e7ef676c15b9fd": "Choose a JPG/PNG photo or a PDF document.",
+  "ma8fcf75d42152205": "Choose a photo up to 12 MB.",
+  "mb9a3547cba2be10b": "Pick a stronger password.",
+  "m9dcc63b49682a41e": "Choose Send feedback or a suggestion or Report a problem, select a subject and describe what happened.",
+  "m68cf3a53d600fc61": "Choose 1 guest vehicle",
+  "m1af9db1dd5f4eb7f": "Choose backup",
+  "mdb924819bec02ac4": "Choose backup",
+  "m343f6331c0035326": "Choose Date",
+  "mb7b1fc885bb308ac": "Choose expense date",
+  "mad37699d63dbf7bf": "Choose service date",
+  "m037b5362ec9b3739": "Choose Dates",
+  "m0670721f6da7a554": "Choose document (PDF or image)",
+  "m1010297b1afe84c0": "Choose File",
+  "mf7e9395ac4b37679": "Choose Theme",
+  "m121dd3f7cea197ef": "Choose expiry date",
+  "m24da39cb9a8a1529": "Choose {p0}",
+  "@m24da39cb9a8a1529": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mfe558a94605a2383": "Write a message with at least 10 characters.",
+  "m0d7f97c3836705bc": "Dark",
+  "m6296edfd5667c0cb": "Forgot password",
+  "mb78b70cc124ace6c": "This public BETA allows one vehicle and requires an account and online confirmation until its scheduled closure on 31 January 2027.",
+  "mfdb98051d3f92d30": "This public BETA requires an account. You can view and export previous guest data from the welcome screen.",
+  "m6ec27b7bed13ac8e": "This action is final",
+  "mac5ae5d1c102addb": "This account is disabled.",
+  "m645951f4727330b5": "This expenditure has already been changed. Open the records again.",
+  "m91a8aa1b07d3f24b": "This free edition lets you try the app and report errors or suggestions. An account and online access confirmation are required to change data. You can add one vehicle per garage. Older garages with more vehicles are preserved but cannot grow. Limits and prices for the final plans will be announced separately; joining the BETA is not a purchase and does not guarantee permanently free features.",
+  "m280dea8610591a4c": "This free edition allows one vehicle, requires an account and online confirmation, and is scheduled to close on 31 January 2027. It may contain faults. Check official deadlines and export backups of your data. After closure you can still view and export data and manage or delete your account.",
+  "md8d2254c3feb579f": "This image is not in a supported format.",
+  "mb2b6bbeae17fa55c": "This image is too big. Pick a smaller picture.",
+  "ma584be6fb0a94190": "This copy version is not supported. Check if the app is up-to-date.",
+  "m0ff6966a37776aa3": "Account access has not been set up in this version. Contact support.",
+  "m1ab872f6914ea6f1": "This version is available for testing. The use of the app does not transfer the ownership of the code, brand or original contents of the project.",
+  "ma985476822d5e610": "This version is a public test and allows you to add only 1 vehicle. In the final version there will be the possibility to add more vehicles, depending on the plan.",
+  "mf74baa9c3f45baed": "Reminder status updated.",
+  "me550f1c3eb93c792": "These lookups need an Internet connection. The app provides access to services; only the centre can confirm a booking, and external information must be checked at its source.",
+  "m1ab93a4bb3e3a4df": "This year",
+  "mabb4fa6ada525a51": "This file is not an O Meu Pendura backup.",
+  "m23aecb5b7974023d": "This vehicle has reached the refuelling record limit.",
+  "mad566d078624c318": "This vehicle has reached the expense limit.",
+  "m65685acdf269f51a": "These costs are already in your expenses. Completing the record counts the expense only once. If you have already entered the same refuelling, choose Already recorded here.",
+  "m4ba6a8da6ae12133": "These plans are planned for the final version and are not yet available in this BETA.",
+  "m81cbe37cde43920b": "Event stored in the chosen calendar.",
+  "m51a00e04dcf193fd": "E.g. 1000-001 or Lisboa (Portugal)",
+  "m38f27d2bb7d8c220": "E.g. 1250.5 · up to one decimal place",
+  "m651c24e50e8393ed": "E.g. 170000 or 170 000",
+  "m855439c9f4a7572c": "E.g. 35.250 · up to three decimal places",
+  "m55607a542b2ad301": "E.g. 80. Compare charges ending at the same battery level.",
+  "m905f99477a26795a": "E.g. AA-00-BB",
+  "ma09b7e4966a7bacb": "Ex.: BMW 318d",
+  "m5c00bed0de4a2ab2": "E.g. at {p0} {p1}",
+  "@m5c00bed0de4a2ab2": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m7ff7a7d606faff89": "E.g. a service, new tyres or wiper blades.",
+  "me3c790bdd1ada565": "E.g. annual insurance",
+  "mcd57cacafb3ead4e": "E.g. at 1500.0 h",
+  "me3716407a6c36b4c": "E.g. oil, filters, tyres or transmission",
+  "m3f9d961df4dd65a7": "Describe what happened and on which screen.",
+  "m10e792fb74a56e57": "Export the current garage before you replace it. Entering the same account on another device does not automatically transfer vehicles, photos or PDFs.",
+  "m5bfbfaa15d498fd0": "Export backup",
+  "m93c196859811837d": "Export data and attachments",
+  "m892891baaca468a4": "Export cancelled.",
+  "mad869ef67da4486c": "FREE · PREMIUM · PRO",
+  "m5ebd6e67c6b9d252": "The Web edition's public reCAPTCHA key is missing.",
+  "mc66b9d4a865ad2e5": "Two comparable references are missing for this energy.",
+  "mb9a4b5eae6224d01": "We're missing files on the copy.",
+  "m184ebff4f897c874": "Earlier records are missing",
+  "m911940608764b29a": "{p0} days remaining",
+  "@m911940608764b29a": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m338d2dd013f79b0e": "{p0} {p1} remaining",
+  "@m338d2dd013f79b0e": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m9c0531af7d9db8ae": "Invoice · {p0}",
+  "@m9c0531af7d9db8ae": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mcef3251e3c348916": "Make a backup",
+  "m872c66ff1cd218bc": "Close and re-open the app. If the calendar remains unavailable, use Google Calendar.",
+  "m7b2006fd7af83ba8": "Close",
+  "m97d50128a3562da6": "Close Themes",
+  "me9d06ded479fbe32": "February",
+  "m33c0d3b5021ff339": "They stay on this device or browser. Having an account does not yet synchronise your garage between devices. Use Backup to export your data.",
+  "m1bd93b8671eaf623": "Vehicle details",
+  "mf6856da83f1dcf9d": "Invalid document file.",
+  "mbadb690561d0bc7c": "Invalid file.",
+  "m33a51791a6c11243": "Filter by type: {p0}",
+  "@m33a51791a6c11243": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m150b32d62093e76b": "Too many attempts have been made. Try it later.",
+  "m4ae15075aa68c895": "Too many messages have been sent. Try again later.",
+  "me79ccc8729736594": "Read the first {p0} pages of {p1}. The complete document is saved. Check the remaining pages.",
+  "@me79ccc8729736594": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "me9e97b51ddc3ab17": "Invalid garage format.",
+  "mf0a439d775018e17": "Photo",
+  "mab49290c78f2acc5": "Photo (optional)",
+  "m8dda14578fc47653": "Vehicle photograph",
+  "m468c77008d5ff792": "Photo unavailable",
+  "mf699bbd62800a48f": "Invalid photography.",
+  "m5a820cfe214f8c82": "Photos: {p0}",
+  "@m5a820cfe214f8c82": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m75f527181b574f84": "Free",
+  "mb95295446099236a": "Fuchsia",
+  "m31fe0bd96e05d072": "LPG",
+  "mf9cba39a4b8ae52e": "Invalid garage.",
+  "mf0f0bb672edaee5c": "Garage for 3 vehicles, with an optional 2 extra spaces for an additional charge.",
+  "m41e1b59bb0924f2e": "Garage successfully restored.",
+  "m45dcf83a8863253c": "Petrol",
+  "m6971ad31e9b7b370": "Diesel",
+  "mf90e61c1187610d7": "Generated on {p0} | O Meu Pendura",
+  "@mf90e61c1187610d7": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m2538ff0f06494ed2": "Generate PDF",
+  "mffe6f8671329d261": "Generate again",
+  "m4bc5796aaf68eed7": "Manage or delete existing account",
+  "ma7a798d91fbf06bd": "Saving cancelled.",
+  "me53adf3a515b7971": "Save and use Open to view the attachment. You can edit the details or delete a document when needed.",
+  "m9bf560ad6ee4bb8f": "Save the file somewhere you trust. Appearance preferences stay on this device.",
+  "m3f1486ef91b52f7f": "Keep your service history",
+  "m22243bdb4df6f522": "Save vehicles, due dates, photos, service records and invoices in one file. Use it to restore your garage or transfer it to another device.",
+  "ma0b626d6e9f028df": "Save",
+  "m4681b27f50a0037b": "Save backup",
+  "m8065de5c4e821728": "Save and enable",
+  "mb46e1c6199f6d54a": "Save and share",
+  "m48dd86bcdf76bdad": "Save service record",
+  "m5d773b54446f849b": "Save Reading",
+  "m27d2c2c8084654b8": "Save preferences",
+  "me2631c64a262d059": "Save vehicle report",
+  "ma920e59142f234a0": "Practical guide",
+  "m1cc87bcefd77034b": "Service history",
+  "mba008427845318a7": "Today",
+  "m017007afd6dacd5f": "Reminder time · {p0}",
+  "@m017007afd6dacd5f": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m057c0fab640b1b0b": "Time: {p0}:{p1}",
+  "@m057c0fab640b1b0b": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m4d653200fad78885": "Hours",
+  "mbead73d94370cb05": "Hours of use",
+  "m51c3003ff1d40f00": "Hours of use (optional)",
+  "m0c333ef3760c2b7a": "Invalid hours of use.",
+  "m8962e414a78d10f4": "Total hours for the service",
+  "m592b7c890f584583": "Invalid notification times.",
+  "me46103798d38ce99": "There's a lot of records. Try again to complete cleaning before deleting the account.",
+  "mdb06ec64649d0e6c": "SERVICE RECORDS IN THE PERIOD",
+  "m3482b0623cf06dca": "Identification",
+  "m5cada3e800ff292c": "Identification copied.",
+  "m2b7259d679afadff": "App language",
+  "m2d27d4fc3364dcdf": "Lighting",
+  "m241c33055bf4ff3e": "Welcome image",
+  "mc15842e084125127": "Image unavailable.",
+  "m5063c38c7f5cfc3c": "Invalid image.",
+  "ma6d4252311e196e1": "Import photo or PDF",
+  "me8a7c5c05e64e3f4": "Include VIN / identification",
+  "mc4340a0d3e776d81": "Include expenses",
+  "mb46ca6f1960d035f": "Include photo",
+  "m091a7162a7265c04": "Include notes",
+  "m754514036e2493e6": "Enter 0 if there was no cost.",
+  "ma5e44987bbbd28a0": "Enter the date, reading, litres or kWh and amount paid. Check the relevant tank and reading update options.",
+  "ma45ab596c6df6cce": "Enter a description.",
+  "mcd5dacdab82db38b": "Enter your password.",
+  "m730748e7cb6dc1db": "Enter your password to confirm.",
+  "m46eb5f0b89d24371": "Enter the cost, including zero if free.",
+  "md59495ef3b65f770": "Indicate the postal code and refer to the options presented and the contacts or links available.",
+  "m9ca235948c5a2bdb": "Enter the document name.",
+  "m11da23f567f544ea": "Enter the final battery level, from 1 to 100%.",
+  "mabce1922b275b00d": "Enter your email.",
+  "m09a4cb6f01eedfe0": "Enter your name.",
+  "m2af6e418d0618df4": "Enter the work to be done.",
+  "mf670e5020a574543": "Enter the insurance and inspection dates you already know. You can choose a photo, adjust the crop and save the vehicle.",
+  "m3e809bc652052474": "Enter a valid email or leave the field empty.",
+  "mf7e802386bfc55c2": "Enter a valid email.",
+  "mb7695b894cca7536": "Enter a value from 1 to 100.",
+  "mac18244395f63914": "Enter a valid date.",
+  "m265dc63477a56565": "Enter a valid date: dd/mm/yyyy.",
+  "maa68ce406e9cf0f4": "Enter a reading to update the vehicle details.",
+  "m078b48b766c15988": "Enter a valid reading.",
+  "m05152b65c183847d": "Enter a quantity greater than zero.",
+  "m62775256aef51439": "Information saved at the time the report was generated.",
+  "m0d99b398348f2ff8": "Start a new consumption sequence.",
+  "m0f9c8ebc88fabf93": "Inspection",
+  "m63e5b389b111e1e9": "Inspection due in 1 day",
+  "mebf160bac634efbc": "Inspection due in {p0} days",
+  "@mebf160bac634efbc": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m6800e3c43d8cb461": "Inspection on {p0}",
+  "@m6800e3c43d8cb461": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8d10d648cd870d97": "Inspection date not set",
+  "mc93646d5703ed249": "Inspection scheduled for today",
+  "m9564217b18d5f355": "Inspection · {p0}",
+  "@m9564217b18d5f355": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m18ed7e486c981144": "Inspections",
+  "m5e8b9a5b6c895525": "Inspections, insurance and maintenance from O Meu Pendura",
+  "m5e15b71de5f04d00": "Service record",
+  "m09ba97b44b53a776": "Service record unavailable.",
+  "mc5d60f2642e078f0": "Invalid service record.",
+  "m3811ff1ec0a40fb2": "Service records with a cost",
+  "mcb2736929cdbfb31": "Invalid service records.",
+  "m941df16e33038559": "Duplicate service records.",
+  "maa665373877d1490": "Service records, energy and additional expenses with a recorded cost.",
+  "md7264bcb8802bef6": "Service records: {p0}",
+  "@md7264bcb8802bef6": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "md058e7c92c9cb994": "Enter the reminder margin; zero warns at the limit.",
+  "m4085aa3f91968224": "Enter the distance in the selected unit.",
+  "m1ff2659165cbc12a": "Enter hours with up to one decimal place.",
+  "m55b1d0b9dc844284": "Enter the full postal code, for example 1000-001.",
+  "m77b422cae22293fb": "Enter the total value indicated in the odometer or hour counter.",
+  "mce2dd8311a98c04e": "Enter the distance in the selected unit.",
+  "m503966c06c1258da": "Enter a valid limit, higher than zero.",
+  "mb9e7e7d87a3e1c32": "Enter a valid amount with up to two decimal places.",
+  "m71a97f8f77d58110": "Enter a valid amount, e.g. 245.90.",
+  "m408f87add40052c4": "Enter a valid date.",
+  "mc101ee5949c3f1cb": "Enter a valid reading of zero or more.",
+  "mdebe2e1e787c3102": "Start of new consumption sequence.",
+  "m96d62a74cad8742d": "Start of a new consumption sequence.",
+  "mf492b4d3a9826e61": "Jade",
+  "m521101fcfd7f1d32": "January",
+  "m8790e30b019ed0c5": "Off-road vehicle",
+  "ma5855db734abb3d6": "July",
+  "m19904ca95dd8504c": "June",
+  "mb3f5a13ff0dd1f79": "I've already confirmed the email.",
+  "mc738e1d7251f1d83": "An account with that email already exists. Sign in or reset your password.",
+  "md63a7ecc2cee4e26": "The vehicle details already have a higher or more recent reading. Save this record without updating those details.",
+  "md7b238e4c8be1f25": "Already recorded here",
+  "m46b41ef246cdaa32": "Already recorded in Fuel and charging",
+  "m56cdd705cde952fe": "I already have an account. Sign in",
+  "m47e81bd448b4484c": "You already have 200 documents in this vehicle.",
+  "m791d5f956eaf5bb3": "L or kWh",
+  "m4ca91b77a9023362": "L/100 km means litres per 100 kilometres. The first full tank establishes the reference; the next one allows the interval to be calculated.",
+  "mba252d4e57742918": "Reading ({p0}, optional)",
+  "@mba252d4e57742918": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m6a8ee83abe181fcf": "Current reading ({p0})",
+  "@m6a8ee83abe181fcf": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mfcfa3ddaf9b098be": "Invalid distance reading.",
+  "m513afcc1a86f83b6": "Missing reading",
+  "ma1a11dbb0b971ab5": "Invalid vehicle readings.",
+  "m7759b8db2e8987f2": "Read Document",
+  "md0458ad2b30c2ad8": "Take your garage with you.",
+  "m12b213b4d948875d": "I have read and accept the BETA Terms",
+  "m692e0427af28cd76": "Licences of components",
+  "me29ac0ee9f3f4513": "Limit reached",
+  "m00ab738458423478": "Invalid support limit.",
+  "m748b2f81da70b6cf": "Use limit",
+  "m5bd57ae2b6c48a6b": "This BETA's limit",
+  "mf201592795a6b9f4": "Limit · {p0} h",
+  "@mf201592795a6b9f4": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8b19c05b0cfdfdb9": "Limit · {p0} {p1}",
+  "@m8b19c05b0cfdfdb9": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m3435f14ef4157db4": "Clear search",
+  "m76c8d66795ab0a62": "Local cleaning complete.",
+  "m523c4baf60755aa4": "List updated on {p0}.",
+  "@m523c4baf60755aa4": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m79926417b5ff1647": "Litres, kWh, costs and consumption by distance or hours.",
+  "mddaa4bb1b32c394f": "Liters, kWh, costs and consumptions per km or hours.",
+  "mdc99d54d9990e3c1": "Location",
+  "mea4b46770d260bca": "Place (optional)",
+  "mc2a67a5062208914": "Town or city",
+  "m6b5377dffb6ff547": "Location or postal code (optional)",
+  "mad6e131a928ad1f9": "Postal location · GEO API PT",
+  "m5c84182a382bd512": "Read and accept the terms of this edition before changing data.",
+  "mfaa2c5dbe4373c5b": "Read this edition's terms first.",
+  "m83f63224a915b090": "FEWER WORRIES ON YOUR JOURNEY",
+  "m8bd77514f2e76be3": "MPG (UK) means miles per imperial gallon (4.54609 litres). Fuel is recorded in litres. Electric vehicles use kWh/100 mi.",
+  "m7d6c87bfa5614957": "May",
+  "m6b146a94114c733e": "Keep insurance policies, certificates and other files linked to the vehicle.",
+  "m91b5fe2e557ba336": "Maintenance",
+  "m0928a319ad075114": "Invalid planned maintenance.",
+  "m2891bb82c543b5c8": "Maintenance",
+  "madc6195bb37b4564": "Upcoming maintenance",
+  "m9fd116020539f05c": "Maintenance highlights",
+  "md034ec7b6a6ecbd9": "Repeated planned maintenance.",
+  "m2b592fb29ef2b90e": "Planned maintenance: {p0}",
+  "@m2b592fb29ef2b90e": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mbe44e0b399efce69": "Make and model",
+  "m30bbb81c322879d6": "Book an inspection",
+  "ma558f80f76a630cd": "March",
+  "mdece22af731b540c": "Materials used",
+  "mc366907b6c110ce5": "Materials used (optional)",
+  "m6689136ddd9ff3ae": "Registration number",
+  "m1eae744ba8267b8f": "Registration number / ID",
+  "m5f745f197fbbf006": "Registration number / ID not set",
+  "m994650c3729983c0": "Registration number copied.",
+  "meaffb6306dc5b5cb": "Message",
+  "ma345cdae74ca38f8": "Message copied. You can send it to the support email.",
+  "m2e84121e39b2042b": "Message sent",
+  "ma404edd370a2d305": "Miles",
+  "m59b8960db4cefe7b": "Show when opening",
+  "m8c759deee7dbe06d": "Show password",
+  "m3c152265f5457ca4": "Motorcycle",
+  "m083f02a690a4301b": "Personal watercraft",
+  "m04f180888e4ab7fc": "Averages for cycles ending in the period. Charger or invoice kWh may include losses.",
+  "me7589659fae80e4c": "Metric · km and L/100 km",
+  "m4f85717b51420611": "Month",
+  "m70aed338083662f9": "Invoice no. (optional)",
+  "m54e1cb8a5924da54": "Registration no.",
+  "m7fe787e9cf82067b": "Serial / frame number",
+  "md428e5521c5e2010": "Hull number",
+  "m4e4420b1483733fa": "Frame number",
+  "mc1576d2511848c6d": "In the details of a vehicle supported by the lookup, open Inspection centres.",
+  "m5112cd1e792c06ac": "In the vehicle details, open Fuel and charging and tap the button to add a record.",
+  "m4ca45cb4275ef141": "In the vehicle details, open Calendar, choose a due date and confirm creating the event or opening Google Calendar.",
+  "m24df68c871f69532": "In the vehicle details, open Service history and choose New service record.",
+  "maa98375d22c584c4": "In the vehicle details, open Documents folder and choose Add document.",
+  "m87715e5dd07ac741": "In the vehicle details, use Update reading to update the distance or hours reading.",
+  "m52de04d084faa77d": "In the vehicle details, tap PDF report.",
+  "m508ce225c65686dc": "In the garage, open Backup and choose Export backup. Save the file somewhere you can find it again.",
+  "m7675c0896ac09115": "In the garage, open Notifications using the bell and review the reminders, time and available preferences.",
+  "m650e6036d70aca13": "In the garage, open Customise appearance using the palette to change colours, theme, text size, garage name and welcome image.",
+  "m2fe2a66e1784483f": "In the garage, tap a vehicle card to open Vehicle details.",
+  "mb41bb6221dcd77f8": "In the document folder: {p0}",
+  "@mb41bb6221dcd77f8": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m427355cf3e1800e3": "When you first open the app, read the BETA Terms and Privacy Policy. Android activation counting is optional.",
+  "m4c1cc10aa7be8c07": "On the page that opens, choose a centre and contact it to arrange a booking. If the page did not open, allow it in the browser or copy the address below.",
+  "mc6ff3559f08760fa": "No vehicle matches the search or filter.",
+  "me51532da0bf947f4": "In this public BETA you need online account and confirmation to change data. The test is scheduled until January 31, 2027. Then you can consult and export the data and manage or delete the account.",
+  "m5214540f173d3458": "In this BETA, the vehicles and attachments remain in the device or browser. Having an account does not sync the garage between devices yet; each profile has its local garage. To delete the account, open «My account» → «Delete account». This action also erases the garage of this profile on this device.",
+  "m25b7f5e79c0e76c5": "In Chrome you can configure and view the schedule. To receive reminders, also enable them in the app installed on Android or iOS.",
+  "m429a324363f5ce51": "On the destination device, choose the intended profile first. Open Backup and tap Choose backup.",
+  "m5bc9125715d30cbe": "Day to day",
+  "m027eedb18eeea32a": "On the welcome screen, open Sign in or create account. Previous guest data can be viewed and exported through View previous data.",
+  "m77a563b62f7147f8": "On the due date",
+  "m13030dd962f46308": "Name",
+  "m01bdb15620c4ec86": "Garage name",
+  "m00afc225c890fd65": "Document name",
+  "m7d0b58b4f191deea": "Name or registration number",
+  "mae87c0d96f19049f": "Notes (optional)",
+  "me9c967ca10632b65": "Notifications",
+  "mb34d5767768c41d0": "Notifications disabled",
+  "mc88add3b90bf6df7": "New service record",
+  "m67f7997477083bcc": "November",
+  "m3ab0d8ff1f6522a1": "New record",
+  "mbe5f8d29444cdcc3": "Do not remind",
+  "m92e0e0a6d8c2f811": "Not available",
+  "mb25088576f159479": "There are no centres on this list up to 50 km of that reference. Consult IMT or Google Maps search.",
+  "m46910e95e5cb5545": "No text detected. Complete the service record manually.",
+  "m01041f4de0a8630e": "Could not open the backup. Your current garage was kept.",
+  "m335fc389917391ee": "Could not open sharing. You can save the PDF and send it later.",
+  "m40c966311a2fea84": "Unable to open search.",
+  "m7e7df44e0cbdb663": "Could not open page. Try again or copy the address below to the browser.",
+  "m2fe81d784316a361": "Could not open this option. Try again.",
+  "m6b0fc2a9afc1a4a8": "Could not open the calendar. Try again.",
+  "mdb48c69ea7b40db1": "Could not open document.",
+  "mcbcb5f0711f1ea5f": "Could not open portal.",
+  "mdaba9ffc8941f028": "Could not open portal. Try again or copy the address below to the browser.",
+  "m8af5bbff924eb591": "Could not open or associate. The records have been kept.",
+  "md301169583422693": "Could not open calendar. Try the Google Calendar option or check the installed apps.",
+  "m0626cc659e92a4da": "Could not display the preview.",
+  "mdfd77ca1bce03f61": "Unable to associate. The records have been kept.",
+  "m406fc8ba768542a3": "Could not update session. Try again.",
+  "m450f3786c9d78d0a": "Unable to update the warnings on the phone. Your data is still stored. Try again.",
+  "me2fcb7a902a6af9e": "Could not load the support service configuration. Contact support.",
+  "mb123d1250390462b": "Unable to load garage.",
+  "m1e9f3bc836611243": "Could not complete data cleaning on this device. Try again.",
+  "m757481470b489026": "Could not finish the online cleanup. The account was kept; try again. Data already deleted will not be recreated.",
+  "m2b2efe67dbe8bd0f": "Unable to complete operation. Try again.",
+  "m76ac41ad8af35ff4": "Unable to complete. Check the permissions and try again.",
+  "md1448e4df357fbed": "Could not confirm online access. Check your connection and try again.",
+  "mcc2f067deda872bd": "Could not confirm sending. Try again or copy the text to contact support.",
+  "mb680524a3963c3d1": "Could not confirm sending. Try again or copy the text.",
+  "m733290b145759359": "Could not confirm sending. Try again.",
+  "m9831a807b1878b54": "Could not contact the service. Check your connection and whether your browser allows access to the service.",
+  "m8014bc202f3b6a30": "Could not copy garage. Previous data were maintained.",
+  "mbe348f9a35ec6bfc": "Could not copy. Select the address and copy manually.",
+  "mecb3a682238133a8": "Could not copy. Select text and copy manually.",
+  "mc9a518039770b78e": "Unable to create account.",
+  "m11968f45004cf78a": "The intervention could not be eliminated. Try again.",
+  "mdfb084c9501d7bdf": "Could not delete the document. Try again.",
+  "m9100dfd844bf51cf": "The vehicle could not be eliminated. Try again.",
+  "m2410ed479df9f650": "Could not delete. The previous expenditure was maintained.",
+  "m664abb01590d23a3": "Could not delete. The record's been kept.",
+  "m1768bc0477a9b4e0": "Unable to send. The message is still on the form.",
+  "m0abf7e6825c97ef8": "Unable to choose photo. Check the access to the photos and try again.",
+  "m784b1bb3574c0812": "Could not select the document. Try again.",
+  "m298e3262f27ddaf1": "Could not export copy. Try again.",
+  "m27cce1637301562c": "Could not generate report. Try again or choose a shorter period.",
+  "mbc8a316dd1b8c716": "Could not save choice. Try again.",
+  "mc1bf4f08bf080f47": "The intervention could not be kept. Previous data were maintained. Try again.",
+  "m03d689a7cc150cc8": "Could not save the preference. Try again.",
+  "m15867e56b7f98ca3": "Could not save PDF. You can try again.",
+  "m35df276f9abf07be": "Unable to save appearance. Try again.",
+  "mf27d4fdcfb127dbd": "Could not save the document. Previous data was kept. Try again.",
+  "m03b02395ad4d8864": "The vehicle could not be stored. Try again.",
+  "m96d64e022aa6425c": "Unable to store. The previous reading was maintained.",
+  "m1048661ac30460ab": "Could not save. The maintenance plan was kept.",
+  "mc311cfc32073cbdf": "Unable to store. Previous data were maintained.",
+  "m17567bc0882f15eb": "Unable to store. Try again.",
+  "md6d3ae3546c4fcfd": "Could not import or read the document automatically. You can try again or manually fill in the fields.",
+  "m4c95f12a60345c17": "Could not include {p0}. Check that vehicle's file before repeating the backup.",
+  "@m4c95f12a60345c17": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mbccf9199a6a06796": "Could not initialise accounts in this version. Copy the diagnostics and send them to support.",
+  "m004530533782183f": "Could not initialise notifications.",
+  "m945f631e08343464": "Unable to read previous acceptance. Confirm again to continue.",
+  "me2f78c630cf962c2": "Could not read copy. Choose a valid file.",
+  "mfdf198c5063d509c": "Could not read the current garage. You can restore a valid copy.",
+  "m34fa73230320012b": "Couldn't read the garage. The data has not been altered.",
+  "m248e931dae454da1": "Could not read the preference. Counting remains disabled.",
+  "md4ac5c4432f6ae94": "Could not read automatically. You can fill in the fields manually.",
+  "m2dda265fd7520b03": "Could not read this photograph. Try a smaller JPG, PNG or WebP image.",
+  "m3697cf92147e8efa": "Could not read this photograph. Try a JPG, PNG or WebP image.",
+  "m45e46c459afbc36a": "Could not read this image. Choose a photograph with up to 20 megapixels.",
+  "ma4e5881ab310e284": "Could not read the saved appearance. The default appearance is being used.",
+  "m1a1b687311e218de": "Could not read notices from this account. Try again.",
+  "maeb904e13d1a039f": "Unable to read garage deadlines. Previous warnings have not been changed.",
+  "m524f9d12250acabd": "Could not read a PDF page. You can save the document and fill in the intervention manually.",
+  "m8070ea390c849fc4": "Could not connect to the account service. You can continue as a guest and try later.",
+  "mf808df56f437e22b": "Could not connect to the account service. Check your connection and try again.",
+  "md439df7947f6f8e0": "Unable to connect to service. Check the Internet connection.",
+  "m0b3b778a260f44c7": "Could not find this postal code. You can search the location on Google Maps.",
+  "m7626c62d0fbaa0be": "Unable to prepare photo.",
+  "m0391d800e8b68df6": "Unable to prepare cleaning of this device. The account's been kept. Try again.",
+  "m9453965a1f303013": "Unable to prepare notifications. Check the app settings and try again.",
+  "m946c896393616da8": "Could not search centres in this area. Try again or use Google Maps search.",
+  "mece285c89c146329": "This photograph could not be reduced. Try another image.",
+  "mcbf6b75e3e597e67": "Unable to restore copy. The previous garage was maintained. Try again.",
+  "mf097f696544b8f56": "Unable to check guest garage.",
+  "m85f862a748c7ed2f": "Could not verify the security of this version. Try again or contact support.",
+  "m4cb20ec915ca860c": "No refuelling records have the same date and amount.",
+  "m1bb5f31169c335fc": "There are no additional expenses in this period.",
+  "m135f4d7ef19354b1": "There are no documents in this category.",
+  "m89d89cc48151b2ec": "No service records in this period.",
+  "mbd3961f1b1c19161": "There are no vehicles stored in this profile.",
+  "m570b348f5c2cf04c": "No energy or consumption units are mixed.",
+  "m14b41cc77f0261b7": "It is not possible to associate these records.",
+  "md2bc243fcfd28e6d": "O Meu Pendura · TriniSat Solutions",
+  "mfc62ac6f96f7c9da": "O Meu Pendura is an app by TriniSat Solutions, the company responsible for the project. Contact: o.meu.pendura@gmail.com.",
+  "m34267b4eb3ba128b": "O Meu Pendura is an app by TriniSat Solutions.",
+  "m16e6e84452d36eff": "O Meu Pendura — account diagnostics\nCode: {p0}\n{p1}",
+  "@m16e6e84452d36eff": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m784769d3fe6cf54e": "O Meu Pendura — {p0}\n\n{p1}\n\n{p2}Version: {p3}\nPlatform: {p4}",
+  "@m784769d3fe6cf54e": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      },
+      "p2": {
+        "type": "Object"
+      },
+      "p3": {
+        "type": "Object"
+      },
+      "p4": {
+        "type": "Object"
+      }
+    }
+  },
+  "m96f78233f7c573d5": "Account access and responses to requests are based on the service requested by the user. Abuse prevention and security rely on the legitimate interest in protecting the app and its users. Optional counting depends on your choice and can be withdrawn without losing other features. Photo, file and notification permissions are requested when you use the relevant feature. The local record of accepting the terms is not general authorisation for future purposes.",
+  "me834fd6313eaade8": "Cost and consumption will be recalculated.",
+  "mba0c9afe80086977": "The postal code uses an approximate point of the respective area. The distances are straight. If you specify a location or leave it blank, open the search on Google Maps, which uses the available location.",
+  "mf33fe81a0fd1dfc9": "Document not available.",
+  "mbe240541826e43bd": "The document exceeds the limit of 10 MB.",
+  "mb897f1d0b59befe8": "Your email is not confirmed yet. Open the link we sent you.",
+  "m2abd8a4451b46586": "The email or password is not correct.",
+  "mec941695d49d9bab": "The framework on the PC adapts to the window. The name and appearance of the garage are visual preferences; they do not change vehicle records.",
+  "m311702a44187277d": "Sending messages is not yet configured in this version of the app. Contact the support.",
+  "md58e9f7ba338003a": "Sending messages is not configured correctly. Contact the support.",
+  "m48aa492668cc30ca": "Sending messages requires Internet access. Support contact: o.meu.pendura@gmail.com. Do not include passwords in your message.",
+  "m09a7080e011a7c74": "The shipment wasn't authorized. Confirm the account, wait a minute and try again. You can copy the message to contact by email.",
+  "m398b08d709a9bfac": "Sending requires account and is subject to limits. You share the message, the technical identifier of the account, the email you specify, and the version and platform of the app with the support team.",
+  "me1e1bea231be19d0": "Closure is scheduled for the end of 31 January 2027, Lisbon time. Service configuration can suspend or extend the test. Without online authorisation, the app still allows viewing local data, reports, backup exports and account management or deletion. Ending the test does not automatically erase the garage. An update or later version may be needed to keep changing data.",
+  "m0f7148a449ddcf5b": "The chosen file is invalid.",
+  "md3a6619d02b89c57": "The document format does not match the file.",
+  "m6e3e89977743d907": "The document format is invalid.",
+  "m4b71a4d2c8656b08": "Battery level applies only to a reference charge.",
+  "m9c6cffaa16053c65": "The period of this BETA is over.",
+  "m1fa73ad892ceaac1": "Text recognition may fail or interpret data incorrectly. You can store the attachment and fill in the fields manually; the read support depends on the platform and document.",
+  "m265ad8f6e1d0fd5a": "The report provides a summary. To transfer and recover the complete garage with its attachments, use the backup.",
+  "mdcfad5c3a0b36b49": "BETA service is temporarily unavailable. Try again.",
+  "m847a6f56774999c8": "Support service is temporarily unavailable. Try it later.",
+  "mf011ae27809f52f9": "The account service is not yet available. You can continue as a guest.",
+  "m0a860f25e3fac891": "The account service is unavailable. You can continue as a guest and try later.",
+  "m6ca7ed43af25ab6a": "The postal code service is unavailable. Try later or search the location on Google Maps.",
+  "m8650a77c5c304ef9": "The service took too long to start. Open the app again and try again.",
+  "mc34912f00aba8cc6": "The service did not authorize access to BETA. Confirm the session and try again. If it persists, contact the support.",
+  "m62154e94a7bc518b": "The roofed garage icon at the top of the garage returns to the welcome screen. Saved dates help you track deadlines; always check them against the vehicle documents.",
+  "m7dd6aefe103b7c99": "The warning test is outside the BETA period.",
+  "m6e5310b1e997289f": "Your test notice's here. Your vehicles, always with you.",
+  "mc563344ccc6c0526": "Your travel companion.",
+  "m567dfce7b803cc7d": "Your travel companion.\nA TriniSat Solutions project.",
+  "m2e17aea523aa7958": "The source vehicle has changed. Select it again.",
+  "mb0edb54dd2466cf9": "The vehicle was copied to the garage of this account.",
+  "m40962b5bcaf9f605": "Thank you for helping improve O Meu Pendura. If you left an email, the team may reply using that address.",
+  "m6eb7368f0ce15539": "Notes",
+  "m7d9a5343755616fe": "Notes (optional)",
+  "m4d4ee733fd41ae1f": "An error occurred while sending the message. You can try again or copy the text to support.",
+  "m03c560651e383a96": "Hide password",
+  "md5ff14d761cf4af9": "Odometer",
+  "mf0ec3df83a6b5175": "Workshop",
+  "m67c0cd925e554797": "Workshop / provider (optional)",
+  "m8dda1bec5360f4b8": "Where are my vehicles and files kept?",
+  "m56bab7ac5aee374c": "Optional, only on APK Android distribution. The option does not interfere with the use of the garage.",
+  "m055235aa475a6099": "Optional. Sends a random installation ID and technical data linked to the account. You can remove this option in Privacy and preferences.",
+  "mce3e204238089599": "Opinion",
+  "mc283ccfbb70fbb60": "Option saved.",
+  "mc82db9943eb3f0aa": "Sharing options opened.",
+  "ma3a2803039fb4d2e": "Options for {p0}",
+  "@ma3a2803039fb4d2e": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mb6815fbbaa8c590c": "Order added",
+  "mad50139d0135524f": "Sort vehicles: {p0}",
+  "@mad50139d0135524f": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "me30ae4f4e4a73726": "Organize the documents",
+  "md97e9f61778b414f": "Distance/hour reminders appear in the app when you record readings. To receive a scheduled notification, also set a date in the maintenance plan.",
+  "m37687f37a9763d27": "Warnings per km/hour appear in the app when you log readings. To receive a scheduled notification, it also sets a date in the maintenance plan.",
+  "m16ccedc828e5eb9c": "Vehicle details, photos, documents, service records and expenses stay on this device or browser. In this edition they are neither sent to a cloud garage nor synchronised between devices. Using the same email on another device does not recover these files. Exported backups contain data and attachments and may be unencrypted: keep them somewhere protected. Removing the app or clearing the browser may delete local data.",
+  "m1972f516cb7b5138": "The files are local. Include them in a backup copy before switching devices, wiping the browser, or reinstalling the app.",
+  "m059eb9981b75a818": "Plans based only on distance/hours are tracked in the app. Add a date to create a calendar event.",
+  "ma0e8d4a9ce3b3b4a": "Plans only for km/hours are followed up on the app. Add a date to the plan to create an event in the calendar.",
+  "mfa3d15358b247253": "Inspection and insurance dates are those you saved for each vehicle. Set upcoming maintenance in Upcoming maintenance. Reminders whose date and time have already passed are not sent.",
+  "md19f15c0a1c2de38": "Due dates are added as all-day events. Check reminders in the calendar; app notifications still follow the bell settings.",
+  "mcb806bf181ef2ece": "The final prices and conditions will be released before launch. During this BETA, the limit of one vehicle is maintained.",
+  "mb485d0fb1851c9c4": "Support and activation records associated with the account are removed in the account deletion process. The total history and temporary records of abuse prevention are treated as explained in the policy. Requests for access or deletion:",
+  "m74238746dd527772": "Support and activation records of this edition linked to the account shall be deleted before eliminating access. The total history and temporary abuse prevention records follow the Privacy Policy. For old messages without account connection, contact o.meu.pendura@gmail.com. .",
+  "m95622c732bfe5143": "The remaining guest data will be kept and can be exported.",
+  "m30f4c45b85419da5": "The terms are presented on first use and acceptance is recorded locally with the version and date. A material change requires them to be presented again. Activation counting is a separate, optional choice. You can view and export previous data or manage an existing account without accepting a new edition of the terms. Portuguese law applies, without prejudice to mandatory rules and rights applicable to the user.",
+  "maca028320321e64b": "Your data is still on this device. You can consult them, export a backup, and manage or delete the account.",
+  "m5401a655ae9cecac": "Your vehicles and dates, in one place.",
+  "mc6dd4e98d88a4c2e": "Your vehicles, always with you.",
+  "m1b18e65b33d86e6b": "The vehicles and files in this account are stored on this device. Device synchronization is not yet available.",
+  "m5ad6cfea1e726ff7": "Vehicles, photos and documents added by users remain the property of their respective owners.",
+  "m1c5e345942df454c": "Vehicles, photos, invoices and other documents entered remain the property of their respective owners. Only enter data you have the right to use. Do not send passwords, identity documents or third-party data through the support form.",
+  "m1cc5fdf65650fd09": "Other expenses",
+  "m7c10b1802deae488": "Other",
+  "me36c6bbc7a1ddf9b": "Other fuel (litres)",
+  "mabd5386b418092d0": "Other",
+  "me4fa54f07ea97014": "October",
+  "m485ebd03a1341d74": "PDF, JPG or PNG · Up to 10 MB per file",
+  "m4539e4a9c8edf711": "Current password",
+  "m35745521dab3981f": "To estimate consumption, it records all the quantities between two references with increasing readings.",
+  "m0fe0295695c3bce4": "For {p0} vehicles, check recalls directly with the manufacturer or an authorised representative.",
+  "@m0fe0295695c3bce4": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m009c867e8fa4d5e6": "Share cancelled or not completed.",
+  "m4a08482211f8430a": "Share",
+  "mb295c88b90ba375b": "Step {p0} of {p1}",
+  "@mb295c88b90ba375b": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m62a435de19cefac5": "Documents folder",
+  "m5ccb1d74920cb2be": "Ask for help and share your opinion",
+  "m0f1fce6de5904cd7": "Understand how much you're spending on the vehicles and check the registered values.",
+  "m956f0a823a4ae13d": "Permission required on the mobile phone",
+  "m88246ce6f4ec61fc": "Allow calendar access in your iPhone settings and try again. You can also use Google Calendar.",
+  "m39ed86c3781345eb": "Customise and organise your garage",
+  "m704b1ea8abd1e4cc": "Customise appearance",
+  "m9d2b2bb804bd0ad4": "Period",
+  "mf02e26ddefdeced1": "Invalid period of expenditure.",
+  "m234f5a33fbb0843a": "Record period",
+  "m02bf2c7834801d96": "Record period: {p0}",
+  "@m02bf2c7834801d96": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m19e8f501c68c46ac": "Invalid period.",
+  "m78f40d5e500b8433": "Search this area on Google Maps",
+  "m9dcda4fffb30155a": "Planned",
+  "m943ab9a632a38728": "Plan maintenance",
+  "mefd6b181c4c367fc": "Plan your maintenance",
+  "m2ac9fa0bdb625b63": "Plan by date, distance or hours of use. When you combine a date with a usage limit, whichever comes first applies.",
+  "m19ce3bbbbfd4c117": "Maintenance plan",
+  "m1fa3843c72c2c6eb": "Free plan for 1 vehicle.",
+  "me4fca070c70f6c84": "Plans for the final version",
+  "ma0582240d40ac28c": "You can complete or correct the data later. Use a description you easily recognize, such as ‘BMW 318d’.",
+  "m62c1a16404482a5a": "You can copy them, with the photos and documents, into the empty garage of this account on this device. The guest garage is maintained.",
+  "m127e7ae93558e5a7": "You can request access, rectification, erasure, restriction, objection and portability where applicable. You can withdraw optional counting without affecting earlier lawful processing. Send requests to o.meu.pendura@gmail.com; we may ask only for the identity confirmation needed to protect the data. You can complain to Portugal's Comissão Nacional de Proteção de Dados at www.cnpd.pt.",
+  "m30913ac95568a8c5": "Privacy Policy",
+  "m8da7519ee29968f9": "By category",
+  "ma6c40fb690597051": "Not set",
+  "m0804d54f218e0125": "Per hours of use",
+  "m9e45e700c21c0c72": "Per month · {p0}",
+  "@m9e45e700c21c0c72": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mc5b443b994d769ba": "By distance",
+  "me271bfb3dcc7c566": "Not recorded",
+  "me90746405f6e4c8b": "Portugal · ACAP RECALL",
+  "med2b565a3dbbdf77": "Due",
+  "m2a0224f09dd8ac52": "Due date saved in O Meu Pendura for {p0}.{p1}\nCheck the details and reminders in your calendar.",
+  "@m2a0224f09dd8ac52": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "mb71d53c0ba38eb03": "Most urgent due date",
+  "m7b5a3c37ec6acbf3": "Overdue by {p0} {p1}",
+  "@m7b5a3c37ec6acbf3": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m15380ede39c43daa": "Vehicle due dates",
+  "m2c55d205bee9b841": "Do I need to create an account?",
+  "m4e763480b5940597": "Fill out the description.",
+  "m6e073edea9025340": "Fill in the make and model.",
+  "m9e9340780c5604c9": "Enter the date, description, reading, materials and cost, using the details available. You can attach a photo or PDF.",
+  "m0e4c2cd21799554b": "Fill in Make and model, choose the type and enter the registration number or ID, if applicable. The VIN/identification number is optional.",
+  "m7e5bebadb225405c": "Invalid notifications preferences.",
+  "md1c3cf4c90f323c9": "Invalid privacy preferences.",
+  "mde0497c4c4a93044": "Preferences saved. Check the reminder status above.",
+  "m294525653b6f63fe": "Prepare a PDF with the vehicle's service records, materials and readings.",
+  "m80261d5ed3366173": "Prepare a summary of the vehicle to consult, store or share.",
+  "m318f59b9332a7199": "Getting started",
+  "m8a09f60b05f64ce4": "Privacy",
+  "mac878e271c00e3d2": "Privacy and preferences",
+  "md3e2b60228f5f22f": "Problem",
+  "ma689c2902f513db8": "Find Centres",
+  "m26c5ecdc2da4bad0": "Find Inspection Centres",
+  "m14c90a487034a5ac": "Find nearby centres",
+  "me99970e4f6eb0a87": "Guide progress: step {p0} of {p1}",
+  "@me99970e4f6eb0a87": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m67f4c88b1fc7842b": "Protect the garage and transfer your data between the browser and the installed app.",
+  "m17bfe181b0b2ab52": "Schedule preview",
+  "m0b6bc9a4d8979b85": "Report preview",
+  "m67c2ada4eeb2664b": "Next inspection",
+  "m808253a1e3a2d2e7": "Next maintenance",
+  "m02724cb2d3cc57b9": "Upcoming maintenance by date, distance or hours.",
+  "md281992798258be4": "Next interventions by date, km or hours.",
+  "m992f13dc2995ea0b": "Next insurance expiry",
+  "mf786db58aa1df755": "Upcoming scheduled reminders",
+  "m842f039773aead6b": "Upcoming due dates",
+  "m895d80749a41b6e8": "Page {p0} of {p1}",
+  "@m895d80749a41b6e8": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m20e631bf19f270ea": "Quantity ({p0})",
+  "@m20e631bf19f270ea": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m5d06d284ba6d7478": "Delete \"{p0}\" from this vehicle's folder?",
+  "@m5d06d284ba6d7478": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m5bf5e323f1cbd794": "Delete \"{p0}\" and the attached document?",
+  "@m5bf5e323f1cbd794": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mb1709dd25013cfaf": "Delete {p0} from the garage?",
+  "@mb1709dd25013cfaf": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8c063ad3749f5ea0": "Delete “{p0}”? The summary will be recalculated.",
+  "@m8c063ad3749f5ea0": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m299f7a6275d1183e": "Do you want to schedule the inspection at a nearby center?",
+  "mf760cc0c08395ae7": "Remove “{p0}” and its reminders?",
+  "@mf760cc0c08395ae7": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m04d01b9b55483f2d": "Kilometres",
+  "me10f81b4f9272cf5": "Total distance for the service",
+  "m906b3f576ddcc223": "VEHICLE REPORT",
+  "m9bc0366cba90e75f": "Receive reminders without opening the app. Scheduling follows your phone's time zone and may vary slightly depending on the system.",
+  "mba847dd035119da0": "Receive reminders of the deadlines you follow in the app and prepare events in your calendar.",
+  "m40f1b05c2bf02240": "Recover Access",
+  "m85a71d889df1ee25": "Resend confirmation email",
+  "mce1ea4923b8e982a": "Invoice reference",
+  "m6e0c90174d72cf63": "Reference · {p0} {p1}",
+  "@m6e0c90174d72cf63": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m155f68930e08d99d": "Record fuel and charging",
+  "m8826a2196388a2a3": "Record the current hours to assess this limit.",
+  "mb11643b0ddd905e1": "Keep recording subsequent operations to track consumption. If any records are missing, use the option to start a new sequence.",
+  "m03553541c07d9761": "Registers the expenditure here: the summary of expenses is updated automatically.",
+  "m5001b740c8337ee8": "Record the current distance reading to assess this limit.",
+  "mf8fa3e49f705d86e": "Add a service record or import an invoice as a photo or PDF.",
+  "m0227276660bfdbaf": "Recorded on {p0}",
+  "@m0227276660bfdbaf": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m76329d8690516a11": "Recorded on {p0}",
+  "@m76329d8690516a11": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mc557d6572d12b009": "Record refuelling or charging",
+  "mda1f59b109edffda": "Record expense",
+  "mf4b04e7c4d739614": "Record copied.",
+  "md400d6864e537418": "From Fuel and charging. The cost is counted only once.",
+  "m9a4ede198104ae0d": "Invalid cleaning log.",
+  "m265b67b27b74413e": "Invalid vehicle registration.",
+  "m6c5a15bd6e84d1d4": "Partial fill-up",
+  "md24c7df87046410b": "Period records",
+  "m06391ba86e1ba349": "United Kingdom · miles and MPG (UK)",
+  "md73e9b81abd361f5": "PDF Report",
+  "mb393f9199ddab426": "Report based on the records entered in the app.",
+  "md436d0e28002351d": "Vehicle report",
+  "m3fc8936e64c443a5": "Vehicle report - O Meu Pendura",
+  "maaca1dae4e495559": "Vehicle report - {p0}",
+  "@maaca1dae4e495559": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m03e691c9e4928bf6": "Report saved at the chosen location.",
+  "m069d51881e318ea6": "Report ready. You can preview the PDF before you store it.",
+  "m095db3ec1bd820dc": "Remove date · {p0}",
+  "@m095db3ec1bd820dc": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m09bad2032f539b90": "Remove Document",
+  "m05a1cdd8da80966d": "Remove photo",
+  "md3f99257eb91e4be": "Restore initial appearance",
+  "m7831c5ce2881298e": "Incomplete deletion response.",
+  "me6bc4697797546db": "Incomplete response.",
+  "mce3b5841ca69b4e6": "Invalid response.",
+  "m02dfa24e33e3f4e8": "Restore this backup",
+  "mb5bfe118780c9b62": "Restore a backup",
+  "m3bafc158dbe24dbb": "Expense summary",
+  "m70df633400c158f6": "Invalid service record.",
+  "m6cac2a4c69a0d5c9": "Review the period and totals. Service records with costs and energy records also appear in the relevant summaries.",
+  "m2c0d557df1c97d2f": "Pink",
+  "m1c7c8a714a858c7b": "If you create an account, confirm your email using the link you receive. You can request a new link in your account area.",
+  "m90c7ba539eae31bb": "If an account with that email exists, you will receive a link to choose a new password.",
+  "m7dbaf42320e166ea": "If you change the date in the app, you also update the event in the calendar. Back to add can create repeated events.",
+  "m91eb0f23332c108a": "If the vehicle does not appear, check with the manufacturer. The information may not yet be available on the portal.",
+  "mc018e1b32d0af4b4": "If you denied permission, allow notifications for O Meu Pendura in your phone settings and tap Update reminders.",
+  "m1a87b30adfad1d0d": "If you have the VIN/identification number, save it in the vehicle details and use Check recalls to open the external service.",
+  "mb80a058ef8176b37": "If a cost is already included in a service or refuelling record, do not add it again as another expense. Totals reflect only the amounts you enter.",
+  "m157ec85f934ce3cd": "If you use Read document, review and correct the suggested details before choosing Save service record.",
+  "md9c5129fa7905bdb": "Next",
+  "m39c09230efb74719": "Insurance",
+  "mc7898c30eb701b1a": "Insurance until",
+  "ma1e27bdfd24ff710": "Insurance until {p0}",
+  "@ma1e27bdfd24ff710": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mbd2b4eb9c22e0a9d": "Insurance date not set",
+  "m3ee7665931672627": "Insurance · {p0}",
+  "@m3ee7665931672627": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m7ea4b1a43607af0f": "Insurance",
+  "mcde0a5422336386f": "Select the file, identify it and indicate the data or validity that makes sense.",
+  "mfd7a7da6551e272e": "Select the vehicle.",
+  "m8578201e9c7f7c3c": "No limit of use",
+  "mb981c2da08208fb4": "Portugal service. With a full Portuguese postcode, view centres from this list by distance from the area. Use a centre's contact details or page to request a booking. Only the centre confirms the appointment.",
+  "m759a52837d2ed80e": "Services and reminders",
+  "mb861df628b38ee68": "Access to the account and the garage of this account in this device will be deleted: vehicles, records, photographs, documents and warning preferences.",
+  "m792a12d50cfb4cdc": "September",
+  "mc004160342cdac74": "System",
+  "mb31b3250ee5a801e": "About O Meu Pendura",
+  "m82717984daeb44b8": "Subscription for fleet management, with multiple vehicles and drivers. The limits and conditions will be announced.",
+  "m6ae36639c8c0e03a": "Replace the current garage?",
+  "mebb0ddbc07af4430": "Replace Document",
+  "m5f46568fedb3c1c8": "Replace and Restore",
+  "m43173fe98b6816e3": "Replace file",
+  "m282aefc7391c039e": "Replace photo",
+  "m7a74260708cb4d56": "Suggestion",
+  "m54ce6e95775aca8d": "The next 60 reminders are scheduled. {p0} later reminders will be updated the next time you open the app.",
+  "@m54ce6e95775aca8d": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mfefba967c7db5334": "Firebase Authentication, Cloud Firestore and Firebase Hosting are used. When configured for the distributed edition, Firebase App Check and its verification provider help validate legitimate requests. These services may process IP addresses, technical identifiers and operational logs under their privacy documentation and processing terms. We do not use this edition for personalised advertising and have not added Firebase Analytics. Providers may process data outside the European Economic Area under Google's applicable contractual mechanisms. See firebase.google.com/support/privacy for information about services, subprocessors and transfers.",
+  "mbb5c3de7588c0511": "RECORDED TOTAL",
+  "mc71ba106306ad9c5": "Do you have an idea, a question, or did you find a problem? Tell us.",
+  "mda4d2d303c5eaf28": "You have {p0} {p1} as a guest.",
+  "@mda4d2d303c5eaf28": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "ma51145951ba071f7": "Try to read again",
+  "m04fc2495c99d39e6": "Try again",
+  "m56650fa7a1b3861d": "Sign out",
+  "m57dbcd6391c8c1a4": "Terms",
+  "m86c0b1b01ae92c2c": "BETA Terms",
+  "mbc7a72bb8c5c9030": "BETA TESTER V1 Terms",
+  "m0bbc55026c866553": "Terms, personal data and optional activation counting.",
+  "m661f883a93514455": "Test a reminder in 1 minute",
+  "mfe08280ccb837d1f": "Test scheduled. You can close the app and wait. The system may delay the warning.",
+  "mc990db1907c3ca55": "Larger Text",
+  "m9258993b232bcf84": "Text recognized in the document",
+  "mf6abb910696da425": "Invalid document type.",
+  "m182fd8c7452d24a4": "Type of energy",
+  "mc677d1ec372bd987": "Invalid energy type.",
+  "m1072cdf971248859": "Vehicle type (optional)",
+  "mac3e2a7c769494a0": "Type of vehicle invalid.",
+  "m175c619a42456fbb": "Type to set",
+  "m207d669cf1d530bb": "Type · {p0}",
+  "@m207d669cf1d530bb": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mf00c491e6a354255": "Tap Generate PDF, check it through View PDF and use Save or Share, depending on device support.",
+  "m631ea6d492085b7b": "Tap a month to view its records.",
+  "m1459742683da86d2": "All categories",
+  "m072514c314292567": "All energies",
+  "m5726e7a9f396a8c2": "Full history",
+  "mb58fdea9ce57847d": "All rights reserved on the original contents of the project. Third party components shall maintain their licences.",
+  "m067ff0b5ea48ded4": "All types",
+  "m9de084fa02b4644d": "All vehicles",
+  "m278334a8207bbf9d": "Total in {p0}",
+  "@m278334a8207bbf9d": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m43c526de40211086": "Recorded total",
+  "mf2fc3bd1bb3e058e": "Work to be carried out",
+  "md90c4db9681856b9": "Work done",
+  "mae671a1b1f3094bd": "Work done (optional)",
+  "m7472d26dbee7f517": "Work done, materials and invoices.",
+  "mda36a3f7e79028bd": "Backup download started. Check the file in your browser's downloads folder.",
+  "m19403e5d702466a9": "PDF download started. Check the file in your browser's downloads folder.",
+  "mc85bf06acc16620b": "Electric scooter",
+  "mb219644b85bd2ff3": "All in one place.",
+  "mb786157285394cf7": "Everything that moves you.",
+  "m49ff006a21d51655": "All about the vehicle",
+  "me36edd9bbc106120": "Invalid UID.",
+  "m9a2d8b8023a43e41": "Exceeded by {p0} {p1}",
+  "@m9a2d8b8023a43e41": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m0fd6d06d091d90bb": "A car, a motorcycle, a boat or a scooter. There's room for everything that comes with you.",
+  "m1778a31cae91b81a": "Reliable consumption requires consistent readings and quantities. There may not yet be enough data to calculate the first average.",
+  "m52e7a0b7d34da35e": "A practical guide, step by step, to start.",
+  "m540564c72a96cc1f": "A little more comfort in reading.",
+  "mb1e91af082def5bd": "Unit",
+  "m99473d28b5a7d337": "Reading unit",
+  "ma20b60373fad51b2": "Distance and consumption units",
+  "mc791888e9095d915": "Use up to 2000 characters.",
+  "m7dfaef78daa78d96": "Use the refuelling form.",
+  "m5c0367a1bc731c04": "Use at least 8 characters.",
+  "mbcec368a3bc52cc6": "Uses a name up to 60 characters.",
+  "m5612923fdd42cd3a": "Use Record expense to add an expense with a date, category, description and amount.",
+  "m3e3809a998cf12eb": "Use as reference load",
+  "m4f96b56eca3881bf": "Use recovered photo from previous selection",
+  "m731cd2ca242a59d0": "Usage",
+  "ma44c6b940ae4cb66": "VIN / chassis no.",
+  "mbe472f2209f546b6": "You are about to delete account {p0}.",
+  "@mbe472f2209f546b6": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "maa3b553962b191fc": "Expiry date (optional)",
+  "m1d9febea39c276c4": "Document expiry",
+  "mfdd55ae442098418": "Invalid document expiry date.",
+  "m39ecf46a62a84bf3": "Insurance expiry",
+  "m01dfc799544afb6a": "Expired on {p0}",
+  "@m01dfc799544afb6a": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "md1981e466fb0ef93": "Invalid service cost.",
+  "mb4bf8b36e63982d0": "Amount in euros",
+  "m8ef106fd787da463": "Total amount in euros (optional)",
+  "m65f45d9512402e5a": "Total value indicated by the vehicle.",
+  "m6503970476799d22": "Service costs and additional expenses.",
+  "m63366456649e7dac": "Invalid usage values.",
+  "m57c8511277bd9495": "View PDF",
+  "m42bef322e32cb936": "View document",
+  "mce3441e2ff87f64b": "View details",
+  "me1c092384c683b90": "View on map",
+  "maf571e1d7a5e7c94": "View route",
+  "m2fcef7dd8d791a4d": "View plan",
+  "mf03a6615a51cd093": "Check the message fields.",
+  "m565b0e5daab5120c": "Verify online access",
+  "m396d81183f623f78": "Vehicle",
+  "m2521d6ea5ca82b86": "Invalid vehicle.",
+  "m69e1e3f373a6a06c": "Vehicles in the current garage: {p0}",
+  "@m69e1e3f373a6a06c": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m4c1b33c7148b750c": "Vehicles: {p0}",
+  "@m4c1b33c7148b750c": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m94ccf31a1fdfb1d1": "Violet",
+  "md011a61986a3911f": "Return to the report to save the PDF or try to open it again.",
+  "mb20965bd49d4a51a": "Back to welcome screen",
+  "mf8a38889a0e3dc97": "Return to report",
+  "m59bc9966947d6fc2": "Valid until {p0}",
+  "@m59bc9966947d6fc2": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m27f9ee5fd6de5368": "Quickly see the next deadlines and find the functions of each vehicle.",
+  "m4750e370fa821e1c": "Web · {p0}",
+  "@m4750e370fa821e1c": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "md8647c1477d835e2": "[apoio] {p0}",
+  "@md8647c1477d835e2": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mb4dc2e2e8f988fe6": "the photograph of {p0}",
+  "@mb4dc2e2e8f988fe6": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m4dbc0c88758e0b83": "dd/mm/yyyy · Check that this is the service date.",
+  "mee2bd6e4ab52b533": "service due soon",
+  "mdf776d2f94681d8d": "service due",
+  "m31147982b6d25561": "planned service",
+  "mddaabd76b92a1eca": "service without a cost this year",
+  "meb04d0717a37af41": "service without a recorded cost",
+  "m3634bb47ab2fdcd7": "service without a recorded cost; not included",
+  "m938104ddc2e684c3": "services due soon",
+  "m9a61d6df1a16a7e9": "services due",
+  "m183dd69e7ba6be18": "planned services",
+  "m33f254df9147a87c": "services without a cost this year",
+  "mb181011cfb40be07": "services without a recorded cost",
+  "m9ddeee94813f5c1d": "services without a recorded cost; not included",
+  "mce77e5f15e584704": "kWh of charger or invoice · up to three decimal places",
+  "me7785298110b9720": "the document \"{p0}\"",
+  "@me7785298110b9720": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "ma03760e870d4115d": "saved vehicle",
+  "mb756c97ad011af4b": "saved vehicles",
+  "m74345ecbad55ea52": "{p0}\nInsurance expiry date.",
+  "@m74345ecbad55ea52": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mce67de7723f4fd2b": "{p0}\nPlanned maintenance: {p1}.",
+  "@mce67de7723f4fd2b": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8f77d1ac4f9a1a27": "{p0}\nInspection due date entered in the garage.",
+  "@m8f77d1ac4f9a1a27": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m75ccaf55d6b81e11": "{p0} (optional)",
+  "@m75ccaf55d6b81e11": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m02ed467c8c8fd6f0": "{p0} ({p1}) · BETA TESTER V1",
+  "@m02ed467c8c8fd6f0": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m6f8ea73c86c0c9c2": "{p0} Your data is still on this device. You can consult them, export a backup, and manage or delete the account.",
+  "@m6f8ea73c86c0c9c2": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "ma97cf5aaeed32ad1": "{p0} scheduled reminders",
+  "@ma97cf5aaeed32ad1": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m9741b065c24fa47a": "{p0} as the crow flies",
+  "@m9741b065c24fa47a": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m0bf59771c6cebb65": "{p0} inspections to track",
+  "@m0bf59771c6cebb65": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m56055ebf3f7997e5": "{p0} records",
+  "@m56055ebf3f7997e5": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m2078718f9ba15282": "{p0} records in the chosen period.",
+  "@m2078718f9ba15282": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m7e40f39469d33c0b": "{p0} vehicles",
+  "@m7e40f39469d33c0b": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mbfef3f5824a0c157": "{p0} vehicles copied to the garage of this account.",
+  "@mbfef3f5824a0c157": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m164f25e85064a523": "{p0} {p1} before",
+  "@m164f25e85064a523": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "mb514e1c8d34c91c1": "{p0} {p1} in the period",
+  "@mb514e1c8d34c91c1": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "mdf274fbbf3388537": "{p0}  {p1} in total.",
+  "@mdf274fbbf3388537": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "mebef2782c04049b5": "{p0} {p1}. View details in O Meu Pendura.",
+  "@mebef2782c04049b5": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m17150f655319a35a": "{p0}  {p1}; the total may not reflect all costs.",
+  "@m17150f655319a35a": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "maeed9b3fda1078ce": "{p0} · BETA TESTER V1",
+  "@maeed9b3fda1078ce": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mf1a8e533c3cdbed5": "{p0} · Full day",
+  "@mf1a8e533c3cdbed5": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m5d7dbc81f30d5ab6": "{p0} · Free",
+  "@m5d7dbc81f30d5ab6": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "ma0ab51abd9528ca2": "© 2026 TriniSat Solutions · O Meu Pendura",
+  "m932916b1c8aec2cd": "© OpenStreetMap contributors · ODbL",
+  "m73431e60ad3cfbcd": "Made for you",
+  "m9233e46871260f68": "Amber",
+  "m2eb3dbf089632530": "A personal, non-exclusive licence is granted to use the official edition during the test. App distribution does not transfer rights to the project's original code or content. Selling the BETA, distributing modified versions as official, or using the project's identity to impersonate its responsible party is not authorised. Use the official distribution channel to invite other testers. Applicable legal permissions and exceptions and third-party component licences remain in force.",
+  "mc6422f92779c5cd6": "It's today.",
+  "m776f116ef975fb88": "Is it the same expense?",
+  "mace01f7e5ecf48c9": "Last reading · {p0} h",
+  "@mace01f7e5ecf48c9": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "ma29dac3a52dbf6ab": "Last reading · {p0}  {p1}",
+  "@ma29dac3a52dbf6ab": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m22f37d128bfb9970": "Last read: {p0}  {p1}",
+  "@m22f37d128bfb9970": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "mcb9005cad92d461f": "Last readings",
+  "ma6190614dff5ff38": "“{p0}” will be added to the service history with today's date and the latest saved readings. Update the reading before completing it if needed. This plan's reminders will be removed.",
+  "@ma6190614dff5ff38": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mf48ec83f1a9b5ced": "“{p0}” · {p1}. Choose the refuelling record matching this older expense. The expense will be removed and the refuelling record kept. This cost will no longer be counted twice.",
+  "@mf48ec83f1a9b5ced": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "md896e16f8f777712": "Idioma / Language",
+  "m45b529bb8631c321": "By miles",
+  "m65cab02c7acb82ff": "Preview",
+  "m856357e433d9ce68": "service record",
+  "m4ca195d5c0882b30": "service records",
+  "m8113518b17b94ec8": "Password"
+}

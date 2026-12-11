@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "367389983216",
+    "project_id": "o-meu-pendura",
+    "storage_bucket": "o-meu-pendura.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:367389983216:android:f3bee8819d18eb7befdd35",
+        "android_client_info": {
+          "package_name": "com.example.o_meu_pendura"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANultFE5JS_NzJYuBNod7XTE93gdJ6EKM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,62 @@
+workflows:
+  pendura-ios-beta:
+    name: O Meu Pendura BETA iOS
+    instance_type: mac_mini_m2
+    environment:
+      flutter: 3.47.9
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Validar Firebase e executar os testes Flutter
+        script: |
+          set -eu
+          python3 - <<'PY'
+          import plistlib
+          from pathlib import Path
+
+          arquivo = Path('ios/Runner/GoogleService-Info.plist')
+          if not arquivo.is_file():
+              raise SystemExit('Coloca o GoogleService-Info.plist do Firebase em ios/Runner/.')
+          with arquivo.open('rb') as entrada:
+              firebase = plistlib.load(entrada)
+          if (firebase.get('PROJECT_ID'), firebase.get('BUNDLE_ID')) != (
+              'o-meu-pendura', 'pt.trinisatsolutions.omeupendura',
+          ):
+              raise SystemExit('O ficheiro Firebase tem de corresponder ao projeto o-meu-pendura e ao Bundle ID pt.trinisatsolutions.omeupendura.')
+          if not all(firebase.get(chave) for chave in ('GOOGLE_APP_ID', 'API_KEY', 'GCM_SENDER_ID')):
+              raise SystemExit('O ficheiro Firebase iOS está incompleto.')
+          PY
+          flutter pub get
+          dart run tool/preparar_contas.dart --web
+          flutter analyze
+          flutter test
+      - name: Compilar a BETA para um iPhone físico
+        script: |
+          set -eu
+          flutter build ios --release --no-codesign \
+            --build-name=1.0.0 \
+            --build-number="$PROJECT_BUILD_NUMBER" \
+            --dart-define="PENDURA_APP_CHECK=${PENDURA_APP_CHECK:-false}"
+      - name: Preparar o IPA para assinatura no Windows
+        script: |
+          set -eu
+          pendura_app="$PWD/build/ios/iphoneos/Runner.app"
+          pendura_saida="$PWD/build/ios/ipa"
+          pendura_ipa="o_meu_pendura_BETA_TESTER_V1_ios.ipa"
+          if [ ! -f "$pendura_app/Info.plist" ] || [ ! -f "$pendura_app/GoogleService-Info.plist" ]; then
+            echo 'A compilação tem de incluir o Runner.app com o ficheiro Firebase iOS.'
+            exit 1
+          fi
+          pendura_temporario=$(mktemp -d)
+          trap 'rm -rf "$pendura_temporario"' EXIT
+          mkdir "$pendura_temporario/Payload"
+          cp -Rp "$pendura_app" "$pendura_temporario/Payload/Runner.app"
+          (
+            cd "$pendura_temporario"
+            zip -qry "$pendura_ipa" Payload
+            unzip -tq "$pendura_ipa"
+          )
+          mkdir -p "$pendura_saida"
+          mv "$pendura_temporario/$pendura_ipa" "$pendura_saida/$pendura_ipa"
+    artifacts:
+      - build/ios/ipa/o_meu_pendura_BETA_TESTER_V1_ios.ipa

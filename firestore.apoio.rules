@@ -1,0 +1,153 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function contaBeta() {
+      return request.auth != null
+        && request.auth.token.firebase.sign_in_provider == 'password';
+    }
+    function betaAberta() {
+      let caminho = /databases/$(database)/documents/beta_config/publica;
+      return contaBeta() && exists(caminho)
+        && get(caminho).data.ativa == true
+        && get(caminho).data.fimExclusivo is timestamp
+        && request.time < get(caminho).data.fimExclusivo;
+    }
+    match /beta_config/publica {
+      allow get: if contaBeta();
+      allow list, create, update, delete: if false;
+    }
+    // Não criar estes documentos: uma leitura autorizada de um documento
+    // ausente também devolve readTime, sem armazenar autorizações ou UIDs.
+    match /beta_acesso/{uid} {
+      allow get: if betaAberta() && request.auth.uid == uid;
+      allow list, create, update, delete: if false;
+    }
+    function dono(dados) {
+      return contaBeta() && dados.utilizadorId == request.auth.uid;
+    }
+    function apoioAberto() {
+      let config = /databases/$(database)/documents/beta_config/publica;
+      return contaBeta() && exists(config)
+        && get(config).data.fimExclusivo is timestamp
+        && request.time < get(config).data.fimExclusivo + duration.value(90, 'd');
+    }
+    match /beta_instalacoes/{id} {
+      allow create: if betaAberta() && id.matches('^[a-f0-9]{32}$')
+        && request.resource.data.keys().hasOnly([
+          'versao', 'compilacao', 'plataforma', 'criadaEm', 'utilizadorId', 'edicao'
+        ])
+        && request.resource.data.edicao == 'BETATESTER_V1'
+        && dono(request.resource.data)
+        && request.resource.data.versao is string
+        && request.resource.data.versao.size() <= 64
+        && request.resource.data.compilacao is string
+        && request.resource.data.compilacao.size() <= 64
+        && request.resource.data.plataforma == 'Android'
+        && request.resource.data.criadaEm == request.time
+        && getAfter(/databases/$(database)/documents/beta_estatisticas/tester_v1).data.ultimaInstalacao == id
+        && getAfter(/databases/$(database)/documents/beta_estatisticas/tester_v1).data.atualizadoEm == request.time;
+      allow get: if contaBeta() && (
+        !exists(/databases/$(database)/documents/beta_instalacoes/$(id)) || dono(resource.data));
+      allow list: if dono(resource.data);
+      allow delete: if dono(resource.data) && (
+        !exists(/databases/$(database)/documents/beta_estatisticas/tester_v1)
+        || !get(/databases/$(database)/documents/beta_estatisticas/tester_v1).data.keys().hasAny(['ultimaInstalacao'])
+        || get(/databases/$(database)/documents/beta_estatisticas/tester_v1).data.ultimaInstalacao != id
+        || !getAfter(/databases/$(database)/documents/beta_estatisticas/tester_v1).data.keys().hasAny(['ultimaInstalacao'])
+      );
+      allow update: if false;
+    }
+    match /beta_estatisticas/{edicao} {
+      function limparIdentificadorProprio() {
+        let instalacao = /databases/$(database)/documents/beta_instalacoes/$(resource.data.ultimaInstalacao);
+        return edicao == 'tester_v1' && contaBeta()
+          && dono(get(instalacao).data) && !existsAfter(instalacao)
+          && request.resource.data.keys().hasOnly(['total', 'atualizadoEm'])
+          && request.resource.data.total == resource.data.total
+          && request.resource.data.atualizadoEm == resource.data.atualizadoEm;
+      }
+      function registoNovo() {
+        let id = request.resource.data.ultimaInstalacao;
+        let instalacao = /databases/$(database)/documents/beta_instalacoes/$(id);
+        return edicao == 'tester_v1' && betaAberta()
+          && request.resource.data.keys().hasOnly(['total', 'ultimaInstalacao', 'atualizadoEm'])
+          && request.resource.data.total is int
+          && id is string && id.matches('^[a-f0-9]{32}$')
+          && request.resource.data.atualizadoEm == request.time
+          && !exists(instalacao)
+          && getAfter(instalacao).data.criadaEm == request.time
+          && getAfter(instalacao).data.edicao == 'BETATESTER_V1'
+          && dono(getAfter(instalacao).data);
+      }
+      allow create: if registoNovo() && request.resource.data.total == 1;
+      allow update: if (registoNovo() && resource.data.total is int
+        && request.resource.data.total == resource.data.total + 1)
+        || limparIdentificadorProprio();
+      allow read, delete: if false;
+    }
+    match /apoio_limites/{uid} {
+      function quotaValida() {
+        let d = request.resource.data;
+        let mensagem = /databases/$(database)/documents/apoio_mensagens/$(d.ultimaMensagem);
+        return contaBeta() && request.auth.uid == uid && apoioAberto()
+          && d.keys().hasAll(['edicao', 'total', 'ultimoEnvio', 'inicioPeriodo', 'ultimaMensagem'])
+          && d.keys().hasOnly(['edicao', 'total', 'ultimoEnvio', 'inicioPeriodo', 'ultimaMensagem'])
+          && d.edicao == 'BETATESTER_V1'
+          && d.total is int && d.total >= 1 && d.total <= 5
+          && d.ultimaMensagem is string && d.ultimaMensagem.matches('^[A-Za-z0-9]{20}$')
+          && d.ultimoEnvio == request.time && d.inicioPeriodo is timestamp
+          && !exists(mensagem)
+          && getAfter(mensagem).data.utilizadorId == uid
+          && getAfter(mensagem).data.criadoEm == request.time
+          && getAfter(mensagem).data.edicao == 'BETATESTER_V1';
+      }
+      allow get: if contaBeta() && request.auth.uid == uid;
+      allow create: if quotaValida()
+        && request.resource.data.total == 1
+        && request.resource.data.inicioPeriodo == request.time;
+      allow update: if quotaValida()
+        && request.time >= resource.data.ultimoEnvio + duration.value(1, 'm')
+        && (
+          (request.time >= resource.data.inicioPeriodo + duration.value(1, 'h')
+            && request.resource.data.inicioPeriodo == request.time
+            && request.resource.data.total == 1)
+          || (request.time < resource.data.inicioPeriodo + duration.value(1, 'h')
+            && request.resource.data.inicioPeriodo == resource.data.inicioPeriodo
+            && request.resource.data.total == resource.data.total + 1)
+        );
+      // Não permitir apagar a quota e reiniciar o limite na mesma conta.
+      allow list, delete: if false;
+    }
+    match /apoio_mensagens/{id} {
+      allow create: if apoioAberto() && id.matches('^[A-Za-z0-9]{20}$')
+        && request.resource.data.keys().hasAll([
+          'categoria', 'mensagem', 'email', 'versao', 'compilacao', 'plataforma',
+          'criadoEm', 'utilizadorId', 'edicao'
+        ])
+        && request.resource.data.keys().hasOnly([
+          'categoria', 'mensagem', 'email', 'versao', 'compilacao', 'plataforma',
+          'criadoEm', 'utilizadorId', 'edicao'
+        ])
+        && dono(request.resource.data)
+        && request.resource.data.edicao == 'BETATESTER_V1'
+        && request.resource.data.categoria in ['duvida', 'sugestao', 'problema', 'opiniao']
+        && request.resource.data.mensagem is string
+        && request.resource.data.mensagem.size() >= 10
+        && request.resource.data.mensagem.size() <= 2000
+        && request.resource.data.email is string
+        && request.resource.data.email.size() <= 254
+        && (request.resource.data.email == ''
+          || request.resource.data.email.matches('^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$'))
+        && request.resource.data.versao is string && request.resource.data.versao.size() <= 64
+        && request.resource.data.compilacao is string && request.resource.data.compilacao.size() <= 64
+        && request.resource.data.plataforma is string && request.resource.data.plataforma.size() <= 64
+        && request.resource.data.criadoEm == request.time
+        && getAfter(/databases/$(database)/documents/apoio_limites/$(request.auth.uid)).data.ultimaMensagem == id
+        && getAfter(/databases/$(database)/documents/apoio_limites/$(request.auth.uid)).data.ultimoEnvio == request.time;
+      allow get: if contaBeta() && (
+        !exists(/databases/$(database)/documents/apoio_mensagens/$(id)) || dono(resource.data));
+      allow list, delete: if dono(resource.data);
+      allow update: if false;
+    }
+  }
+}

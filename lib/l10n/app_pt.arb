@@ -1,0 +1,2137 @@
+{
+  "@@locale": "pt",
+  "mc67cf7ca98602384": "\n\nEsta cópia está vazia. O restauro deixará a garagem sem veículos.",
+  "m103079e0ed9dfed0": "\nIdentificação: {p0}.",
+  "@m103079e0ed9dfed0": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mde7a53913559fda1": " ({p0} veículos)",
+  "@mde7a53913559fda1": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "md3432b6189735ca4": " · Total registado: {p0}",
+  "@md3432b6189735ca4": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mee2c358065644603": " · registado em {p0}",
+  "@mee2c358065644603": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8aa21d5e72543984": "# {p0}\n\nVersão: betatester-v1-2026-12-01\n\nAtualizado em 1 de dezembro de 2026.\n\n{p1}",
+  "@m8aa21d5e72543984": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m035368a242f37253": "1 de dezembro de 2026",
+  "ma0408f89c4ed463c": "1 inspeção a acompanhar",
+  "m24b183617d2b5e3d": "1 veículo",
+  "mb6e900b15f23161c": "1. Projeto e contacto",
+  "m60c291e9e515dcc2": "1. Responsável e contacto",
+  "maff288ff224319ae": "10. Alterações e informações complementares",
+  "m0123992687783310": "2. Finalidade e acesso ao teste",
+  "m578eb7212520b351": "2. Garagem e ficheiros locais",
+  "m6bf7751cb3abe049": "3. Conta e confirmação de acesso",
+  "me5b689f9849d0db9": "3. Duração, suspensão e dados no fecho",
+  "m39df410073a798be": "4. Licença e utilização permitida",
+  "mf1c5af4acc49a424": "4. Mensagens de apoio e prevenção de abuso",
+  "mc098718a7949e8a5": "5. Contagem opcional de ativações Android",
+  "mc69e682882bf2be0": "5. Lembretes, falhas e cópias de segurança",
+  "m6d010518efd96d25": "6. Conteúdos do utilizador",
+  "mee529d01e69047f2": "6. Segurança, serviços Google e comunicações",
+  "mce04c100fde58e48": "7. Fundamentos e permissões",
+  "m7d6bd39f3e5a4685": "7. Opiniões e sugestões",
+  "ma59088cbc646f1ee": "8. Aceitação e alterações",
+  "m48f75a8861a0511c": "8. Conservação e eliminação",
+  "me82837481a49065f": "9. Direitos e reclamação",
+  "mb1b624c158118e80": "A BETA ainda não foi configurada no servidor. Contacta o suporte.",
+  "m5e287a4c59844f4f": "A BETA está temporariamente suspensa.",
+  "m1a389686ad5c6a8c": "A Política de Privacidade explica o tratamento dos dados.",
+  "mf6ed609b6092b6e2": "A app é uma ferramenta de apoio à organização. Confirma os prazos oficiais de inspeção, seguro e manutenção e mantém os dados atualizados. As notificações dependem das permissões, plataforma e definições do aparelho; podem não ser entregues. A versão de teste pode conter falhas. Exporta regularmente uma cópia e conserva os documentos originais. Estas informações não excluem direitos nem responsabilidades que a lei não permita afastar.",
+  "mc7db0c8fd5f9b5e5": "A aproximar-se",
+  "m0040b4eb483db2b0": "A carregar a garagem",
+  "m1c72b166db40f6b0": "A configuração da BETA está incompleta. Contacta o suporte.",
+  "m79bba1fae4311fe4": "A configuração das contas desta versão está incompleta. Contacta o suporte.",
+  "m5eea53c6f86821b9": "A confirmar o acesso à BETA…",
+  "mea33721ce9f7f5a6": "A conta usa Firebase Authentication, fornecido pela Google, para tratar o nome indicado, email, identificador da conta e autenticação. A app não conserva a palavra-passe em texto simples. A confirmação da BETA envia o identificador da conta ao serviço e consulta a hora e configuração do servidor. Estes tratamentos são necessários para prestar o acesso solicitado e proteger o serviço.",
+  "m3fdd881185127a51": "A conta é opcional. Podes utilizar a tua garagem como convidado.",
+  "md794035accd55e85": "A contagem Android é opcional. Escolhe em Privacidade e preferências.",
+  "mf796071fe7a472c3": "A contagem de ativações Android é opcional e está desligada por defeito. Se aceitares, enviamos um ID aleatório da instalação, a versão, a plataforma e a data, ligados ao identificador técnico da conta. Podes retirar a opção em Privacidade e preferências. Não recolhemos identificadores do hardware.",
+  "ma870e92bf3014919": "A contagem está desligada por defeito e só é enviada se escolheres participar. Nas versões Android de distribuição, é criado um identificador aleatório de instalação e registados a versão, compilação, plataforma, data do servidor e identificador técnico da conta que autoriza o primeiro registo. Não recolhemos IMEI, número de telefone ou identificadores do hardware para esta contagem. O registo é pseudónimo, não é apresentado como completamente anónimo, e ajuda a estimar a adesão ao teste. Reinstalar, limpar dados ou recuperar uma cópia do sistema pode alterar o resultado. A Web e execuções Android em debug não entram nesta contagem. Podes retirar esta opção em Privacidade e preferências; isso impede novos envios. Os registos ligados à conta podem ser apagados ao eliminá-la ou mediante pedido ao contacto de privacidade. O total histórico agregado pode ser mantido sem os registos individuais.",
+  "mcfd520eac60bbd39": "A copiar a garagem…",
+  "m9e3112b2ed69e1c1": "A cópia contém dados ou ficheiros inválidos ou incompletos. A garagem atual foi mantida.",
+  "m68613a84a920228b": "A cópia está incompleta ou foi alterada. Escolhe outro ficheiro.",
+  "m5dd9a635307a7499": "A cópia ultrapassa o limite de 50 MB.",
+  "m7137b827af01ccf6": "A data e a hora do registo não podem ser futuras.",
+  "mb92b0f7fd4afe05f": "A data e a utilização podem ser combinadas. Os valores são definidos por ti, de acordo com o plano de manutenção do fabricante.",
+  "md1946a70b6cb04ba": "A data inicial deve ser anterior ou igual à data final.",
+  "m00fa181920508424": "A eliminar…",
+  "ma90f748f9ae91b47": "A entidade responsável pelo tratamento dos dados pessoais na aplicação O Meu Pendura é a empresa TriniSat Solutions. Para questões de privacidade ou exercício de direitos, contacta o.meu.pendura@gmail.com. A gestão operacional e o apoio são assegurados pela equipa da empresa.",
+  "m8fce7e9719fc0443": "A enviar…",
+  "md934f047d69d2d1c": "A escolha das unidades é independente do idioma. No perfil britânico, os abastecimentos são registados em litros. Os valores monetários mantêm-se em euros.",
+  "m85175dfeaa56e070": "A garagem atual{p0} será substituída pela cópia \"{p1}\" ({p2} veículos). Os registos e ficheiros atuais serão substituídos pelos da cópia.{p3}",
+  "@m85175dfeaa56e070": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      },
+      "p2": {
+        "type": "Object"
+      },
+      "p3": {
+        "type": "Object"
+      }
+    }
+  },
+  "m4d097f8148ba456f": "A garagem de convidado e as outras contas são independentes. Os ficheiros originais da galeria, as cópias de segurança, os ficheiros exportados e os dados locais noutros aparelhos continuam nesses locais.",
+  "m03ca30078d47e99f": "A garagem desta conta já tem veículos.",
+  "mdc91156b81e6e41d": "A garagem local mantém-se até a removeres ou eliminares os dados desse perfil neste aparelho. A conta mantém-se até pedires a sua eliminação. As mensagens de apoio, registos individuais de ativação e registos técnicos de frequência da BETA são revistos e eliminados até 90 dias após o encerramento efetivo desta BETA, salvo obrigação legal de conservação ou necessidade documentada de defesa de direitos num caso concreto. Esta revisão é efetuada pelo responsável, através de ferramentas privadas de manutenção. A eliminação da conta apaga os registos de apoio e ativação associados pelo identificador desta edição; os registos técnicos de frequência seguem o prazo de segurança indicado. Cópias exportadas, dados locais noutros aparelhos e mensagens enviadas diretamente por email têm de ser considerados separadamente. Os fornecedores podem conservar cópias técnicas pelos prazos de eliminação documentados por eles. Registos antigos não associados à conta podem exigir pedido ao contacto de privacidade.",
+  "m8b3969a9ba885a23": "A guardar o ficheiro…",
+  "mdf34c6783917f4e4": "A guardar…",
+  "m3f3e344428f04347": "A leitura atual não pode ter uma data futura.",
+  "mc7de0e229df25d43": "A ler o documento… A primeira leitura pode demorar mais tempo.",
+  "m4934c0a1b5bf0e54": "A ligação demorou demasiado. O envio ainda não foi confirmado. Tenta novamente.",
+  "mf8b120ee40895f6a": "A limpar…",
+  "m9cc2d73743997051": "A limpeza de dados neste aparelho ficou pendente. Tenta novamente.",
+  "m499846239c5bb550": "A localizar o código postal…",
+  "m3fa506674d42bf85": "A localização do código postal demorou demasiado. Tenta novamente ou pesquisa a localidade no Google Maps.",
+  "mf9a4b60c5512f494": "A minha conta",
+  "m6b0f2bfa1cdd1ea1": "A minha garagem",
+  "mfb69f294bb2b3511": "A política está disponível antes da criação da conta e em Ajuda e informações. Uma alteração material é apresentada novamente. Não introduzas dados reais de terceiros desnecessários para o teste. As sugestões relativas à app não são usadas para enviar publicidade.",
+  "m0c5ed08c340492d8": "A preparar a cópia…",
+  "md18a94bedf2f1cb0": "A preparar a tua garagem",
+  "m694c3c6e0bebd6db": "A preparar o relatório",
+  "md16950f64e38823b": "A preparar os documentos da BETA",
+  "me7d293a8d9b5cbe6": "A resposta do serviço da BETA é inválida. Tenta novamente ou contacta o suporte.",
+  "m147e871c433a45de": "A restaurar veículos e ficheiros…",
+  "m395145d51f0a5f2d": "A sessão expirou. Volta a entrar na tua conta.",
+  "m37a1af02dbe1b1ff": "A sessão foi alterada.",
+  "m0019f83763c49bd8": "A sessão foi alterada. Entra novamente.",
+  "mdd78379bdbc0e00f": "A sessão foi alterada. Volta a abrir as notificações.",
+  "m543f414fe2ba835b": "A sessão mudou. A conta não foi eliminada.",
+  "m342d8248456016f3": "A sessão mudou. Entra novamente antes de enviar.",
+  "m9f8e7e3ec28bf67f": "A sessão mudou. Volta a abrir A minha conta.",
+  "m710b2efe2ac04ddf": "A sessão mudou. Volta a entrar na tua conta.",
+  "m60b1daa2e6476b04": "A tua garagem está vazia",
+  "m47cbe793ec04c539": "A tua garagem · Consulta",
+  "m821dad3d8584794b": "A tua garagem, à tua maneira. Experimenta e aplica quando estiver como gostas.",
+  "ma6f744be0c7b9d7f": "A verificar a cópia…",
+  "m11351ab0adedb151": "Abastecimento",
+  "m7990d2648e7ee45b": "Abastecimento / carregamento",
+  "maa1556fef302cfe8": "Abastecimento ou carregamento inválido.",
+  "m9556cb78a77088a6": "Abastecimentos e cargas",
+  "maa14938e569920a8": "Abastecimentos e carregamentos",
+  "m3c29aa9e1dfbe6ad": "Abastecimentos/carregamentos repetidos.",
+  "m7d0309e6d7d4c866": "Abre A minha conta e escolhe Eliminar conta. Lê o que será apagado, introduz a palavra-passe atual e confirma. A conta e a garagem desse perfil neste aparelho são eliminadas. As cópias exportadas, os dados locais noutros aparelhos e a garagem de convidado são independentes.",
+  "mcd838a8ff8abe579": "Abre Notificações na garagem e escolhe os avisos que queres ativar. As notificações locais dependem do suporte e das permissões do aparelho; não estão disponíveis na versão Web atual.",
+  "m06d3e282307586d6": "Abre a ligação no email que te enviámos e confirma abaixo.",
+  "m410cc09340b3192b": "Abre as despesas na ficha do veículo ou «Resumo de despesas» na garagem para a vista geral.",
+  "m525d4945d91546a6": "Abre o balão de ajuda no ecrã de entrada ou na garagem. Também podes voltar a este guia em «Como usar a app».",
+  "ma36f546ea04b2d6e": "Abre o evento, escolhe o calendário e confirma. No telemóvel podes usar os calendários das contas configuradas. A opção Google Calendário abre o site e pode pedir que inicies sessão.",
+  "mcb7a18e00549ca95": "Abre os abastecimentos na ficha do veículo.",
+  "m4a1a333a7c606087": "Abre «Plano de manutenção», escolhe «Planear manutenção» e indica a tarefa e os limites aplicáveis.",
+  "mbe5fe00c10800c86": "Abril",
+  "mbf763df73110274f": "Abrir",
+  "mcab8fe1167ab7412": "Abrir no Google Calendário",
+  "m0961b66ff81cbf85": "Abrir portal da ACAP",
+  "me5ee0c5068fcd452": "Acede à pesquisa de centros de inspeção e à consulta externa de recalls.",
+  "m7e9199d426d35abd": "Acesso à BETA confirmado.",
+  "m71e736ea27714556": "Acompanha as despesas",
+  "m4a74c4be4b458bc6": "Acompanha combustível ou energia, custos e consumos por quilómetros ou horas.",
+  "mdea41444768bf28f": "Acompanha tarefas futuras por data, quilómetros ou horas de utilização.",
+  "m9a53fd24ebf8c04a": "Adapta a apresentação ao teu gosto e encontra os veículos mais facilmente.",
+  "m65fa90bd5214acd4": "Adiciona a primeira viatura",
+  "m82d923afa318f4e7": "Adiciona o VIN ou a matrícula em Editar para preparar a consulta.",
+  "md2a962489ea1b268": "Adiciona um veículo à garagem para começar a registar despesas.",
+  "m31b5aedd20135421": "Adicionar ao calendário",
+  "m0840ce6bc61c9ec1": "Adicionar documento",
+  "md3468be704018d2f": "Adicionar fotografia",
+  "mf3cbb252b514cc06": "Adicionar veículo",
+  "m06173c2c6ba88083": "Adição ao calendário cancelada.",
+  "m6fe1427c1c2f23c3": "Agosto",
+  "md4403d4f03eac6d7": "Aguarda um minuto antes de enviar outra mensagem.",
+  "me089b907605719f8": "Ainda não há despesas registadas neste período.",
+  "m3e684a9b5da5290b": "Ainda não há documentos nesta pasta.",
+  "m7696715ea9786249": "Ainda não há intervenções guardadas.",
+  "m4bfb7c07b5fb0d17": "Ainda não há leituras registadas.",
+  "m7cae47b39692a618": "Ainda não há manutenções planeadas.",
+  "m902efc5ea4f2c149": "Ainda não há prazos para adicionar. Define as datas de inspeção e seguro em Editar, ou planeia uma manutenção em Manutenções a realizar.",
+  "mbf1ff3bdc92ae3b1": "Ainda não há registos neste período. Usa + para começar.",
+  "m0e46a4dd4e75ee56": "Ainda não há uma leitura registada.",
+  "m904640d28b3593a3": "Ainda não tenho conta",
+  "mdaad2d37e1a3a44e": "Ajuda e informações",
+  "m0bb787704f0ba7b8": "Ajuda rápida",
+  "m41a396bcead10e0e": "Ajuda, opiniões e informações",
+  "m6307cc7fa10fffea": "Ajudar a medir as ativações Android",
+  "mbdd3b36ce61768ff": "Alterar fotografia",
+  "m60cf8de1ba680035": "Amanhã",
+  "me6b262e775e3aff6": "Ano",
+  "m7d3d40efb33b222c": "Ano completo",
+  "ma41e35ee399d75b0": "Antecedência inválida.",
+  "md97f1097b8f366a6": "Anterior",
+  "m282e7afa7fb5bb78": "Antes de começar",
+  "m323d570c9601008e": "Antes de continuar, podes voltar à garagem e exportar uma cópia de segurança.",
+  "mf1313f594870fe0e": "Ao alterar as opções, gera um novo PDF antes de o guardar.",
+  "m9e2769b54221b3d7": "Ao enviar o formulário, são transmitidos o assunto, mensagem, email de resposta opcional, versão, compilação e plataforma, com a data do servidor e o identificador da conta que faz o envio. Estes dados servem para responder ao pedido e corrigir problemas. O envio requer autenticação e está sujeito a limites no servidor. Um registo técnico de frequência, associado ao identificador da conta, ajuda a impedir envios automáticos e pode ser conservado temporariamente após a eliminação da conta para esta finalidade de segurança. Se não conseguires entrar, podes copiar a mensagem e contactar por email.",
+  "m530d235766680ddb": "Aos {p0} {p1}",
+  "@m530d235766680ddb": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m0a477a3cb979660e": "Apenas consulta e exportação.",
+  "m4bb45d9e67b94468": "Apenas nas categorias com avisos ativados.",
+  "m4ac3b3110330fd22": "Aplicar",
+  "mee59f1c4232b3a5d": "Apólices, comprovativos de inspeção e outros documentos, sempre à mão.",
+  "m2d3e26c11aa8e1c9": "Apólices, comprovativos e outros ficheiros.",
+  "m45b74fd24dc0b867": "As contas ainda não estão configuradas para esta plataforma nesta versão.",
+  "m45dccb50e171c41b": "As fotografias e documentos ultrapassam o limite de 32 MB por cópia.",
+  "m9390e46524d75814": "As intervenções com valor no histórico já entram no resumo. Regista aqui apenas despesas ainda não incluídas no histórico.",
+  "me28ade401a5f3726": "As intervenções e os registos de energia já estão discriminados e são somados uma única vez no resumo.",
+  "meeec2fd8c96f0c7c": "As médias usam ciclos terminados no período, com todos os registos entre níveis equivalentes. Na eletricidade, usa os kWh do carregador ou da fatura; podem incluir perdas de carregamento. Sem duas referências comparáveis, o consumo fica por calcular.",
+  "m841a7f70909f1392": "As notificações ainda não estão disponíveis.",
+  "m21b8410f85622347": "As notificações locais não estão disponíveis na versão Web atual. No telemóvel, dependem do suporte, permissões e funcionamento em segundo plano do sistema. Os eventos no calendário são uma ação separada.",
+  "m5c2060e3ae19f6ec": "As palavras-passe não coincidem.",
+  "ma806f1df938cfeca": "As sugestões enviadas podem orientar melhorias da app. O envio não garante implementação, remuneração ou direitos sobre versões futuras, nem transfere a propriedade de conteúdos protegidos do remetente. Este teste público não é um acordo de confidencialidade.",
+  "md6c1b653a6229572": "Aspeto inválido.",
+  "m5e8204224348677e": "Assunto",
+  "m18032eb5f1804a1e": "Atingiste o limite de 1 veículo desta versão de teste público. Na versão final haverá a possibilidade de adicionar mais veículos, consoante o plano.",
+  "mdc09d487f64e0f78": "Atingiste o limite de 200 planos por veículo. Conclui ou elimina um plano para acrescentar outro.",
+  "mecf9130e8ace21ab": "Atingiste o limite de cinco mensagens por hora. Tenta mais tarde.",
+  "m837d846c9885c58f": "Atingiste o limite de despesas. Elimina ou corrige registos antes de acrescentar novos.",
+  "m56eb2fc5c2194472": "Atingiste o limite de registos deste veículo.",
+  "m4be380281291755d": "Ativa as notificações e concede a permissão do aparelho quando for pedida. Usa a opção de teste se estiver disponível.",
+  "m61cd2a1feeec7a22": "Ativa avisos e usa o calendário",
+  "md08c3e1e2b50c756": "Ativa primeiro as notificações neste telemóvel.",
+  "m0352b48df3dceb64": "Ativar notificações",
+  "m3b8497934aacb9d0": "Atrelado",
+  "m58720bfb6d10523b": "Atualiza a leitura antes de concluir uma tarefa. Os avisos por utilização dependem dos quilómetros ou horas que registares.",
+  "m3a712b64c58162fd": "Atualiza a leitura para avaliar a manutenção",
+  "m55be793592805b9c": "Atualiza a leitura para avaliar a utilização.",
+  "mb13ce961d1686d4f": "Atualiza as leituras para rever os avisos por distância/horas na app. As notificações no telemóvel e os eventos do calendário usam apenas as datas que definires. A antecedência por data é escolhida no sino da garagem.",
+  "m0f95dcd93197a317": "Atualiza as leituras para rever os avisos por km/horas na app. As notificações no telemóvel e os eventos do calendário usam apenas as datas que definires. A antecedência por data é escolhida no sino da garagem.",
+  "m5b0ee793e7cc64ae": "Atualizado em 01/12/2026 · betatester-v1-2026-12-01",
+  "mb5c52a47c828c48c": "Atualizado em {p0}",
+  "@mb5c52a47c828c48c": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m6ac774e60ec3a424": "Atualizar avisos",
+  "m8087266b908c9688": "Atualizar leitura",
+  "mb42470fabfa5de90": "Atualizar também a leitura atual da ficha",
+  "m7b1ce431f2fad019": "Até 10 centros desta lista, ordenados por distância em linha reta, num raio de 50 km. A distância por estrada pode ser diferente. A lista pode não incluir todos os centros. Confirma os dados e a disponibilidade com o centro.",
+  "m92ee02f206500a1f": "Até {p0}",
+  "@m92ee02f206500a1f": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "md6f0c5d184d3bb99": "Autocaravana",
+  "maae8508a344e687f": "Automóvel",
+  "mcd605230cdd35116": "Avisar na app a {p0} h do limite.",
+  "@mcd605230cdd35116": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m60313c4029082082": "Avisar na app a {p0} {p1} do limite.",
+  "@m60313c4029082082": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "ma5403228a2578ff5": "Avisar na app quantos {p0} antes?",
+  "@ma5403228a2578ff5": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8794f5213db4e2a2": "Avisar também no próprio dia",
+  "mebfff5efd357e202": "Avisos por atualizar",
+  "m5bdda331cf92266c": "Azul",
+  "m9a20840b8cafeaef": "Ação indisponível.",
+  "m865e6d4de665d73b": "BETA TEST · Versão em testes",
+  "m1384084a8fd5e5ae": "BETA pública: 1 veículo e conta obrigatória. Prevista até 31 de janeiro de 2027. O acesso é confirmado online. Após o fecho, podes consultar e exportar os dados e eliminar a conta.",
+  "md31f04f7be536272": "Barco",
+  "m139ee195ded0accf": "Bateria no fim (%)",
+  "m310df1cc3c323472": "Bem-vindo de volta",
+  "mff4b12b8ebfa5b78": "Bem-vindo à BETA TESTER V1",
+  "mb2214032eac5bcc5": "Bicicleta",
+  "m439ade69fdcd320a": "Calendário",
+  "m6590232d6099a12f": "Calendário aberto. Escolhe o calendário e confirma o evento para o guardar.",
+  "m2409f0b7f5a0f059": "Campos não suportados.",
+  "mc111e0ab9ddb1dfb": "Cancelar",
+  "m506850d770656585": "Carga de referência · {p0}%",
+  "@m506850d770656585": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m75529be86bd69b8a": "Carregamento",
+  "m5966b0ce8b7e106c": "Categoria",
+  "m9277fdac77ce53f6": "Categoria de despesa inválida.",
+  "maf4f207c1bb5d4bc": "Centros de inspeção",
+  "m7bf3cb0c4d8d4ed8": "Ciclo: {p0}",
+  "@m7bf3cb0c4d8d4ed8": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "me76a7545a19fafb1": "Citadino",
+  "m21f72c3cc4b91c3c": "Claro",
+  "m87aa511ecb97cfb0": "Com três ou mais veículos, usa os controlos de pesquisa, tipo e ordenação da garagem. Com um ou dois, esses controlos ficam ocultos para simplificar o ecrã.",
+  "mbf2a6339d160bf4c": "Combustível",
+  "md9976ea9eb1896d8": "Combustível / carregamento",
+  "m05e5a605350398f5": "Combustível e carregamentos usam o mesmo registo que a secção de abastecimentos. Os custos de energia e das intervenções entram uma única vez.",
+  "me063f09b2249fb3e": "Comercial",
+  "meb47ad77642edfcf": "Como elimino a minha conta?",
+  "ma7e1e9e05b21757c": "Como funcionam os avisos?",
+  "m8668efc7aea89b1b": "Como passo a garagem de convidado para a conta?",
+  "m0f3dd09413b74640": "Como podemos ajudar?",
+  "m01c9a738a6b2a785": "Como recupero a palavra-passe?",
+  "m720da562b3e5309b": "Como usar a app",
+  "m12dcc11e0b94dd35": "Completar abastecimento",
+  "m25e1d5bfdcd543a6": "Completar registo",
+  "md5f7c5749b4d5eaf": "Compreendo que a eliminação é definitiva.",
+  "m0a60c4f202524962": "Comunicar um problema",
+  "m13e7b0545de40ba4": "Concluir",
+  "mf8a8fdb935270f50": "Concluir guia",
+  "md48f3d0d3f13d0d1": "Concluir limpeza local",
+  "m8d3232bf0739cf5d": "Concluir manutenção?",
+  "m5733188fdb2a203f": "Confere o resumo antes de «Restaurar esta cópia». A restauração substitui a garagem do perfil ativo; a app pede confirmação.",
+  "m0d080b9ed916cad5": "Configuração neste navegador",
+  "me51495db86936fc3": "Confirma a correção da leitura anterior.",
+  "m85694548ae4259c4": "Confirma com o centro a disponibilidade para o teu veículo. Também podes consultar os centros na página do IMT.",
+  "m4f19cf0564b054ef": "Confirma em «Aplicar» para guardar as preferências. Podes escolher se o ecrã de entrada aparece ao abrir a app.",
+  "m2a758a6771a21856": "Confirma o teu email",
+  "mbe351bd0db6e2ef8": "Confirma os dados com a fatura. A leitura automática pode conter erros.",
+  "m560b66da4dcabede": "Confirma os dados sugeridos antes de guardar. Os campos que já estavam preenchidos foram mantidos.",
+  "m81b4b67ff82787ec": "Confirmar",
+  "m7461bf16f4140817": "Confirmar email da conta",
+  "m3e54e46855344675": "Confirmar palavra-passe",
+  "mf0839243231af0b2": "Confirmo que estou a corrigir uma leitura anterior superior.",
+  "m44e4cefab0e9ac82": "Conhece a ficha e os prazos",
+  "mcad4cbf26c2e9b72": "Conserva um registo do que foi feito, quando, a que leitura e com que custo.",
+  "m2b767efabce853ce": "Consulta dos dados anteriores guardados como convidado.",
+  "m482939ca34115638": "Consulta dos dados guardados nesta conta.",
+  "mdb2fa365ac6e673a": "Consulta dos dados guardados nesta conta. Lê os termos para participar na nova edição.",
+  "m25d0295e21ed6350": "Consulta o resultado no site da ACAP. Se o separador não abriu, permite a abertura no navegador ou copia o endereço abaixo.",
+  "m92ecf3a839c418cd": "Consulta os próximos prazos e usa «Editar veículo», no lápis, para corrigir dados, seguro ou inspeção.",
+  "m4df8d20ee2b10c0b": "Consulta para veículos rodoviários em Portugal. A cobertura depende da marca e do tipo de veículo.",
+  "m0762ca560816d6d8": "Consultar centros no IMT",
+  "m79d134ff62050b61": "Consultar dados anteriores",
+  "m197cad5b0780749c": "Consultar licenças dos componentes",
+  "mf9dc6e4c2b0c425a": "Consultar ou exportar dados anteriores",
+  "m205311ce7d006ab9": "Consultar recalls",
+  "mca156ac3c196215b": "Consumo médio",
+  "ma529fbd73ebeac10": "Consumo por calcular. São necessárias duas referências com leituras crescentes: depósitos cheios ou cargas terminadas no mesmo nível de bateria. Completa os litros/kWh e os quilómetros ou horas dos registos.",
+  "m3908ef470e20e25a": "Consumos estimados",
+  "m4d07517575be58d9": "Conta",
+  "ma03be8b34becede3": "Conta criada. Enviámos um email de confirmação.",
+  "me58d88663cc04acc": "Conta criada. Podes reenviar o email de confirmação em A minha conta.",
+  "m5125a4ea2b5c0562": "Conta eliminada. A garagem desta conta neste aparelho foi apagada.",
+  "mff544ddca17a42b1": "Conta eliminada. A limpeza dos dados neste aparelho ficou pendente. Usa Concluir limpeza local para tentar novamente.",
+  "mda1792e2cf38df54": "Conta obrigatória · BETA prevista até 31/01/2027.",
+  "m1e15faf1eb31fca7": "Conta-nos o que gostaste e o que podemos melhorar.",
+  "m16609ef43bdbb403": "Contacto de suporte",
+  "m8d344c70092b61a6": "Contador",
+  "mc879c7aace553bc9": "Contagem desativada. Não serão enviados novos registos. Para apagar registos anteriores, elimina a conta ou contacta o suporte.",
+  "m5cb388b2d10f4099": "Conteúdo inválido.",
+  "mbef5d7d74b5442a7": "Continua para indicar litros ou kWh e a leitura do veículo. O registo fica em Abastecimentos e carregamentos e o custo entra aqui uma única vez.",
+  "mb8cb6f8bec0b7189": "Continuar",
+  "m539f5ac9cc26cb20": "Continuar como convidado",
+  "mf0d215edd73d52fc": "Convidado · Free",
+  "m36b84725f9306000": "Coordenadas em falta.",
+  "m82e5377a08883b24": "Coordenadas inválidas.",
+  "m0069448b5cd562d1": "Copia o VIN ou a matrícula, abre o portal e cola o valor no respetivo campo. A pesquisa e o resultado são apresentados no site da ACAP.",
+  "m3e3d40fc08984d1b": "Copiar diagnóstico",
+  "m741394fea02612e5": "Copiar email",
+  "ma1d19ca361bff73e": "Copiar endereço",
+  "mf2e69b61c9d99cef": "Copiar garagem de convidado",
+  "m6a307584de725e57": "Copiar identificação",
+  "me26223254ae340ff": "Copiar mensagem",
+  "m855fda47b6c84f41": "Copiar {p0}",
+  "@m855fda47b6c84f41": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mab25552d3a3b4f6e": "Cor principal",
+  "md27ca6c0dabe676d": "Coral",
+  "m3272b8239dfd43fd": "Cria a conta ou entra com o teu email e palavra-passe. Depois da confirmação online, entra na garagem.",
+  "m3b965c0d351da75b": "Cria a tua conta",
+  "m8720cd9165278e3d": "Cria um relatório PDF",
+  "m8171cde1b06cfe59": "Cria uma ficha para reunir os dados, prazos e registos de cada veículo.",
+  "m24c9b9cc8c52408c": "Criada em {p0}",
+  "@m24c9b9cc8c52408c": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mb03ff67468a31d76": "Criar conta",
+  "mb5de93228645eb26": "Criar uma cópia",
+  "ma89018cf3c50abf6": "Custo no período",
+  "me8b0f3a991731951": "Custo total (€)",
+  "mcdd265f6f2a46b65": "Código postal incoerente.",
+  "m30669e83e276774f": "Código postal não encontrado. Confirma os sete dígitos ou pesquisa a localidade no Google Maps.",
+  "mda88945674a284dd": "Código: {p0}",
+  "@mda88945674a284dd": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m17e0fb38acd18cd6": "Cópia de segurança",
+  "m37b6520b722bc40c": "Cópia exportada. Confirma o ficheiro no local escolhido ou na pasta de transferências.",
+  "m8af44ee12f23b556": "Da mais recente para a mais antiga.",
+  "m430819203f28b356": "Dados anteriores",
+  "mc26f27e8edd88c2a": "Dados atuais",
+  "m6a69ad6416c0cbb4": "Dados da despesa inválidos.",
+  "m8cd2b987ff1ca899": "Dados da manutenção planeada inválidos.",
+  "mc8966ef8d0f6cc00": "Dados de revisão inválidos.",
+  "m81768850e14c149c": "Dados do abastecimento ou carregamento inválidos.",
+  "ma68f13c30887fd95": "Dados do veículo inválidos.",
+  "m7cd732a2354467e5": "Dados inválidos.",
+  "me5e429bcc9c2e4a4": "Data",
+  "m8236ed988c1bd80d": "Data da despesa",
+  "me677c18f497260a4": "Data da intervenção",
+  "m7fe40e05b987c741": "Data da leitura inválida.",
+  "m54fd8df994ad6743": "Data da manutenção",
+  "mdb0b669acf97679d": "Data de inspeção ultrapassada há 1 dia",
+  "m1285b7ced6eaafca": "Data de inspeção ultrapassada há {p0} dias",
+  "@m1285b7ced6eaafca": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m454e1401bb997558": "Data de revisão inválida.",
+  "m3e88f35d0b85f2f6": "Data do servidor inválida.",
+  "ma293c7ef42d7e2cd": "Data final",
+  "m2c38c11abd51edab": "Data inicial",
+  "m6a7f9cc846017472": "Data inválida.",
+  "m5642845714ad5985": "Data · {p0}",
+  "@m5642845714ad5985": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8a304c2e2212c419": "Define a data nos dados do veículo.",
+  "m4ec73ba5de875acd": "Define o tipo de veículo em Editar para escolher uma consulta adequada.",
+  "mdcc8fd53b8d28d1d": "Define o tipo de veículo para procurar um centro adequado.",
+  "ma5aabba400e99c43": "Define uma data ou um limite de utilização.",
+  "m56a8cd3aab7b579c": "Definir tipo de veículo",
+  "me4e296f810d1f4dc": "Deixa um email se quiseres que te respondamos.",
+  "m3470162a23b3b0ae": "Deixa um email se quiseres uma resposta e envia. Só «Mensagem enviada» confirma a receção; se falhar, conserva o formulário aberto para tentar novamente ou copia o texto.",
+  "m613fde27d40c7f76": "Demasiadas despesas.",
+  "m116c0b3353fa9dbd": "Demasiadas intervenções.",
+  "ma2ada795e13a5de7": "Demasiados abastecimentos/carregamentos.",
+  "mf50e1d9deb8b1253": "Demasiados documentos.",
+  "mfef5fb6a417cce61": "Depois do trabalho realizado, escolhe «Concluir» e confirma. A tarefa entra no histórico com a data de hoje e a última leitura; abre esse registo para completar trabalhos, materiais, valor e comprovativos.",
+  "md1790f0198bcaf01": "Depósito cheio",
+  "m469768598e0fd225": "Descrição",
+  "m58be2787698a93eb": "Descrição (opcional)",
+  "m320e907146eeb74e": "Descrição da intervenção",
+  "m45024d047d866821": "Desde {p0}",
+  "@m45024d047d866821": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8186996bf7a98e16": "Desliga para entrar diretamente na garagem.",
+  "md4495cc9d010b361": "Despesa antiga. Já entra no total; faltam os dados para calcular consumo.",
+  "m82afb314d6d9bbb9": "Despesa inválida.",
+  "m2ab82be587efa11e": "Despesas",
+  "me2ff2f032130030b": "Despesas adicionais",
+  "m86eefc072a308bce": "Despesas adicionais: {p0}",
+  "@m86eefc072a308bce": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m5a64f14139db0d41": "Despesas antigas a completar",
+  "m7b896df9224e9054": "Despesas de {p0}",
+  "@m7b896df9224e9054": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m6672c182971eb323": "Despesas repetidas.",
+  "m88bfadd59d51c4db": "Desportivo",
+  "m95b360d492476e2f": "Dezembro",
+  "m06eae22cb6d37240": "Diagnóstico copiado.",
+  "m0c6fadd4380f1685": "Direitos de autor",
+  "m98a1bc48a49fdfe8": "Distância ({p0}) (opcional)",
+  "@m98a1bc48a49fdfe8": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mf8bdace0dc6a6411": "Distância total para a intervenção ({p0})",
+  "@mf8bdace0dc6a6411": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mb3f05a23ff1aa81c": "Do histórico de intervenções. Para alterar este valor, edita a intervenção no histórico do veículo.",
+  "m891f206e7f9bcc1b": "Documento de revisão inválido.",
+  "m584dbda9f919eca4": "Documento do veículo",
+  "mfa504589552ebdb3": "Documento do veículo inválido.",
+  "m4ef7b563e468c62e": "Documento inconsistente.",
+  "mf89a58ec6a7cbd85": "Documento indisponível.",
+  "m35cbd6d742af0f76": "Documento inesperado.",
+  "me679e992a2e7c7ba": "Documento inválido.",
+  "mec09db425c796654": "Documentos repetidos.",
+  "m6dd437b45877a6fb": "Documentos: {p0}",
+  "@m6dd437b45877a6fb": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m7a4b5da62ce9a4a8": "Dúvida",
+  "ma646f515e2dc9489": "E mais {p0} veículos.",
+  "@ma646f515e2dc9489": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m2b5f23437f5815b2": "Editar",
+  "mb684a7bf35cda5c6": "Editar abastecimento",
+  "m3d346b8085de55ee": "Editar despesa",
+  "mf17fa8fcad4d049f": "Editar documento",
+  "mf98e66a4409c7adb": "Editar intervenção",
+  "mb1ad655901684dd1": "Editar manutenção",
+  "m44e6c0f214780211": "Editar registo",
+  "m4bbd44bd857394c7": "Editar veículo",
+  "m62cedd61f1518afb": "Eletricidade",
+  "m54e140f9f07354c6": "Eliminar",
+  "m05db344eb8270db0": "Eliminar conta",
+  "m191f1531df6c869e": "Eliminar definitivamente",
+  "me44e4189a4e187f6": "Eliminar despesa?",
+  "m0bfe1578c3e937a8": "Eliminar documento",
+  "mf781520d0f5edf1f": "Eliminar documento?",
+  "m7c5d3688f54ed443": "Eliminar intervenção",
+  "mb4ae3cae6f15a4fd": "Eliminar intervenção?",
+  "m4480e95bfb5befb2": "Eliminar manutenção?",
+  "mbc91583e5dac3f4e": "Eliminar registo?",
+  "maf2369c5749e809b": "Eliminar veículo?",
+  "ma107d9599a4698aa": "Eliminar {p0}",
+  "@ma107d9599a4698aa": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8238130eef547494": "Eliminação não confirmada.",
+  "m52cd4012ecf54bd3": "Em Entrar ou criar conta, escolhe Esqueci-me da palavra-passe. Indica o email e segue a ligação recebida. Verifica também a pasta de spam.",
+  "m21b0788754407b3b": "Em atraso há {p0} dias",
+  "@m21b0788754407b3b": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "ma35a6421e9562e7b": "Em «Tudo sobre o veículo», escolhe a função que queres usar. O menu de opções do cartão também dá acesso a várias funções.",
+  "m84add5b295278758": "Email",
+  "m45a0139b461a2b4c": "Email confirmado",
+  "mb15a1957319527df": "Email confirmado.",
+  "m231da9cbcd812112": "Email copiado.",
+  "ma5836410cf706ed3": "Email de confirmação enviado. Verifica também o spam.",
+  "mb05ccab8e09612a2": "Email para resposta (opcional)",
+  "mc33657eb5d9bf810": "Email para resposta: {p0}\n",
+  "@mc33657eb5d9bf810": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "me37008ffcf6da262": "Encontra respostas rápidas e ajuda a melhorar a app durante a BETA.",
+  "mff29b333f7071f1e": "Encontra serviços úteis",
+  "m9226a4805d57bd7d": "Encontra uma resposta rápida ou fala connosco. A tua opinião ajuda-nos a melhorar a app.",
+  "m462094c340f86c5b": "Endereço copiado.",
+  "mf41aa7a3294ffe47": "Energia",
+  "m0a2fefe8f9551faf": "Energia: {p0}",
+  "@m0a2fefe8f9551faf": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m7294188fdf862e55": "Entendi",
+  "m65dd6a64ea84337c": "Entra na conta e abre A minha conta. Se a garagem dessa conta estiver vazia e a BETA estiver ativa, podes copiar um veículo de convidado com os seus anexos. Se houver vários, escolhes um. A garagem original é mantida; também podes consultar e exportar os dados anteriores no início.",
+  "mec45d980e70f926b": "Entra na conta para enviar pelo formulário. Se não conseguires entrar, copia a mensagem e contacta o suporte por email.",
+  "ma5cd4c6998c2cd12": "Entra na garagem e toca em «Adicionar veículo».",
+  "mde19ea5398b0f470": "Entra novamente na conta para confirmar o acesso.",
+  "mf44a3bab3afabd75": "Entra novamente na conta para continuar.",
+  "m2710f3e430f8d8e9": "Entra ou cria uma conta para participar na BETA.",
+  "maf53428c5ae85ef3": "Entra primeiro na tua conta.",
+  "m7573ba85155caf6c": "Entrar",
+  "m117771f88147e8bf": "Entrar na conta",
+  "m211db916908272ef": "Entrar na garagem",
+  "m1f37b6dc25381f0b": "Entrar ou criar conta",
+  "mb0211dd587fc6d02": "Enviamos-te uma ligação para escolheres uma nova palavra-passe.",
+  "mb2f19fc7c9bf55ba": "Enviar ligação de recuperação",
+  "m87ae45ef76014bd7": "Enviar mensagem",
+  "mdd654a9a6213c074": "Enviar opinião ou sugestão",
+  "mb1141eee64a2019b": "Escolhe 1 veículo para a BETA",
+  "m2cb560437a1f9fca": "Escolhe como queres entrar",
+  "m97bab029179c941a": "Escolhe o período e revê as opções de inclusão de despesas, documentos, observações e fotografia que aparecerem.",
+  "m9aef14c6a5aa2cc1": "Escolhe o tipo de energia.",
+  "mac6d26cc6c5ee61e": "Escolhe o veículo que te dá as boas-vindas.",
+  "m1c7a4ff0fffd026d": "Escolhe um documento PDF ou uma fotografia JPG/PNG.",
+  "m7eaad52a3f7aebfc": "Escolhe um documento com até 10 MB.",
+  "mbcefcc5e1264b8b4": "Escolhe um ficheiro .pendura.json para verificar o conteúdo antes de restaurar. A garagem atual só é substituída depois de confirmares.",
+  "m5ee0df92018aedde": "Escolhe um tema",
+  "m4cf402fef5d2648c": "Escolhe uma cópia com até 50 MB.",
+  "mc9e7ef676c15b9fd": "Escolhe uma fotografia JPG/PNG ou um documento PDF.",
+  "ma8fcf75d42152205": "Escolhe uma fotografia até 12 MB.",
+  "mb9a3547cba2be10b": "Escolhe uma palavra-passe mais forte.",
+  "m9dcc63b49682a41e": "Escolhe «Enviar opinião ou sugestão» ou «Comunicar um problema», seleciona o assunto e descreve o que aconteceu.",
+  "m68cf3a53d600fc61": "Escolher 1 veículo de convidado",
+  "m1af9db1dd5f4eb7f": "Escolher cópia",
+  "mdb924819bec02ac4": "Escolher cópia de segurança",
+  "m343f6331c0035326": "Escolher data",
+  "mb7b1fc885bb308ac": "Escolher data da despesa",
+  "mad37699d63dbf7bf": "Escolher data da intervenção",
+  "m037b5362ec9b3739": "Escolher datas",
+  "m0670721f6da7a554": "Escolher documento (PDF ou imagem)",
+  "m1010297b1afe84c0": "Escolher ficheiro",
+  "mf7e9395ac4b37679": "Escolher tema",
+  "m121dd3f7cea197ef": "Escolher validade",
+  "m24da39cb9a8a1529": "Escolher {p0}",
+  "@m24da39cb9a8a1529": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mfe558a94605a2383": "Escreve uma mensagem com pelo menos 10 caracteres.",
+  "m0d7f97c3836705bc": "Escuro",
+  "m6296edfd5667c0cb": "Esqueci-me da palavra-passe",
+  "mb78b70cc124ace6c": "Esta BETA pública permite uma viatura e requer conta e confirmação online até ao fecho previsto em 31 de janeiro de 2027.",
+  "mfdb98051d3f92d30": "Esta BETA pública requer uma conta. Podes consultar e exportar os dados anteriores de convidado no início.",
+  "m6ec27b7bed13ac8e": "Esta ação é definitiva",
+  "mac5ae5d1c102addb": "Esta conta está desativada.",
+  "m645951f4727330b5": "Esta despesa já foi alterada. Volta a abrir os registos.",
+  "m91a8aa1b07d3f24b": "Esta edição gratuita destina-se a experimentar a app e comunicar erros ou sugestões. Requer conta para alterar dados e confirmação online do acesso. Permite adicionar uma viatura por garagem. As garagens antigas com mais viaturas são preservadas, mas não podem aumentar. Os limites e preços dos planos da versão final serão comunicados separadamente; participar na BETA não constitui uma compra nem garante funcionalidades gratuitas permanentes.",
+  "m280dea8610591a4c": "Esta edição gratuita permite uma viatura, requer conta e confirmação online e tem fecho previsto para 31 de janeiro de 2027. Pode conter falhas. Confirma os prazos oficiais e exporta cópias dos teus dados. Após o fecho mantém a consulta, exportação e gestão da conta.",
+  "md8d2254c3feb579f": "Esta imagem não está num formato suportado.",
+  "mb2b6bbeae17fa55c": "Esta imagem é demasiado grande. Escolhe uma fotografia mais pequena.",
+  "ma584be6fb0a94190": "Esta versão da cópia não é suportada. Verifica se a app está atualizada.",
+  "m0ff6966a37776aa3": "Esta versão não tem a ligação às contas preparada. Contacta o suporte.",
+  "m1ab872f6914ea6f1": "Esta versão é disponibilizada para testes. A utilização da app não transfere a titularidade do código, da marca ou dos conteúdos originais do projeto.",
+  "ma985476822d5e610": "Esta versão é um teste público e permite adicionar apenas 1 veículo. Na versão final haverá a possibilidade de adicionar mais veículos, consoante o plano.",
+  "mf74baa9c3f45baed": "Estado dos avisos atualizado.",
+  "me550f1c3eb93c792": "Estas pesquisas precisam de Internet. A app facilita o acesso aos serviços; uma marcação só fica confirmada pelo centro e as informações externas devem ser verificadas na respetiva origem.",
+  "m1ab93a4bb3e3a4df": "Este ano",
+  "mabb4fa6ada525a51": "Este ficheiro não é uma cópia de segurança do O Meu Pendura.",
+  "m23aecb5b7974023d": "Este veículo atingiu o limite de abastecimentos.",
+  "mad566d078624c318": "Este veículo atingiu o limite de despesas.",
+  "m65685acdf269f51a": "Estes custos já estavam nas despesas. Completar o registo mantém o gasto uma única vez. Se já registaste o mesmo abastecimento, escolhe “Já registado aqui”.",
+  "m4ba6a8da6ae12133": "Estes planos estão previstos para a versão final e ainda não estão disponíveis nesta BETA.",
+  "m81cbe37cde43920b": "Evento guardado no calendário escolhido.",
+  "m51a00e04dcf193fd": "Ex.: 1000-001 ou Lisboa",
+  "m38f27d2bb7d8c220": "Ex.: 1250,5 · até uma casa decimal",
+  "m651c24e50e8393ed": "Ex.: 170000 ou 170 000",
+  "m855439c9f4a7572c": "Ex.: 35,250 · até três casas decimais",
+  "m55607a542b2ad301": "Ex.: 80. Compara cargas terminadas no mesmo nível.",
+  "m905f99477a26795a": "Ex.: AA-00-BB",
+  "ma09b7e4966a7bacb": "Ex.: BMW 318d",
+  "m5c00bed0de4a2ab2": "Ex.: aos {p0} {p1}",
+  "@m5c00bed0de4a2ab2": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m7ff7a7d606faff89": "Ex.: revisão, troca de pneus ou de escovas.",
+  "me3c790bdd1ada565": "Ex.: seguro anual",
+  "mcd57cacafb3ead4e": "Ex.: às 1500,0 h",
+  "me3716407a6c36b4c": "Ex.: óleo, filtros, pneus ou transmissão",
+  "m3f9d961df4dd65a7": "Explica o que aconteceu e em que ecrã.",
+  "m10e792fb74a56e57": "Exporta a garagem atual antes de a substituíres. Entrar na mesma conta noutro aparelho não transfere automaticamente os veículos, fotografias ou PDFs.",
+  "m5bfbfaa15d498fd0": "Exportar cópia de segurança",
+  "m93c196859811837d": "Exportar dados e anexos",
+  "m892891baaca468a4": "Exportação cancelada.",
+  "mad869ef67da4486c": "FREE · PREMIUM · PRO",
+  "m5ebd6e67c6b9d252": "Falta a chave pública reCAPTCHA da edição Web.",
+  "mc66b9d4a865ad2e5": "Faltam duas referências comparáveis para esta energia.",
+  "mb9a4b5eae6224d01": "Faltam ficheiros na cópia.",
+  "m184ebff4f897c874": "Faltam registos antes deste",
+  "m911940608764b29a": "Faltam {p0} dias",
+  "@m911940608764b29a": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m338d2dd013f79b0e": "Faltam {p0} {p1}",
+  "@m338d2dd013f79b0e": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m9c0531af7d9db8ae": "Fatura · {p0}",
+  "@m9c0531af7d9db8ae": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mcef3251e3c348916": "Faz uma cópia de segurança",
+  "m872c66ff1cd218bc": "Fecha e volta a abrir a app. Se o calendário continuar indisponível, utiliza a opção Google Calendário.",
+  "m7b2006fd7af83ba8": "Fechar",
+  "m97d50128a3562da6": "Fechar temas",
+  "me9d06ded479fbe32": "Fevereiro",
+  "m33c0d3b5021ff339": "Ficam neste aparelho ou navegador. Ter conta ainda não sincroniza a garagem entre dispositivos. Usa Cópia de segurança para exportar os dados.",
+  "m1bd93b8671eaf623": "Ficha do veículo",
+  "mf6856da83f1dcf9d": "Ficheiro do documento inválido.",
+  "mbadb690561d0bc7c": "Ficheiro inválido.",
+  "m33a51791a6c11243": "Filtrar por tipo: {p0}",
+  "@m33a51791a6c11243": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m150b32d62093e76b": "Foram feitas demasiadas tentativas. Tenta mais tarde.",
+  "m4ae15075aa68c895": "Foram feitos demasiados envios. Tenta mais tarde.",
+  "me79ccc8729736594": "Foram lidas as primeiras {p0} páginas de {p1}. O documento completo fica guardado. Confirma as restantes páginas.",
+  "@me79ccc8729736594": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "me9e97b51ddc3ab17": "Formato de garagem inválido.",
+  "mf0a439d775018e17": "Fotografia",
+  "mab49290c78f2acc5": "Fotografia (opcional)",
+  "m8dda14578fc47653": "Fotografia do veículo",
+  "m468c77008d5ff792": "Fotografia indisponível",
+  "mf699bbd62800a48f": "Fotografia inválida.",
+  "m5a820cfe214f8c82": "Fotografias: {p0}",
+  "@m5a820cfe214f8c82": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m75f527181b574f84": "Free",
+  "mb95295446099236a": "Fuchsia",
+  "m31fe0bd96e05d072": "GPL",
+  "mf9cba39a4b8ae52e": "Garagem inválida.",
+  "mf0f0bb672edaee5c": "Garagem para 3 viaturas, com opção de acrescentar +2 lugares por um valor extra.",
+  "m41e1b59bb0924f2e": "Garagem restaurada com sucesso.",
+  "m45dcf83a8863253c": "Gasolina",
+  "m6971ad31e9b7b370": "Gasóleo",
+  "mf90e61c1187610d7": "Gerado em {p0} | O Meu Pendura",
+  "@mf90e61c1187610d7": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m2538ff0f06494ed2": "Gerar PDF",
+  "mffe6f8671329d261": "Gerar novamente",
+  "m4bc5796aaf68eed7": "Gerir ou eliminar conta existente",
+  "ma7a798d91fbf06bd": "Gravação cancelada.",
+  "me53adf3a515b7971": "Guarda e usa «Abrir» para consultar o anexo. Podes editar os dados ou eliminar um documento quando necessário.",
+  "m9bf560ad6ee4bb8f": "Guarda o ficheiro num local de confiança. As preferências de aspeto mantêm-se neste dispositivo.",
+  "m3f1486ef91b52f7f": "Guarda o histórico de intervenções",
+  "m22243bdb4df6f522": "Guarda os veículos, prazos, fotografias, intervenções e faturas num único ficheiro. Podes usá-lo para recuperar a garagem ou transferi-la para outro dispositivo.",
+  "ma0b626d6e9f028df": "Guardar",
+  "m4681b27f50a0037b": "Guardar cópia de segurança",
+  "m8065de5c4e821728": "Guardar e ativar",
+  "mb46e1c6199f6d54a": "Guardar e partilhar",
+  "m48dd86bcdf76bdad": "Guardar intervenção",
+  "m5d773b54446f849b": "Guardar leitura",
+  "m27d2c2c8084654b8": "Guardar preferências",
+  "me2631c64a262d059": "Guardar relatório do veículo",
+  "ma920e59142f234a0": "Guia prático",
+  "m1cc87bcefd77034b": "Histórico de intervenções",
+  "mba008427845318a7": "Hoje",
+  "m017007afd6dacd5f": "Hora dos avisos · {p0}",
+  "@m017007afd6dacd5f": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m057c0fab640b1b0b": "Hora: {p0}:{p1}",
+  "@m057c0fab640b1b0b": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m4d653200fad78885": "Horas",
+  "mbead73d94370cb05": "Horas de utilização",
+  "m51c3003ff1d40f00": "Horas de utilização (opcional)",
+  "m0c333ef3760c2b7a": "Horas de utilização inválidas.",
+  "m8962e414a78d10f4": "Horas totais para a intervenção",
+  "m592b7c890f584583": "Horário de notificações inválido.",
+  "me46103798d38ce99": "Há muitos registos. Tenta novamente para concluir a limpeza antes de eliminar a conta.",
+  "mdb06ec64649d0e6c": "INTERVENÇÕES NO PERÍODO",
+  "m3482b0623cf06dca": "Identificação",
+  "m5cada3e800ff292c": "Identificação copiada.",
+  "m2b7259d679afadff": "Idioma da app",
+  "m2d27d4fc3364dcdf": "Iluminação",
+  "m241c33055bf4ff3e": "Imagem de entrada",
+  "mc15842e084125127": "Imagem indisponível.",
+  "m5063c38c7f5cfc3c": "Imagem inválida.",
+  "ma6d4252311e196e1": "Importar foto ou PDF",
+  "me8a7c5c05e64e3f4": "Incluir VIN / identificação",
+  "mc4340a0d3e776d81": "Incluir despesas",
+  "mb46ca6f1960d035f": "Incluir fotografia",
+  "m091a7162a7265c04": "Incluir observações",
+  "m754514036e2493e6": "Indica 0 se não houve custo.",
+  "ma5e44987bbbd28a0": "Indica a data, leitura, litros ou kWh e o valor pago. Confirma as opções de depósito e de atualização da leitura que se apliquem.",
+  "ma45ab596c6df6cce": "Indica a descrição.",
+  "mcd5dacdab82db38b": "Indica a palavra-passe.",
+  "m730748e7cb6dc1db": "Indica a tua palavra-passe para confirmar.",
+  "m46eb5f0b89d24371": "Indica o custo, incluindo zero se gratuito.",
+  "md59495ef3b65f770": "Indica o código postal e consulta as opções apresentadas e os contactos ou ligações disponíveis.",
+  "m9ca235948c5a2bdb": "Indica o nome do documento.",
+  "m11da23f567f544ea": "Indica o nível final da bateria, entre 1 e 100%.",
+  "mabce1922b275b00d": "Indica o teu email.",
+  "m09a4cb6f01eedfe0": "Indica o teu nome.",
+  "m2af6e418d0618df4": "Indica o trabalho.",
+  "mf670e5020a574543": "Indica os prazos de seguro e inspeção que já conheces. Podes escolher uma fotografia, ajustar o recorte e guardar o veículo.",
+  "m3e809bc652052474": "Indica um email válido ou deixa o campo vazio.",
+  "mf7e802386bfc55c2": "Indica um email válido.",
+  "mb7695b894cca7536": "Indica um valor entre 1 e 100.",
+  "mac18244395f63914": "Indica uma data válida.",
+  "m265dc63477a56565": "Indica uma data válida: dd/mm/aaaa.",
+  "maa68ce406e9cf0f4": "Indica uma leitura para atualizar a ficha.",
+  "m078b48b766c15988": "Indica uma leitura válida.",
+  "m05152b65c183847d": "Indica uma quantidade superior a zero.",
+  "m62775256aef51439": "Informação guardada à data de geração do relatório.",
+  "m0d99b398348f2ff8": "Iniciar uma nova sequência de consumo.",
+  "m0f9c8ebc88fabf93": "Inspeção",
+  "m63e5b389b111e1e9": "Inspeção dentro de 1 dia",
+  "mebf160bac634efbc": "Inspeção dentro de {p0} dias",
+  "@mebf160bac634efbc": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m6800e3c43d8cb461": "Inspeção em {p0}",
+  "@m6800e3c43d8cb461": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8d10d648cd870d97": "Inspeção por definir",
+  "mc93646d5703ed249": "Inspeção prevista para hoje",
+  "m9564217b18d5f355": "Inspeção · {p0}",
+  "@m9564217b18d5f355": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m18ed7e486c981144": "Inspeções",
+  "m5e8b9a5b6c895525": "Inspeções, seguros e manutenções do O Meu Pendura",
+  "m5e15b71de5f04d00": "Intervenção",
+  "m09ba97b44b53a776": "Intervenção indisponível.",
+  "mc5d60f2642e078f0": "Intervenção inválida.",
+  "m3811ff1ec0a40fb2": "Intervenções com valor",
+  "mcb2736929cdbfb31": "Intervenções inválidas.",
+  "m941df16e33038559": "Intervenções repetidas.",
+  "maa665373877d1490": "Intervenções, energia e despesas adicionais com valor registado.",
+  "md7264bcb8802bef6": "Intervenções: {p0}",
+  "@md7264bcb8802bef6": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "md058e7c92c9cb994": "Introduz a antecedência; zero avisa no limite.",
+  "m4085aa3f91968224": "Introduz a distância na unidade selecionada.",
+  "m1ff2659165cbc12a": "Introduz as horas com até uma casa decimal.",
+  "m55b1d0b9dc844284": "Introduz o código postal completo, por exemplo 1000-001.",
+  "m77b422cae22293fb": "Introduz o valor total indicado no odómetro ou no contador de horas.",
+  "mce2dd8311a98c04e": "Introduz os quilómetros, sem casas decimais.",
+  "m503966c06c1258da": "Introduz um limite válido, superior a zero.",
+  "mb9e7e7d87a3e1c32": "Introduz um valor válido, com até duas casas decimais.",
+  "m71a97f8f77d58110": "Introduz um valor válido, por exemplo 245,90.",
+  "m408f87add40052c4": "Introduz uma data válida.",
+  "mc101ee5949c3f1cb": "Introduz uma leitura válida, igual ou superior a zero.",
+  "mdebe2e1e787c3102": "Início de nova sequência de consumo.",
+  "m96d62a74cad8742d": "Início de uma nova sequência de consumo.",
+  "mf492b4d3a9826e61": "Jade",
+  "m521101fcfd7f1d32": "Janeiro",
+  "m8790e30b019ed0c5": "Jipe",
+  "ma5855db734abb3d6": "Julho",
+  "m19904ca95dd8504c": "Junho",
+  "mb3f5a13ff0dd1f79": "Já confirmei o email",
+  "mc738e1d7251f1d83": "Já existe uma conta com esse email. Entra ou recupera a palavra-passe.",
+  "md63a7ecc2cee4e26": "Já existe uma leitura superior ou mais recente na ficha. Guarda este registo sem atualizar a ficha.",
+  "md7b238e4c8be1f25": "Já registado aqui",
+  "m46b41ef246cdaa32": "Já registado em abastecimentos",
+  "m56cdd705cde952fe": "Já tenho conta. Entrar",
+  "m47e81bd448b4484c": "Já tens 200 documentos neste veículo.",
+  "m791d5f956eaf5bb3": "L ou kWh",
+  "m4ca91b77a9023362": "L/100 km significa litros por cada 100 quilómetros. O primeiro depósito cheio estabelece a referência; o seguinte permite calcular o intervalo.",
+  "mba252d4e57742918": "Leitura ({p0}, opcional)",
+  "@mba252d4e57742918": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m6a8ee83abe181fcf": "Leitura atual ({p0})",
+  "@m6a8ee83abe181fcf": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mfcfa3ddaf9b098be": "Leitura de distância inválida.",
+  "m513afcc1a86f83b6": "Leitura em falta",
+  "ma1a11dbb0b971ab5": "Leituras do veículo inválidas.",
+  "m7759b8db2e8987f2": "Ler documento",
+  "md0458ad2b30c2ad8": "Leva a tua garagem contigo",
+  "m12b213b4d948875d": "Li e aceito os Termos da BETA",
+  "m692e0427af28cd76": "Licenças dos componentes",
+  "me29ac0ee9f3f4513": "Limite atingido",
+  "m00ab738458423478": "Limite de apoio inválido.",
+  "m748b2f81da70b6cf": "Limite de utilização",
+  "m5bd57ae2b6c48a6b": "Limite desta BETA",
+  "mf201592795a6b9f4": "Limite · {p0} h",
+  "@mf201592795a6b9f4": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8b19c05b0cfdfdb9": "Limite · {p0} {p1}",
+  "@m8b19c05b0cfdfdb9": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m3435f14ef4157db4": "Limpar pesquisa",
+  "m76c8d66795ab0a62": "Limpeza local concluída.",
+  "m523c4baf60755aa4": "Lista atualizada em {p0}.",
+  "@m523c4baf60755aa4": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m79926417b5ff1647": "Litros, kWh, custos e consumos por distância ou horas.",
+  "mddaa4bb1b32c394f": "Litros, kWh, custos e consumos por km ou horas.",
+  "mdc99d54d9990e3c1": "Local",
+  "mea4b46770d260bca": "Local (opcional)",
+  "mc2a67a5062208914": "Localidade",
+  "m6b5377dffb6ff547": "Localidade ou código postal (opcional)",
+  "mad6e131a928ad1f9": "Localização postal · GEO API PT",
+  "m5c84182a382bd512": "Lê e aceita os termos desta edição antes de alterar dados.",
+  "mfaa2c5dbe4373c5b": "Lê primeiro os termos desta edição.",
+  "m83f63224a915b090": "MENOS PREOCUPAÇÕES NO TEU CAMINHO",
+  "m8bd77514f2e76be3": "MPG (UK) significa milhas por galão imperial (4,54609 litros). Os abastecimentos são registados em litros. Os veículos elétricos usam kWh/100 mi.",
+  "m7d6c87bfa5614957": "Maio",
+  "m6b146a94114c733e": "Mantém apólices, comprovativos e outros ficheiros associados ao veículo.",
+  "m91b5fe2e557ba336": "Manutenção",
+  "m0928a319ad075114": "Manutenção planeada inválida.",
+  "m2891bb82c543b5c8": "Manutenções",
+  "madc6195bb37b4564": "Manutenções a realizar",
+  "m9fd116020539f05c": "Manutenções em destaque",
+  "md034ec7b6a6ecbd9": "Manutenções planeadas repetidas.",
+  "m2b592fb29ef2b90e": "Manutenções planeadas: {p0}",
+  "@m2b592fb29ef2b90e": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mbe44e0b399efce69": "Marca e modelo",
+  "m30bbb81c322879d6": "Marcar inspeção",
+  "ma558f80f76a630cd": "Março",
+  "mdece22af731b540c": "Material aplicado",
+  "mc366907b6c110ce5": "Material aplicado (opcional)",
+  "m6689136ddd9ff3ae": "Matrícula",
+  "m1eae744ba8267b8f": "Matrícula / registo",
+  "m5f745f197fbbf006": "Matrícula / registo por definir",
+  "m994650c3729983c0": "Matrícula copiada.",
+  "meaffb6306dc5b5cb": "Mensagem",
+  "ma345cdae74ca38f8": "Mensagem copiada. Podes enviá-la para o email de suporte.",
+  "m2e84121e39b2042b": "Mensagem enviada",
+  "ma404edd370a2d305": "Milhas",
+  "m59b8960db4cefe7b": "Mostrar ao abrir",
+  "m8c759deee7dbe06d": "Mostrar palavra-passe",
+  "m3c152265f5457ca4": "Moto",
+  "m083f02a690a4301b": "Moto de água",
+  "m04f180888e4ab7fc": "Médias dos ciclos terminados no período. Os kWh do carregador ou da fatura podem incluir perdas.",
+  "me7589659fae80e4c": "Métrico · km e L/100 km",
+  "m4f85717b51420611": "Mês",
+  "m70aed338083662f9": "N.º de fatura (opcional)",
+  "m54e1cb8a5924da54": "N.º de registo",
+  "m7fe787e9cf82067b": "N.º de série / quadro",
+  "md428e5521c5e2010": "N.º do casco",
+  "m4e4420b1483733fa": "N.º do quadro",
+  "mc1576d2511848c6d": "Na ficha de um veículo compatível com a pesquisa, abre «Centros de inspeção».",
+  "m5112cd1e792c06ac": "Na ficha, abre «Abastecimentos e carregamentos» e toca no botão de acrescentar um registo.",
+  "m4ca45cb4275ef141": "Na ficha, abre «Calendário», escolhe o prazo e confirma a criação do evento no calendário ou a abertura no Google Calendário.",
+  "m24df68c871f69532": "Na ficha, abre «Histórico de intervenções» e escolhe «Nova intervenção».",
+  "maa98375d22c584c4": "Na ficha, abre «Pasta de documentos» e escolhe «Adicionar documento».",
+  "m87715e5dd07ac741": "Na ficha, atualiza a leitura de quilómetros ou horas através de «Atualizar leitura».",
+  "m52de04d084faa77d": "Na ficha, toca em «Relatório PDF».",
+  "m508ce225c65686dc": "Na garagem, abre «Cópia de segurança» e escolhe «Exportar cópia de segurança». Guarda o ficheiro num local que consigas voltar a encontrar.",
+  "m7675c0896ac09115": "Na garagem, abre «Notificações», no sino, e revê os avisos, a hora e as preferências disponíveis.",
+  "m650e6036d70aca13": "Na garagem, abre «Personalizar aspeto», na paleta, para mudar cores, tema, tamanho do texto, nome da garagem e imagem de entrada.",
+  "m2fe2a66e1784483f": "Na garagem, toca no cartão do veículo para abrir a «Ficha do veículo».",
+  "mb41bb6221dcd77f8": "Na pasta de documentos: {p0}",
+  "@mb41bb6221dcd77f8": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m427355cf3e1800e3": "Na primeira abertura, lê os Termos da BETA e a Política de Privacidade. A contagem Android é facultativa.",
+  "m4c1cc10aa7be8c07": "Na página aberta, escolhe um centro e contacta-o para combinar a marcação. Se a página não abriu, permite a abertura no navegador ou copia o endereço abaixo.",
+  "mc6ff3559f08760fa": "Nenhum veículo corresponde à pesquisa ou ao filtro.",
+  "me51532da0bf947f4": "Nesta BETA pública precisas de conta e confirmação online para alterar dados. O teste está previsto até 31 de janeiro de 2027. Depois podes consultar e exportar os dados e gerir ou eliminar a conta.",
+  "m5214540f173d3458": "Nesta BETA, os veículos e anexos ficam no aparelho ou navegador. Ter conta ainda não sincroniza a garagem entre dispositivos; cada perfil tem a sua garagem local. Para eliminar a conta, abre «A minha conta» → «Eliminar conta». Essa ação apaga também a garagem desse perfil neste aparelho.",
+  "m25b7f5e79c0e76c5": "No Chrome podes configurar e consultar a agenda. Para receber avisos, ativa-os também na app instalada em Android ou iOS.",
+  "m429a324363f5ce51": "No destino, escolhe primeiro o perfil pretendido. Abre «Cópia de segurança» e toca em «Escolher cópia».",
+  "m5bc9125715d30cbe": "No dia a dia",
+  "m027eedb18eeea32a": "No ecrã de entrada, abre «Entrar ou criar conta». Os dados anteriores de convidado podem ser consultados e exportados em «Consultar dados anteriores».",
+  "m77a563b62f7147f8": "No próprio dia",
+  "m13030dd962f46308": "Nome",
+  "m01bdb15620c4ec86": "Nome da garagem",
+  "m00afc225c890fd65": "Nome do documento",
+  "m7d0b58b4f191deea": "Nome ou matrícula",
+  "mae87c0d96f19049f": "Notas (opcional)",
+  "me9c967ca10632b65": "Notificações",
+  "mb34d5767768c41d0": "Notificações desativadas",
+  "mc88add3b90bf6df7": "Nova intervenção",
+  "m67f7997477083bcc": "Novembro",
+  "m3ab0d8ff1f6522a1": "Novo registo",
+  "mbe5f8d29444cdcc3": "Não avisar",
+  "m92e0e0a6d8c2f811": "Não disponível",
+  "mb25088576f159479": "Não existem centros nesta lista até 50 km dessa referência. Consulta o IMT ou pesquisa no Google Maps.",
+  "m46910e95e5cb5545": "Não foi detetado texto. Preenche a intervenção manualmente.",
+  "m01041f4de0a8630e": "Não foi possível abrir a cópia. A garagem atual foi mantida.",
+  "m335fc389917391ee": "Não foi possível abrir a partilha. Podes guardar o PDF e enviá-lo depois.",
+  "m40c966311a2fea84": "Não foi possível abrir a pesquisa.",
+  "m7e7df44e0cbdb663": "Não foi possível abrir a página. Tenta novamente ou copia o endereço abaixo para o navegador.",
+  "m2fe81d784316a361": "Não foi possível abrir esta opção. Tenta novamente.",
+  "m6b0fc2a9afc1a4a8": "Não foi possível abrir o calendário. Tenta novamente.",
+  "mdb48c69ea7b40db1": "Não foi possível abrir o documento.",
+  "mcbcb5f0711f1ea5f": "Não foi possível abrir o portal.",
+  "mdaba9ffc8941f028": "Não foi possível abrir o portal. Tenta novamente ou copia o endereço abaixo para o navegador.",
+  "m8af5bbff924eb591": "Não foi possível abrir ou associar. Os registos foram mantidos.",
+  "md301169583422693": "Não foi possível abrir um calendário. Experimenta a opção Google Calendário ou verifica as apps instaladas.",
+  "m0626cc659e92a4da": "Não foi possível apresentar a pré-visualização.",
+  "mdfd77ca1bce03f61": "Não foi possível associar. Os registos foram mantidos.",
+  "m406fc8ba768542a3": "Não foi possível atualizar a sessão. Tenta novamente.",
+  "m450f3786c9d78d0a": "Não foi possível atualizar os avisos no telemóvel. Os teus dados continuam guardados. Tenta novamente.",
+  "me2fcb7a902a6af9e": "Não foi possível carregar a configuração do serviço de apoio. Contacta o suporte.",
+  "mb123d1250390462b": "Não foi possível carregar a garagem.",
+  "m1e9f3bc836611243": "Não foi possível concluir a limpeza de dados neste aparelho. Tenta novamente.",
+  "m757481470b489026": "Não foi possível concluir a limpeza online. A conta foi mantida; tenta novamente. Os dados já apagados não serão recriados.",
+  "m2b2efe67dbe8bd0f": "Não foi possível concluir a operação. Tenta novamente.",
+  "m76ac41ad8af35ff4": "Não foi possível concluir. Verifica as permissões e tenta novamente.",
+  "md1448e4df357fbed": "Não foi possível confirmar o acesso online. Verifica a ligação e tenta novamente.",
+  "mcc2f067deda872bd": "Não foi possível confirmar o envio. Tenta novamente ou copia o texto para o suporte.",
+  "mb680524a3963c3d1": "Não foi possível confirmar o envio. Tenta novamente ou copia o texto.",
+  "m733290b145759359": "Não foi possível confirmar o envio. Tenta novamente.",
+  "m9831a807b1878b54": "Não foi possível contactar o serviço. Verifica a ligação e se o navegador permite o acesso ao serviço.",
+  "m8014bc202f3b6a30": "Não foi possível copiar a garagem. Os dados anteriores foram mantidos.",
+  "mbe348f9a35ec6bfc": "Não foi possível copiar. Seleciona o endereço e copia manualmente.",
+  "mecb3a682238133a8": "Não foi possível copiar. Seleciona o texto e copia manualmente.",
+  "mc9a518039770b78e": "Não foi possível criar a conta.",
+  "m11968f45004cf78a": "Não foi possível eliminar a intervenção. Tenta novamente.",
+  "mdfb084c9501d7bdf": "Não foi possível eliminar o documento. Tenta novamente.",
+  "m9100dfd844bf51cf": "Não foi possível eliminar o veículo. Tenta novamente.",
+  "m2410ed479df9f650": "Não foi possível eliminar. A despesa anterior foi mantida.",
+  "m664abb01590d23a3": "Não foi possível eliminar. O registo foi mantido.",
+  "m1768bc0477a9b4e0": "Não foi possível enviar. A mensagem continua no formulário.",
+  "m0abf7e6825c97ef8": "Não foi possível escolher a fotografia. Verifica o acesso às fotografias e tenta novamente.",
+  "m784b1bb3574c0812": "Não foi possível escolher o documento. Tenta novamente.",
+  "m298e3262f27ddaf1": "Não foi possível exportar a cópia. Tenta novamente.",
+  "m27cce1637301562c": "Não foi possível gerar o relatório. Tenta novamente ou escolhe um período mais curto.",
+  "mbc8a316dd1b8c716": "Não foi possível guardar a escolha. Tenta novamente.",
+  "mc1bf4f08bf080f47": "Não foi possível guardar a intervenção. Os dados anteriores foram mantidos. Tenta novamente.",
+  "m03d689a7cc150cc8": "Não foi possível guardar a preferência. Tenta novamente.",
+  "m15867e56b7f98ca3": "Não foi possível guardar o PDF. Podes tentar novamente.",
+  "m35df276f9abf07be": "Não foi possível guardar o aspeto. Tenta novamente.",
+  "mf27d4fdcfb127dbd": "Não foi possível guardar o documento. Os dados anteriores foram mantidos. Tenta novamente.",
+  "m03b02395ad4d8864": "Não foi possível guardar o veículo. Tenta novamente.",
+  "m96d64e022aa6425c": "Não foi possível guardar. A leitura anterior foi mantida.",
+  "m1048661ac30460ab": "Não foi possível guardar. A manutenção foi mantida.",
+  "mc311cfc32073cbdf": "Não foi possível guardar. Os dados anteriores foram mantidos.",
+  "m17567bc0882f15eb": "Não foi possível guardar. Tenta novamente.",
+  "md6d3ae3546c4fcfd": "Não foi possível importar ou ler automaticamente o documento. Podes tentar novamente ou preencher os campos manualmente.",
+  "m4c95f12a60345c17": "Não foi possível incluir {p0}. Verifica o ficheiro desse veículo antes de repetir a cópia.",
+  "@m4c95f12a60345c17": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mbccf9199a6a06796": "Não foi possível iniciar as contas nesta versão. Copia o diagnóstico e envia-o ao suporte.",
+  "m004530533782183f": "Não foi possível iniciar as notificações.",
+  "m945f631e08343464": "Não foi possível ler a aceitação anterior. Confirma novamente para continuar.",
+  "me2f78c630cf962c2": "Não foi possível ler a cópia. Escolhe um ficheiro válido.",
+  "mfdf198c5063d509c": "Não foi possível ler a garagem atual. Podes restaurar uma cópia válida.",
+  "m34fa73230320012b": "Não foi possível ler a garagem. Os dados não foram alterados.",
+  "m248e931dae454da1": "Não foi possível ler a preferência. A contagem fica desativada.",
+  "md4ac5c4432f6ae94": "Não foi possível ler automaticamente. Podes preencher os campos manualmente.",
+  "m2dda265fd7520b03": "Não foi possível ler esta fotografia. Experimenta uma imagem JPG, PNG ou WebP mais pequena.",
+  "m3697cf92147e8efa": "Não foi possível ler esta fotografia. Experimenta uma imagem JPG, PNG ou WebP.",
+  "m45e46c459afbc36a": "Não foi possível ler esta imagem. Escolhe uma fotografia com até 20 megapíxeis.",
+  "ma4e5881ab310e284": "Não foi possível ler o aspeto guardado. Estás a usar o aspeto inicial.",
+  "m1a1b687311e218de": "Não foi possível ler os avisos desta conta. Tenta novamente.",
+  "maeb904e13d1a039f": "Não foi possível ler os prazos da garagem. Os avisos anteriores não foram alterados.",
+  "m524f9d12250acabd": "Não foi possível ler uma página do PDF. Podes guardar o documento e preencher a intervenção manualmente.",
+  "m8070ea390c849fc4": "Não foi possível ligar ao serviço de contas. Podes continuar como convidado e tentar mais tarde.",
+  "mf808df56f437e22b": "Não foi possível ligar ao serviço de contas. Verifica a ligação e tenta novamente.",
+  "md439df7947f6f8e0": "Não foi possível ligar ao serviço. Verifica a ligação à Internet.",
+  "m0b3b778a260f44c7": "Não foi possível localizar esse código postal. Podes pesquisar a localidade no Google Maps.",
+  "m7626c62d0fbaa0be": "Não foi possível preparar a fotografia.",
+  "m0391d800e8b68df6": "Não foi possível preparar a limpeza deste aparelho. A conta foi mantida. Tenta novamente.",
+  "m9453965a1f303013": "Não foi possível preparar as notificações. Verifica a configuração da app e tenta novamente.",
+  "m946c896393616da8": "Não foi possível procurar centros nesta zona. Tenta novamente ou usa a pesquisa no Google Maps.",
+  "mece285c89c146329": "Não foi possível reduzir esta fotografia. Experimenta outra imagem.",
+  "mcbf6b75e3e597e67": "Não foi possível restaurar a cópia. A garagem anterior foi mantida. Tenta novamente.",
+  "mf097f696544b8f56": "Não foi possível verificar a garagem de convidado.",
+  "m85f862a748c7ed2f": "Não foi possível verificar a segurança desta versão. Tenta novamente ou contacta o suporte.",
+  "m4cb20ec915ca860c": "Não há abastecimentos com o mesmo dia e valor.",
+  "m1bb5f31169c335fc": "Não há despesas adicionais neste período.",
+  "m135f4d7ef19354b1": "Não há documentos nesta categoria.",
+  "m89d89cc48151b2ec": "Não há intervenções neste período.",
+  "mbd3961f1b1c19161": "Não há veículos guardados neste perfil.",
+  "m570b348f5c2cf04c": "Não se misturam energias ou unidades de consumo.",
+  "m14b41cc77f0261b7": "Não é possível associar estes registos.",
+  "md2bc243fcfd28e6d": "O Meu Pendura · TriniSat Solutions",
+  "mfc62ac6f96f7c9da": "O Meu Pendura é uma aplicação da empresa TriniSat Solutions, entidade responsável pelo projeto. Contacto: o.meu.pendura@gmail.com.",
+  "m34267b4eb3ba128b": "O Meu Pendura é uma aplicação da empresa TriniSat Solutions.",
+  "m16e6e84452d36eff": "O Meu Pendura — diagnóstico de contas\nCódigo: {p0}\n{p1}",
+  "@m16e6e84452d36eff": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m784769d3fe6cf54e": "O Meu Pendura — {p0}\n\n{p1}\n\n{p2}Versão: {p3}\nPlataforma: {p4}",
+  "@m784769d3fe6cf54e": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      },
+      "p2": {
+        "type": "Object"
+      },
+      "p3": {
+        "type": "Object"
+      },
+      "p4": {
+        "type": "Object"
+      }
+    }
+  },
+  "m96f78233f7c573d5": "O acesso à conta e a resposta a pedidos apoiam-se na prestação solicitada pelo utilizador. A prevenção de abuso e a segurança apoiam-se no interesse legítimo de proteger a app e os seus utilizadores. A contagem facultativa depende da tua opção e pode ser retirada sem perder acesso às restantes funcionalidades. As permissões de fotografias, ficheiros e notificações são pedidas no contexto da funcionalidade escolhida. O registo local da aceitação dos termos não é uma autorização geral para finalidades futuras.",
+  "me834fd6313eaade8": "O custo e os consumos serão recalculados.",
+  "mba0c9afe80086977": "O código postal usa um ponto aproximado da respetiva zona. As distâncias são em linha reta. Se indicares uma localidade ou deixares em branco, abre a pesquisa no Google Maps, que utiliza a localização disponível.",
+  "mf33fe81a0fd1dfc9": "O documento não está disponível.",
+  "mbe240541826e43bd": "O documento ultrapassa o limite de 10 MB.",
+  "mb897f1d0b59befe8": "O email ainda não está confirmado. Abre a ligação que te enviámos.",
+  "m2abd8a4451b46586": "O email ou a palavra-passe não estão corretos.",
+  "mec941695d49d9bab": "O enquadramento no PC adapta-se à janela. O nome e o aspeto da garagem são preferências visuais; não alteram os registos dos veículos.",
+  "m311702a44187277d": "O envio de mensagens ainda não está configurado nesta versão da app. Contacta o suporte.",
+  "md58e9f7ba338003a": "O envio de mensagens não está configurado corretamente. Contacta o suporte.",
+  "m48aa492668cc30ca": "O envio de mensagens precisa de Internet. Contacto de suporte: o.meu.pendura@gmail.com. Não incluas palavras-passe na mensagem.",
+  "m09a7080e011a7c74": "O envio não foi autorizado. Confirma a conta, aguarda um minuto e tenta novamente. Podes copiar a mensagem para contactar por email.",
+  "m398b08d709a9bfac": "O envio requer conta e está sujeito a limites. Partilhas a mensagem, o identificador técnico da conta, o email que indicares e a versão e plataforma da app com a equipa de suporte.",
+  "me1e1bea231be19d0": "O fecho está previsto para o fim de 31 de janeiro de 2027, hora de Lisboa. A configuração do serviço pode suspender ou prolongar o teste. Sem autorização online, a app mantém a consulta dos dados locais, os relatórios, a exportação de cópias e a gestão ou eliminação da conta. O fim do teste não apaga automaticamente a garagem. Uma atualização ou versão posterior poderá ser necessária para continuar a alterar dados.",
+  "m0f7148a449ddcf5b": "O ficheiro escolhido é inválido.",
+  "md3a6619d02b89c57": "O formato do documento não corresponde ao ficheiro.",
+  "m6e3e89977743d907": "O formato do documento é inválido.",
+  "m4b71a4d2c8656b08": "O nível da bateria só pertence a uma carga de referência.",
+  "m9c6cffaa16053c65": "O período desta BETA terminou.",
+  "m1fa73ad892ceaac1": "O reconhecimento de texto pode falhar ou interpretar dados incorretamente. Podes guardar o anexo e preencher os campos manualmente; o suporte de leitura depende da plataforma e do documento.",
+  "m265ad8f6e1d0fd5a": "O relatório apresenta um resumo. Para transferir e recuperar a garagem completa com os seus anexos, usa a cópia de segurança.",
+  "mdcfad5c3a0b36b49": "O serviço da BETA está temporariamente indisponível. Tenta novamente.",
+  "m847a6f56774999c8": "O serviço de apoio está temporariamente indisponível. Tenta mais tarde.",
+  "mf011ae27809f52f9": "O serviço de contas ainda não está disponível. Podes continuar como convidado.",
+  "m0a860f25e3fac891": "O serviço de contas está indisponível. Podes continuar como convidado e tentar mais tarde.",
+  "m6ca7ed43af25ab6a": "O serviço de códigos postais está indisponível. Tenta mais tarde ou pesquisa a localidade no Google Maps.",
+  "m8650a77c5c304ef9": "O serviço demorou demasiado a iniciar. Volta a abrir a app e tenta novamente.",
+  "mc34912f00aba8cc6": "O serviço não autorizou o acesso à BETA. Confirma a sessão e tenta novamente. Se persistir, contacta o suporte.",
+  "m62154e94a7bc518b": "O símbolo da garagem com telhado, no topo da garagem, volta ao ecrã de entrada. Uma data registada serve para acompanhamento; confirma sempre os prazos nos documentos do veículo.",
+  "m7dd6aefe103b7c99": "O teste de avisos está fora do período da BETA.",
+  "m6e5310b1e997289f": "O teu aviso de teste chegou. Os teus veículos, sempre contigo.",
+  "mc563344ccc6c0526": "O teu companheiro de viagem.",
+  "m567dfce7b803cc7d": "O teu companheiro de viagem.\nUm projeto TriniSat Solutions.",
+  "m2e17aea523aa7958": "O veículo de origem foi alterado. Volta a escolhê-lo.",
+  "mb0edb54dd2466cf9": "O veículo foi copiado para a garagem desta conta.",
+  "m40962b5bcaf9f605": "Obrigado por ajudares a melhorar O Meu Pendura. Se deixaste um email, a equipa pode responder-te por esse contacto.",
+  "m6eb7368f0ce15539": "Observações",
+  "m7d9a5343755616fe": "Observações (opcional)",
+  "m4d4ee733fd41ae1f": "Ocorreu um erro ao enviar a mensagem. Podes tentar novamente ou copiar o texto para o suporte.",
+  "m03c560651e383a96": "Ocultar palavra-passe",
+  "md5ff14d761cf4af9": "Odómetro",
+  "mf0ec3df83a6b5175": "Oficina",
+  "m67c0cd925e554797": "Oficina / prestador (opcional)",
+  "m8dda1bec5360f4b8": "Onde ficam guardados os meus veículos e ficheiros?",
+  "m56bab7ac5aee374c": "Opcional, apenas no APK Android de distribuição. A opção não interfere com a utilização da garagem.",
+  "m055235aa475a6099": "Opcional. Envia um ID aleatório de instalação e dados técnicos ligados à conta. Podes retirar esta opção em Privacidade e preferências.",
+  "mce3e204238089599": "Opinião",
+  "mc283ccfbb70fbb60": "Opção guardada.",
+  "mc82db9943eb3f0aa": "Opções de partilha abertas.",
+  "ma3a2803039fb4d2e": "Opções de {p0}",
+  "@ma3a2803039fb4d2e": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mb6815fbbaa8c590c": "Ordem de registo",
+  "mad50139d0135524f": "Ordenar veículos: {p0}",
+  "@mad50139d0135524f": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "me30ae4f4e4a73726": "Organiza os documentos",
+  "md97e9f61778b414f": "Os avisos por distância/horas aparecem na app quando registas leituras. Para receber uma notificação agendada, define também uma data no plano de manutenção.",
+  "m37687f37a9763d27": "Os avisos por km/horas aparecem na app quando registas leituras. Para receber uma notificação agendada, define também uma data no plano de manutenção.",
+  "m16ccedc828e5eb9c": "Os dados das viaturas, fotografias, documentos, revisões e despesas ficam neste aparelho ou navegador. Nesta edição não são enviados para uma garagem na nuvem nem sincronizados entre dispositivos. O mesmo email noutro aparelho não recupera estes ficheiros. As cópias exportadas contêm dados e anexos e podem não estar cifradas: guarda-as num local protegido. A remoção da app ou a limpeza do navegador pode eliminar os dados locais.",
+  "m1972f516cb7b5138": "Os ficheiros são locais. Inclui-os numa cópia de segurança antes de mudar de aparelho, limpar o navegador ou reinstalar a app.",
+  "m059eb9981b75a818": "Os planos apenas por distância/horas são acompanhados na app. Acrescenta uma data ao plano para criar um evento no calendário.",
+  "ma0e8d4a9ce3b3b4a": "Os planos apenas por km/horas são acompanhados na app. Acrescenta uma data ao plano para criar um evento no calendário.",
+  "mfa3d15358b247253": "Os prazos de inspeção e seguro são os que guardaste em cada veículo. Define as próximas manutenções em “Manutenções a realizar”. Avisos cuja data e hora já passaram não são enviados.",
+  "md19f15c0a1c2de38": "Os prazos entram como eventos de dia inteiro. Confirma os avisos no calendário; as notificações da app continuam a seguir as definições do sino.",
+  "mcb806bf181ef2ece": "Os preços e condições finais serão divulgados antes do lançamento. Durante esta BETA, mantém-se o limite de 1 viatura.",
+  "mb485d0fb1851c9c4": "Os registos de apoio e ativação associados à conta são removidos no processo de eliminação da conta. O total histórico e os registos temporários de prevenção de abuso são tratados como explicado na política. Pedidos de acesso ou apagamento:",
+  "m74238746dd527772": "Os registos de apoio e de ativação desta edição ligados à conta são apagados antes de eliminar o acesso. O total histórico e os registos temporários de prevenção de abuso seguem a Política de Privacidade. Para mensagens antigas sem ligação à conta, contacta o.meu.pendura@gmail.com.",
+  "m95622c732bfe5143": "Os restantes dados de convidado serão mantidos e podem ser exportados.",
+  "m30f4c45b85419da5": "Os termos são apresentados na primeira utilização e a aceitação fica registada localmente, com a versão e a data. Uma alteração material exige nova apresentação. A opção de contagem de ativações é separada e facultativa. Podes consultar e exportar dados anteriores ou gerir uma conta existente sem aceitar uma nova edição dos termos. Aplica-se a legislação portuguesa, sem prejuízo das normas imperativas e dos direitos que sejam aplicáveis ao utilizador.",
+  "maca028320321e64b": "Os teus dados continuam neste aparelho. Podes consultá-los, exportar uma cópia de segurança e gerir ou eliminar a conta.",
+  "m5401a655ae9cecac": "Os teus veículos e datas, num só lugar.",
+  "mc6dd4e98d88a4c2e": "Os teus veículos, sempre contigo.",
+  "m1b18e65b33d86e6b": "Os veículos e ficheiros desta conta ficam guardados neste dispositivo. A sincronização entre dispositivos ainda não está disponível.",
+  "m5ad6cfea1e726ff7": "Os veículos, fotografias e documentos adicionados pelos utilizadores continuam a ser dos respetivos titulares.",
+  "m1c5e345942df454c": "Os veículos, fotografias, faturas e outros documentos introduzidos continuam a pertencer aos respetivos titulares. Introduz apenas dados que tenhas legitimidade para utilizar. Não envies palavras-passe, documentos de identificação ou dados de terceiros pelo formulário de apoio.",
+  "m1cc5fdf65650fd09": "Outras despesas",
+  "m7c10b1802deae488": "Outro",
+  "me36c6bbc7a1ddf9b": "Outro combustível (litros)",
+  "mabd5386b418092d0": "Outros",
+  "me4fa54f07ea97014": "Outubro",
+  "m485ebd03a1341d74": "PDF, JPG ou PNG · Até 10 MB por ficheiro",
+  "m4539e4a9c8edf711": "Palavra-passe atual",
+  "m35745521dab3981f": "Para estimar consumos, regista todas as quantidades entre duas referências com leituras crescentes.",
+  "m0fe0295695c3bce4": "Para o tipo {p0}, consulta as campanhas de recolha diretamente no fabricante ou num representante oficial.",
+  "@m0fe0295695c3bce4": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m009c867e8fa4d5e6": "Partilha cancelada ou não concluída.",
+  "m4a08482211f8430a": "Partilhar",
+  "mb295c88b90ba375b": "Passo {p0} de {p1}",
+  "@mb295c88b90ba375b": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m62a435de19cefac5": "Pasta de documentos",
+  "m5ccb1d74920cb2be": "Pede ajuda e partilha a tua opinião",
+  "m0f1fce6de5904cd7": "Percebe quanto estás a gastar com os veículos e consulta os valores registados.",
+  "m956f0a823a4ae13d": "Permissão necessária no telemóvel",
+  "m88246ce6f4ec61fc": "Permite o acesso ao calendário nas definições do iPhone e tenta novamente. Também podes usar o Google Calendário.",
+  "m39ed86c3781345eb": "Personaliza e organiza a garagem",
+  "m704b1ea8abd1e4cc": "Personalizar aspeto",
+  "m9d2b2bb804bd0ad4": "Período",
+  "mf02e26ddefdeced1": "Período de despesas inválido.",
+  "m234f5a33fbb0843a": "Período dos registos",
+  "m02bf2c7834801d96": "Período dos registos: {p0}",
+  "@m02bf2c7834801d96": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m19e8f501c68c46ac": "Período inválido.",
+  "m78f40d5e500b8433": "Pesquisar esta zona no Google Maps",
+  "m9dcda4fffb30155a": "Planeada",
+  "m943ab9a632a38728": "Planear manutenção",
+  "mefd6b181c4c367fc": "Planeia a manutenção",
+  "m2ac9fa0bdb625b63": "Planeia por data, quilómetros ou horas de utilização. Ao combinar uma data com um limite de utilização, vale o que chegar primeiro.",
+  "m19ce3bbbbfd4c117": "Plano de manutenção",
+  "m1fa3843c72c2c6eb": "Plano gratuito para 1 viatura.",
+  "me4fca070c70f6c84": "Planos previstos para a versão final",
+  "ma0582240d40ac28c": "Podes completar ou corrigir os dados mais tarde. Usa uma descrição que reconheças facilmente, como «BMW 318d».",
+  "m62c1a16404482a5a": "Podes copiá-los, com as fotografias e documentos, para a garagem vazia desta conta neste dispositivo. A garagem de convidado é mantida.",
+  "m127e7ae93558e5a7": "Podes pedir acesso, retificação, apagamento, limitação, oposição e portabilidade, quando aplicáveis. Podes retirar a opção de contagem sem afetar o tratamento anterior legítimo. Envia o pedido para o.meu.pendura@gmail.com; poderemos pedir apenas a confirmação de identidade necessária para proteger os dados. Podes apresentar reclamação à Comissão Nacional de Proteção de Dados, em www.cnpd.pt.",
+  "m30913ac95568a8c5": "Política de Privacidade",
+  "m8da7519ee29968f9": "Por categoria",
+  "ma6c40fb690597051": "Por definir",
+  "m0804d54f218e0125": "Por horas de utilização",
+  "m9e45e700c21c0c72": "Por mês · {p0}",
+  "@m9e45e700c21c0c72": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mc5b443b994d769ba": "Por quilómetros",
+  "me271bfb3dcc7c566": "Por registar",
+  "me90746405f6e4c8b": "Portugal · RECALL da ACAP",
+  "med2b565a3dbbdf77": "Prazo atingido",
+  "m2a0224f09dd8ac52": "Prazo guardado no O Meu Pendura para {p0}.{p1}\nConfirma os detalhes e os avisos no teu calendário.",
+  "@m2a0224f09dd8ac52": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "mb71d53c0ba38eb03": "Prazo mais urgente",
+  "m7b5a3c37ec6acbf3": "Prazo ultrapassado há {p0} {p1}",
+  "@m7b5a3c37ec6acbf3": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m15380ede39c43daa": "Prazos dos veículos",
+  "m2c55d205bee9b841": "Preciso de criar conta?",
+  "m4e763480b5940597": "Preenche a descrição.",
+  "m6e073edea9025340": "Preenche a marca e o modelo.",
+  "m9e9340780c5604c9": "Preenche data, descrição, leitura, materiais e valor, conforme os dados disponíveis. Podes anexar uma fotografia ou PDF.",
+  "m0e4c2cd21799554b": "Preenche «Marca e modelo», escolhe o tipo e indica a matrícula ou registo, se existir. O VIN/número de identificação é opcional.",
+  "m7e5bebadb225405c": "Preferências de notificações inválidas.",
+  "md1c3cf4c90f323c9": "Preferências de privacidade inválidas.",
+  "mde0497c4c4a93044": "Preferências guardadas. Consulta o estado dos avisos acima.",
+  "m294525653b6f63fe": "Prepara um PDF com as intervenções, os materiais e as leituras registadas no veículo.",
+  "m80261d5ed3366173": "Prepara um resumo do veículo para consultar, guardar ou partilhar.",
+  "m318f59b9332a7199": "Primeiros passos",
+  "m8a09f60b05f64ce4": "Privacidade",
+  "mac878e271c00e3d2": "Privacidade e preferências",
+  "md3e2b60228f5f22f": "Problema",
+  "ma689c2902f513db8": "Procurar centros",
+  "m26c5ecdc2da4bad0": "Procurar centros de inspeção",
+  "m14c90a487034a5ac": "Procurar centros próximos",
+  "me99970e4f6eb0a87": "Progresso do guia: passo {p0} de {p1}",
+  "@me99970e4f6eb0a87": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m67f4c88b1fc7842b": "Protege a garagem e transfere os teus dados entre o navegador e a app instalada.",
+  "m17bfe181b0b2ab52": "Pré-visualização da agenda",
+  "m0b6bc9a4d8979b85": "Pré-visualização do relatório",
+  "m67c2ada4eeb2664b": "Próxima inspeção",
+  "m808253a1e3a2d2e7": "Próxima manutenção",
+  "m02724cb2d3cc57b9": "Próximas intervenções por data, distância ou horas.",
+  "md281992798258be4": "Próximas intervenções por data, km ou horas.",
+  "m992f13dc2995ea0b": "Próximo seguro",
+  "mf786db58aa1df755": "Próximos avisos agendados",
+  "m842f039773aead6b": "Próximos prazos",
+  "m895d80749a41b6e8": "Página {p0} de {p1}",
+  "@m895d80749a41b6e8": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m20e631bf19f270ea": "Quantidade ({p0})",
+  "@m20e631bf19f270ea": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m5d06d284ba6d7478": "Queres eliminar \"{p0}\" da pasta deste veículo?",
+  "@m5d06d284ba6d7478": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m5bf5e323f1cbd794": "Queres eliminar \"{p0}\" e o documento associado?",
+  "@m5bf5e323f1cbd794": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mb1709dd25013cfaf": "Queres eliminar {p0} da garagem?",
+  "@mb1709dd25013cfaf": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8c063ad3749f5ea0": "Queres eliminar “{p0}”? O resumo será recalculado.",
+  "@m8c063ad3749f5ea0": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m299f7a6275d1183e": "Queres marcar a inspeção num centro próximo?",
+  "mf760cc0c08395ae7": "Queres retirar “{p0}” e os respetivos avisos?",
+  "@mf760cc0c08395ae7": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m04d01b9b55483f2d": "Quilómetros",
+  "me10f81b4f9272cf5": "Quilómetros totais para a intervenção",
+  "m906b3f576ddcc223": "RELATÓRIO DO VEÍCULO",
+  "m9bc0366cba90e75f": "Recebe avisos mesmo sem abrir a app. O horário segue o fuso do telemóvel e pode variar ligeiramente consoante o sistema.",
+  "mba847dd035119da0": "Recebe lembretes dos prazos que acompanhas na app e prepara eventos no teu calendário.",
+  "m40f1b05c2bf02240": "Recuperar acesso",
+  "m85a71d889df1ee25": "Reenviar email de confirmação",
+  "mce1ea4923b8e982a": "Referência da fatura",
+  "m6e0c90174d72cf63": "Referência · {p0} {p1}",
+  "@m6e0c90174d72cf63": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m155f68930e08d99d": "Regista abastecimentos e carregamentos",
+  "m8826a2196388a2a3": "Regista as horas atuais para avaliar este limite.",
+  "mb11643b0ddd905e1": "Regista as operações seguintes para acompanhar o consumo. Se faltarem registos, usa a opção que inicia uma nova sequência.",
+  "m03553541c07d9761": "Regista o gasto aqui: o resumo de despesas é atualizado automaticamente.",
+  "m5001b740c8337ee8": "Regista os quilómetros atuais para avaliar este limite.",
+  "mf8fa3e49f705d86e": "Regista uma intervenção ou importa uma fatura em foto ou PDF.",
+  "m0227276660bfdbaf": "Registadas em {p0}",
+  "@m0227276660bfdbaf": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m76329d8690516a11": "Registados em {p0}",
+  "@m76329d8690516a11": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mc557d6572d12b009": "Registar abastecimento ou carregamento",
+  "mda1f59b109edffda": "Registar despesa",
+  "mf4b04e7c4d739614": "Registo copiado.",
+  "md400d6864e537418": "Registo de Abastecimentos e carregamentos. O custo é contado uma única vez.",
+  "m9a4ede198104ae0d": "Registo de limpeza inválido.",
+  "m265b67b27b74413e": "Registo de veículo inválido.",
+  "m6c5a15bd6e84d1d4": "Registo parcial",
+  "md24c7df87046410b": "Registos do período",
+  "m06391ba86e1ba349": "Reino Unido · milhas e MPG (UK)",
+  "md73e9b81abd361f5": "Relatório PDF",
+  "mb393f9199ddab426": "Relatório baseado nos registos introduzidos na app.",
+  "md436d0e28002351d": "Relatório do veículo",
+  "m3fc8936e64c443a5": "Relatório do veículo - O Meu Pendura",
+  "maaca1dae4e495559": "Relatório do veículo - {p0}",
+  "@maaca1dae4e495559": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m03e691c9e4928bf6": "Relatório guardado no local escolhido.",
+  "m069d51881e318ea6": "Relatório pronto. Podes pré-visualizar o PDF antes de o guardar.",
+  "m095db3ec1bd820dc": "Remover data · {p0}",
+  "@m095db3ec1bd820dc": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m09bad2032f539b90": "Remover documento",
+  "m05a1cdd8da80966d": "Remover fotografia",
+  "md3f99257eb91e4be": "Repor aspeto inicial",
+  "m7831c5ce2881298e": "Resposta de eliminação incompleta.",
+  "me6bc4697797546db": "Resposta incompleta.",
+  "mce3b5841ca69b4e6": "Resposta inválida.",
+  "m02dfa24e33e3f4e8": "Restaurar esta cópia",
+  "mb5bfe118780c9b62": "Restaurar uma cópia",
+  "m3bafc158dbe24dbb": "Resumo de despesas",
+  "m70df633400c158f6": "Revisão inválida.",
+  "m6cac2a4c69a0d5c9": "Revê o período e os totais apresentados. As intervenções com valor e os registos de energia também entram nos resumos aplicáveis.",
+  "m2c0d557df1c97d2f": "Rosa",
+  "m1c7c8a714a858c7b": "Se criares conta, confirma o email através da ligação recebida. Na área da conta podes pedir uma nova ligação.",
+  "m90c7ba539eae31bb": "Se existir uma conta com esse email, receberás uma ligação para escolher uma nova palavra-passe.",
+  "m7dbaf42320e166ea": "Se mudares a data na app, atualiza também o evento no calendário. Voltar a adicionar pode criar eventos repetidos.",
+  "m91eb0f23332c108a": "Se o veículo não aparecer, confirma com a marca. A informação pode ainda não estar disponível no portal.",
+  "mc018e1b32d0af4b4": "Se recusaste a permissão, permite notificações nas definições do telemóvel para O Meu Pendura e toca em “Atualizar avisos”.",
+  "m1a87b30adfad1d0d": "Se tiveres o VIN/número de identificação, guarda-o na ficha e usa «Consultar recalls» para aceder ao serviço externo.",
+  "mb80a058ef8176b37": "Se um gasto já estiver numa intervenção ou abastecimento, evita registá-lo novamente como outra despesa. Os totais refletem apenas os valores que introduzires.",
+  "m157ec85f934ce3cd": "Se usares «Ler documento», revê e corrige os dados sugeridos antes de escolheres «Guardar intervenção».",
+  "md9c5129fa7905bdb": "Seguinte",
+  "m39c09230efb74719": "Seguro",
+  "mc7898c30eb701b1a": "Seguro até",
+  "ma1e27bdfd24ff710": "Seguro até {p0}",
+  "@ma1e27bdfd24ff710": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mbd2b4eb9c22e0a9d": "Seguro por definir",
+  "m3ee7665931672627": "Seguro · {p0}",
+  "@m3ee7665931672627": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m7ea4b1a43607af0f": "Seguros",
+  "mcde0a5422336386f": "Seleciona o ficheiro, identifica-o e indica os dados ou validade que fizerem sentido.",
+  "mfd7a7da6551e272e": "Seleciona o veículo.",
+  "m8578201e9c7f7c3c": "Sem limite de utilização",
+  "mb981c2da08208fb4": "Serviço de Portugal. Com um código postal completo, consulta os centros desta lista por distância à zona indicada. Usa o contacto ou a ficha do centro para pedir a marcação. O centro confirma o dia e a hora.",
+  "m759a52837d2ed80e": "Serviços e lembretes",
+  "mb861df628b38ee68": "Serão apagados o acesso à conta e a garagem desta conta neste aparelho: veículos, registos, fotografias, documentos e preferências de avisos.",
+  "m792a12d50cfb4cdc": "Setembro",
+  "mc004160342cdac74": "Sistema",
+  "mb31b3250ee5a801e": "Sobre O Meu Pendura",
+  "m82717984daeb44b8": "Subscrição para gestão de frotas, com várias viaturas e condutores. Os limites e condições serão anunciados.",
+  "m6ae36639c8c0e03a": "Substituir a garagem atual?",
+  "mebb0ddbc07af4430": "Substituir documento",
+  "m5f46568fedb3c1c8": "Substituir e restaurar",
+  "m43173fe98b6816e3": "Substituir ficheiro",
+  "m282aefc7391c039e": "Substituir fotografia",
+  "m7a74260708cb4d56": "Sugestão",
+  "m54ce6e95775aca8d": "São agendados os próximos 60 avisos. Há {p0} avisos posteriores que serão atualizados na próxima abertura da app.",
+  "@m54ce6e95775aca8d": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mfefba967c7db5334": "São utilizados Firebase Authentication, Cloud Firestore e Firebase Hosting. Quando configurado para a edição distribuída, Firebase App Check e o respetivo fornecedor de verificação ajudam a validar pedidos legítimos. Estes serviços podem tratar endereços IP, identificadores técnicos e registos operacionais de acordo com a sua documentação de privacidade e condições de tratamento. Não utilizamos esta edição para publicidade personalizada nem acrescentámos Firebase Analytics. Os fornecedores podem tratar dados fora do Espaço Económico Europeu, ao abrigo dos mecanismos contratuais aplicáveis disponibilizados pela Google. Consulta firebase.google.com/support/privacy para informação sobre os serviços, subprocessadores e transferências.",
+  "mbb5c3de7588c0511": "TOTAL REGISTADO",
+  "mc71ba106306ad9c5": "Tens uma ideia, uma dúvida ou encontraste um problema? Conta-nos.",
+  "mda4d2d303c5eaf28": "Tens {p0} {p1} como convidado.",
+  "@mda4d2d303c5eaf28": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "ma51145951ba071f7": "Tentar ler novamente",
+  "m04fc2495c99d39e6": "Tentar novamente",
+  "m56650fa7a1b3861d": "Terminar sessão",
+  "m57dbcd6391c8c1a4": "Termos",
+  "m86c0b1b01ae92c2c": "Termos da BETA",
+  "mbc7a72bb8c5c9030": "Termos da BETA TESTER V1",
+  "m0bbc55026c866553": "Termos, dados pessoais e contagem opcional.",
+  "m661f883a93514455": "Testar aviso em 1 minuto",
+  "mfe08280ccb837d1f": "Teste agendado. Podes fechar a app e aguardar. O sistema pode atrasar o aviso.",
+  "mc990db1907c3ca55": "Texto maior",
+  "m9258993b232bcf84": "Texto reconhecido no documento",
+  "mf6abb910696da425": "Tipo de documento inválido.",
+  "m182fd8c7452d24a4": "Tipo de energia",
+  "mc677d1ec372bd987": "Tipo de energia inválido.",
+  "m1072cdf971248859": "Tipo de veículo (opcional)",
+  "mac3e2a7c769494a0": "Tipo de veículo inválido.",
+  "m175c619a42456fbb": "Tipo por definir",
+  "m207d669cf1d530bb": "Tipo · {p0}",
+  "@m207d669cf1d530bb": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mf00c491e6a354255": "Toca em «Gerar PDF», confere em «Ver PDF» e usa «Guardar» ou «Partilhar», conforme o suporte do dispositivo.",
+  "m631ea6d492085b7b": "Toca num mês para ver os respetivos registos.",
+  "m1459742683da86d2": "Todas as categorias",
+  "m072514c314292567": "Todas as energias",
+  "m5726e7a9f396a8c2": "Todo o histórico",
+  "mb58fdea9ce57847d": "Todos os direitos reservados sobre os conteúdos originais do projeto. Os componentes de terceiros mantêm as respetivas licenças.",
+  "m067ff0b5ea48ded4": "Todos os tipos",
+  "m9de084fa02b4644d": "Todos os veículos",
+  "m278334a8207bbf9d": "Total em {p0}",
+  "@m278334a8207bbf9d": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m43c526de40211086": "Total registado",
+  "mf2fc3bd1bb3e058e": "Trabalho a realizar",
+  "md90c4db9681856b9": "Trabalhos realizados",
+  "mae671a1b1f3094bd": "Trabalhos realizados (opcional)",
+  "m7472d26dbee7f517": "Trabalhos realizados, materiais e faturas.",
+  "mda36a3f7e79028bd": "Transferência da cópia iniciada. Confirma o ficheiro na pasta de transferências do navegador.",
+  "m19403e5d702466a9": "Transferência do PDF iniciada. Confirma o ficheiro na pasta de transferências do navegador.",
+  "mc85bf06acc16620b": "Trotinete elétrica",
+  "mb219644b85bd2ff3": "Tudo num só lugar.",
+  "mb786157285394cf7": "Tudo o que te move.",
+  "m49ff006a21d51655": "Tudo sobre o veículo",
+  "me36edd9bbc106120": "UID inválido.",
+  "m9a2d8b8023a43e41": "Ultrapassado em {p0} {p1}",
+  "@m9a2d8b8023a43e41": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m0fd6d06d091d90bb": "Um carro, uma moto, um barco ou uma trotinete. Há espaço para tudo o que te acompanha.",
+  "m1778a31cae91b81a": "Um consumo fiável precisa de leituras e quantidades coerentes. Pode ainda não haver dados suficientes para calcular a primeira média.",
+  "m52e7a0b7d34da35e": "Um guia prático, passo a passo, para começares.",
+  "m540564c72a96cc1f": "Um pouco mais de conforto na leitura.",
+  "mb1e91af082def5bd": "Unidade",
+  "m99473d28b5a7d337": "Unidade da leitura",
+  "ma20b60373fad51b2": "Unidades de distância e consumo",
+  "mc791888e9095d915": "Usa até 2000 caracteres.",
+  "m7dfaef78daa78d96": "Usa o formulário de abastecimentos.",
+  "m5c0367a1bc731c04": "Usa pelo menos 8 caracteres.",
+  "mbcec368a3bc52cc6": "Usa um nome até 60 caracteres.",
+  "m5612923fdd42cd3a": "Usa «Registar despesa» para acrescentar um gasto com data, categoria, descrição e valor.",
+  "m3e3809a998cf12eb": "Usar como carga de referência",
+  "m4f96b56eca3881bf": "Usar fotografia recuperada da seleção anterior",
+  "m731cd2ca242a59d0": "Utilização",
+  "ma44c6b940ae4cb66": "VIN / n.º de chassis",
+  "mbe472f2209f546b6": "Vais eliminar a conta {p0}.",
+  "@mbe472f2209f546b6": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "maa3b553962b191fc": "Validade (opcional)",
+  "m1d9febea39c276c4": "Validade do documento",
+  "mfdd55ae442098418": "Validade do documento inválida.",
+  "m39ecf46a62a84bf3": "Validade do seguro",
+  "m01dfc799544afb6a": "Validade terminada em {p0}",
+  "@m01dfc799544afb6a": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "md1981e466fb0ef93": "Valor de revisão inválido.",
+  "mb4bf8b36e63982d0": "Valor em euros",
+  "m8ef106fd787da463": "Valor total em euros (opcional)",
+  "m65f45d9512402e5a": "Valor total indicado pelo veículo.",
+  "m6503970476799d22": "Valores das intervenções e despesas adicionais.",
+  "m63366456649e7dac": "Valores de utilização inválidos.",
+  "m57c8511277bd9495": "Ver PDF",
+  "m42bef322e32cb936": "Ver documento",
+  "mce3441e2ff87f64b": "Ver ficha",
+  "me1c092384c683b90": "Ver ficha no mapa",
+  "maf571e1d7a5e7c94": "Ver percurso",
+  "m2fcef7dd8d791a4d": "Ver plano",
+  "mf03a6615a51cd093": "Verifica os campos da mensagem.",
+  "m565b0e5daab5120c": "Verificar acesso online",
+  "m396d81183f623f78": "Veículo",
+  "m2521d6ea5ca82b86": "Veículo inválido.",
+  "m69e1e3f373a6a06c": "Veículos na garagem atual: {p0}",
+  "@m69e1e3f373a6a06c": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m4c1b33c7148b750c": "Veículos: {p0}",
+  "@m4c1b33c7148b750c": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m94ccf31a1fdfb1d1": "Violeta",
+  "md011a61986a3911f": "Volta ao relatório para guardar o PDF ou tentar abri-lo novamente.",
+  "mb20965bd49d4a51a": "Voltar ao início",
+  "mf8a38889a0e3dc97": "Voltar ao relatório",
+  "m59bc9966947d6fc2": "Válido até {p0}",
+  "@m59bc9966947d6fc2": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m27f9ee5fd6de5368": "Vê rapidamente os próximos prazos e encontra as funções de cada veículo.",
+  "m4750e370fa821e1c": "Web · {p0}",
+  "@m4750e370fa821e1c": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "md8647c1477d835e2": "[apoio] {p0}",
+  "@md8647c1477d835e2": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mb4dc2e2e8f988fe6": "a fotografia de {p0}",
+  "@mb4dc2e2e8f988fe6": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m4dbc0c88758e0b83": "dd/mm/aaaa · Confirma que é a data do serviço.",
+  "mee2bd6e4ab52b533": "intervenção a aproximar-se",
+  "mdf776d2f94681d8d": "intervenção com prazo atingido",
+  "m31147982b6d25561": "intervenção planeada",
+  "mddaabd76b92a1eca": "intervenção sem valor neste ano",
+  "meb04d0717a37af41": "intervenção sem valor registado",
+  "m3634bb47ab2fdcd7": "intervenção sem valor registado; não incluída",
+  "m938104ddc2e684c3": "intervenções a aproximar-se",
+  "m9a61d6df1a16a7e9": "intervenções com prazo atingido",
+  "m183dd69e7ba6be18": "intervenções planeadas",
+  "m33f254df9147a87c": "intervenções sem valor neste ano",
+  "mb181011cfb40be07": "intervenções sem valor registado",
+  "m9ddeee94813f5c1d": "intervenções sem valor registado; não incluídas",
+  "mce77e5f15e584704": "kWh do carregador ou da fatura · até três casas decimais",
+  "me7785298110b9720": "o documento \"{p0}\"",
+  "@me7785298110b9720": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "ma03760e870d4115d": "veículo guardado",
+  "mb756c97ad011af4b": "veículos guardados",
+  "m74345ecbad55ea52": "{p0}\nData de fim da validade do seguro.",
+  "@m74345ecbad55ea52": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mce67de7723f4fd2b": "{p0}\nManutenção planeada: {p1}.",
+  "@mce67de7723f4fd2b": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m8f77d1ac4f9a1a27": "{p0}\nPrazo para realizar a inspeção indicado na garagem.",
+  "@m8f77d1ac4f9a1a27": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m75ccaf55d6b81e11": "{p0} (opcional)",
+  "@m75ccaf55d6b81e11": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m02ed467c8c8fd6f0": "{p0} ({p1}) · BETA TESTER V1",
+  "@m02ed467c8c8fd6f0": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m6f8ea73c86c0c9c2": "{p0} Os teus dados continuam neste aparelho. Podes consultá-los, exportar uma cópia de segurança e gerir ou eliminar a conta.",
+  "@m6f8ea73c86c0c9c2": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "ma97cf5aaeed32ad1": "{p0} avisos agendados",
+  "@ma97cf5aaeed32ad1": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m9741b065c24fa47a": "{p0} em linha reta",
+  "@m9741b065c24fa47a": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m0bf59771c6cebb65": "{p0} inspeções a acompanhar",
+  "@m0bf59771c6cebb65": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m56055ebf3f7997e5": "{p0} registos",
+  "@m56055ebf3f7997e5": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m2078718f9ba15282": "{p0} registos no período escolhido.",
+  "@m2078718f9ba15282": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m7e40f39469d33c0b": "{p0} veículos",
+  "@m7e40f39469d33c0b": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mbfef3f5824a0c157": "{p0} veículos copiados para a garagem desta conta.",
+  "@mbfef3f5824a0c157": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m164f25e85064a523": "{p0} {p1} antes",
+  "@m164f25e85064a523": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "mb514e1c8d34c91c1": "{p0} {p1} no período",
+  "@mb514e1c8d34c91c1": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "mdf274fbbf3388537": "{p0} {p1} no total.",
+  "@mdf274fbbf3388537": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "mebef2782c04049b5": "{p0} {p1}. Consulta os detalhes no O Meu Pendura.",
+  "@mebef2782c04049b5": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m17150f655319a35a": "{p0} {p1}; o total pode não refletir todos os custos.",
+  "@m17150f655319a35a": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "maeed9b3fda1078ce": "{p0} · BETA TESTER V1",
+  "@maeed9b3fda1078ce": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mf1a8e533c3cdbed5": "{p0} · Dia inteiro",
+  "@mf1a8e533c3cdbed5": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "m5d7dbc81f30d5ab6": "{p0} · Free",
+  "@m5d7dbc81f30d5ab6": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "ma0ab51abd9528ca2": "© 2026 TriniSat Solutions · O Meu Pendura",
+  "m932916b1c8aec2cd": "© OpenStreetMap contributors · ODbL",
+  "m73431e60ad3cfbcd": "À tua medida",
+  "m9233e46871260f68": "Âmbar",
+  "m2eb3dbf089632530": "É concedida uma licença pessoal, não exclusiva, para utilizar a edição oficial durante o teste. A distribuição da app não transfere direitos sobre o código e os conteúdos originais do projeto. Não é autorizada a venda da BETA, a distribuição de versões alteradas como se fossem oficiais ou a utilização da identidade do projeto para se fazer passar pelo seu responsável. Para convidar outros testadores, utiliza o canal de distribuição oficial. Mantêm-se as permissões e exceções legais aplicáveis e as licenças dos componentes de terceiros.",
+  "mc6422f92779c5cd6": "É hoje",
+  "m776f116ef975fb88": "É o mesmo gasto?",
+  "mace01f7e5ecf48c9": "Última leitura · {p0} h",
+  "@mace01f7e5ecf48c9": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "ma29dac3a52dbf6ab": "Última leitura · {p0} {p1}",
+  "@ma29dac3a52dbf6ab": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "m22f37d128bfb9970": "Última leitura: {p0} {p1}",
+  "@m22f37d128bfb9970": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "mcb9005cad92d461f": "Últimas leituras",
+  "ma6190614dff5ff38": "“{p0}” será registada no histórico com a data de hoje e as últimas leituras guardadas. Atualiza a leitura antes de concluir, se necessário. Os avisos deste plano serão retirados.",
+  "@ma6190614dff5ff38": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      }
+    }
+  },
+  "mf48ec83f1a9b5ced": "“{p0}” · {p1}. Escolhe o abastecimento que corresponde a esta despesa antiga. A despesa será retirada e o abastecimento mantém-se. O total deixa de contar este gasto duas vezes.",
+  "@mf48ec83f1a9b5ced": {
+    "placeholders": {
+      "p0": {
+        "type": "Object"
+      },
+      "p1": {
+        "type": "Object"
+      }
+    }
+  },
+  "md896e16f8f777712": "Idioma / Language",
+  "m45b529bb8631c321": "Por milhas",
+  "m65cab02c7acb82ff": "Pré-visualização",
+  "m856357e433d9ce68": "intervenção",
+  "m4ca195d5c0882b30": "intervenções",
+  "m8113518b17b94ec8": "Palavra-passe"
+}
