@@ -1,0 +1,42 @@
+--- SwiftTesseractOcrPlugin.swift
++++ SwiftTesseractOcrPlugin.swift
+@@ -304,7 +304,7 @@
+         if let engineStr = config?["engine"] as? String {
+             switch engineStr.lowercased() {
+             case "tesseract":
+-                engineMode = .tesseractOnly
++                engineMode = .lstmOnly
+             case "vision":
+                 #if canImport(UIKit) && !os(macOS)
+                 engineMode = .lstmOnly
+@@ -408,13 +408,13 @@
+             // `UnsafePointer<UInt8>`, so bind the memory explicitly to UInt8.
+             // pixReadMem copies the bytes, so the buffer is only needed for the
+             // duration of this call.
+-            let pix = imageData.withUnsafeBytes { (rawBuffer: UnsafeRawBufferPointer) -> OpaquePointer? in
++            var pix = imageData.withUnsafeBytes { (rawBuffer: UnsafeRawBufferPointer) -> UnsafeMutablePointer<PIX>? in
+                 guard let base = rawBuffer.baseAddress?.assumingMemoryBound(to: UInt8.self) else {
+                     return nil
+                 }
+                 return pixReadMem(base, imageData.count)
+             }
+-            guard let pix = pix else {
++            guard let imagePix = pix else {
+                 timeoutWorkItem.cancel()
+                 completeOnce(FlutterError(
+                     code: "OCR_PROCESS_ERROR",
+@@ -424,10 +424,10 @@
+                 return
+             }
+             defer {
+-                pixDestroy(pix)
+-            }
+-
+-            TessBaseAPISetImage2(tessBaseAPI, pix)
++                pixDestroy(&pix)
++            }
++
++            TessBaseAPISetImage2(tessBaseAPI, imagePix)
+             if TessBaseAPIGetSourceYResolution(tessBaseAPI) < 70 {
+                 TessBaseAPISetSourceResolution(tessBaseAPI, 300)
+             }

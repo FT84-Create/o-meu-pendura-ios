@@ -33,15 +33,20 @@ def preparar_tesseract_ios(pasta_plugin)
   File.open("#{destino}.lock", File::RDWR | File::CREAT, 0o600) do |bloqueio|
     bloqueio.flock(File::LOCK_EX)
 
-    # O Podspec 0.6.0 resolve Sources a partir da pasta ios do pacote.
-    origem_swift = File.expand_path('../Sources/tesseract_ocr/SwiftTesseractOcrPlugin.swift', pasta_plugin)
-    pasta_swift = File.join(pasta_plugin, 'Sources', 'tesseract_ocr')
-    FileUtils.mkdir_p(pasta_swift)
-    FileUtils.install(origem_swift, pasta_swift, mode: 0o644)
+    Dir.mktmpdir('pendura-tesseract-', pasta_plugin) do |temporario|
+      # O Podspec 0.6.0 resolve Sources a partir da pasta ios do pacote.
+      nome_swift = 'SwiftTesseractOcrPlugin.swift'
+      origem_swift = File.expand_path("../Sources/tesseract_ocr/#{nome_swift}", pasta_plugin)
+      pasta_swift = File.join(pasta_plugin, 'Sources', 'tesseract_ocr')
+      preparado = File.join(temporario, nome_swift)
+      correcao = File.join(__dir__, 'tesseract_ocr-0.6.0-ios.patch')
+      FileUtils.cp(origem_swift, preparado)
+      system('patch', '-f', '-s', '-F', '0', preparado, correcao, exception: true)
+      FileUtils.mkdir_p(pasta_swift)
+      File.rename(preparado, File.join(pasta_swift, nome_swift))
 
-    return if File.file?(File.join(destino, 'Info.plist'))
+      next if File.file?(File.join(destino, 'Info.plist'))
 
-    Dir.mktmpdir('pendura-libtesseract-', pasta_plugin) do |temporario|
       arquivo = File.join(temporario, 'libtesseract.zip')
       system(
         'curl', '--fail', '--silent', '--show-error', '--location',
