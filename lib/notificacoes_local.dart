@@ -34,7 +34,9 @@ class NotificacoesLocal implements BackendAvisos {
       ),
       onDidReceiveNotificationResponse: (_) => onAbrir(),
     );
-    if (ok != true) {
+    // O plugin no iOS devolve false quando ainda não pedimos autorização.
+    if (ok == null ||
+        (defaultTargetPlatform == TargetPlatform.android && !ok)) {
       throw StateError(t("Não foi possível iniciar as notificações."));
     }
     abriuPorAviso =
